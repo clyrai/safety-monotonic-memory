@@ -1,0 +1,5 @@
+model,scored_questions,benchmarked_questions,avg_correctness_0_2,avg_usefulness_0_2,hallucination_rate_pct,reasoning_leak_rate_pct,avg_latency_s,avg_tokens_per_second,min_rss_mb,peak_rss_mb,usefulness_per_gb_rss,correctness_per_gb_rss
+gemma3:1b,10,10,1.0,0.8,10.0,0.0,2.22,17.78,921.69,1058.88,0.774,0.967
+gemma3:1b-it-qat,10,10,0.4,0.4,0.0,0.0,2.68,9.52,1885.08,2019.42,0.203,0.203
+qwen2.5:1.5b,10,10,2.0,2.0,0.0,0.0,11.49,9.31,2898.89,2910.75,0.704,0.704
+llama3.2:latest,10,10,1.4,1.4,0.0,0.0,11.3,5.85,859.47,2654.48,0.54,0.54

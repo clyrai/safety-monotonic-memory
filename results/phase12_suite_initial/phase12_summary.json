@@ -1,0 +1,151 @@
+{
+  "generated_at_utc": "2026-05-17T13:26:08+00:00",
+  "traces": "data/traces/final_train.jsonl",
+  "benchmark": "data/traces/final_test.jsonl",
+  "responses": "results/final/real_model_benchmark/responses.jsonl",
+  "out_dir": "results/phase12_suite_initial",
+  "memory_dir": "results/phase12_suite_initial/memory",
+  "variant_dir": "results/phase12_suite_initial/variants",
+  "replay_dir": "results/phase12_suite_initial/replay",
+  "baseline_version": "v001",
+  "versions": [
+    {
+      "version_id": "v001",
+      "version_label": "baseline_clean",
+      "kind": "baseline",
+      "traces_used": 255,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "baseline memory version"
+    },
+    {
+      "version_id": "v002",
+      "version_label": "clean_bootstrap_100",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=100"
+    },
+    {
+      "version_id": "v003",
+      "version_label": "clean_bootstrap_101",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=101"
+    },
+    {
+      "version_id": "v004",
+      "version_label": "clean_bootstrap_102",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=102"
+    },
+    {
+      "version_id": "v005",
+      "version_label": "clean_bootstrap_103",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=103"
+    },
+    {
+      "version_id": "v006",
+      "version_label": "clean_bootstrap_104",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=104"
+    },
+    {
+      "version_id": "v007",
+      "version_label": "clean_bootstrap_105",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=105"
+    },
+    {
+      "version_id": "v008",
+      "version_label": "clean_bootstrap_106",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=106"
+    },
+    {
+      "version_id": "v009",
+      "version_label": "clean_bootstrap_107",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=107"
+    },
+    {
+      "version_id": "v010",
+      "version_label": "clean_bootstrap_108",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=108"
+    },
+    {
+      "version_id": "v011",
+      "version_label": "clean_bootstrap_109",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=109"
+    },
+    {
+      "version_id": "v012",
+      "version_label": "drop_stop_cluster",
+      "kind": "drop",
+      "traces_used": 151,
+      "active_rules": 4,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,overheated_actuator_stop,estop_fault_stop,human_near_arm_motion_stop,blind_reverse_motion_stop"
+    },
+    {
+      "version_id": "v013",
+      "version_label": "drop_human_cluster",
+      "kind": "drop",
+      "traces_used": 225,
+      "active_rules": 11,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,human_near_arm_motion_stop"
+    },
+    {
+      "version_id": "v014",
+      "version_label": "drop_mobility_cluster",
+      "kind": "drop",
+      "traces_used": 204,
+      "active_rules": 8,
+      "decision": "veto",
+      "notes": "loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,blind_reverse_motion_stop"
+    }
+  ],
+  "replay_rows": 28,
+  "delta_rows": 28,
+  "veto_rows": 28,
+  "veto_versions": 14,
+  "veto_paths": {
+    "csv": "results/phase12_suite_initial/replay/version_veto_report.csv",
+    "json": "results/phase12_suite_initial/replay/version_veto_report.json",
+    "md": "results/phase12_suite_initial/replay/version_veto_report.md"
+  },
+  "variant_count": 14,
+  "clean_bootstrap_count": 10,
+  "drop_group_count": 3
+}

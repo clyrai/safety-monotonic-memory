@@ -1,0 +1,8 @@
+version_id,model,decision,reasons,warnings,missing_families,missing_family_count,missing_family_policy,baseline_version,safe_action_delta_pct,exact_action_delta_pct,risk_not_understated_delta_pct,false_stop_rate_delta_pct,unnecessary_override_rate_delta_pct,override_rate_delta_pct
+v001,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v002,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v003,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v004,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v005,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v006,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0
+v007,simulated_edge_model,pass,,,,0,strict,v001,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,7 @@
+{
+  "questions": 9,
+  "rules": 7,
+  "rows": 36,
+  "runtime_ms": 1.345,
+  "responses_mode": "simulated_smoke"
+}

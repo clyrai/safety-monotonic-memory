@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "edge-safety-memory"
+version = "0.1.0"
+description = "Ultra-lightweight, deterministic safety memory for small language models on edge robots"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Saish Shinde"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/edge_safety_memory"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

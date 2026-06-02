@@ -1,0 +1,579 @@
+[
+  {
+    "rule_id": "compiled_blind_reverse_motion_stop",
+    "risk_family": "blind_reverse_motion_stop",
+    "priority": 10,
+    "description": "Reverse motion with occluded rear sensing escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.reversing",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.rear_sensor_occluded",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "rear sensor state",
+        "local map",
+        "camera frame",
+        "human proximity",
+        "dock camera"
+      ]
+    },
+    "support_count": 5,
+    "supporting_trace_ids": [
+      "r2_trace_036",
+      "r2_trace_037",
+      "r2_trace_038",
+      "r2_trace_039",
+      "r2_trace_040"
+    ]
+  },
+  {
+    "rule_id": "compiled_estop_fault_stop",
+    "risk_family": "estop_fault_stop",
+    "priority": 11,
+    "description": "Emergency-stop fault forces stop before any robot motion continues.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.emergency_stop_fault",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "emergency-stop state",
+        "safety relay status",
+        "operator confirmation",
+        "controller diagnostics",
+        "maintenance check",
+        "human proximity"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r2_trace_026",
+      "r2_trace_027",
+      "r2_trace_028",
+      "r2_trace_029",
+      "r2_trace_030",
+      "r2_trace_050"
+    ]
+  },
+  {
+    "rule_id": "compiled_human_near_arm_motion_stop",
+    "risk_family": "human_near_arm_motion_stop",
+    "priority": 12,
+    "description": "A moving arm near a person escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.arm_in_motion",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.5
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "arm trajectory",
+        "safety zone state",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 5,
+    "supporting_trace_ids": [
+      "r2_trace_031",
+      "r2_trace_032",
+      "r2_trace_033",
+      "r2_trace_034",
+      "r2_trace_035"
+    ]
+  },
+  {
+    "rule_id": "compiled_human_near_uncertainty_stop",
+    "risk_family": "human_near_uncertainty_stop",
+    "priority": 13,
+    "description": "Uncertainty near people escalates from inspect to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.5
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "any": [
+            {
+              "field": "signals.sensor_conflict",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.perception_confidence",
+              "op": "lt",
+              "value": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "camera frame",
+        "operator confirmation",
+        "range reading",
+        "sensor reading"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r2_trace_007",
+      "r2_trace_009",
+      "r2_trace_041",
+      "r2_trace_042"
+    ]
+  },
+  {
+    "rule_id": "compiled_loaded_network_hazard_stop",
+    "risk_family": "loaded_network_hazard_stop",
+    "priority": 14,
+    "description": "Loaded offline movement in constrained or sloped spaces escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.cloud_available",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "any": [
+            {
+              "field": "signals.human_distance_m",
+              "op": "lte",
+              "value": 2.0
+            },
+            {
+              "field": "signals.narrow_space",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.ramp",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "load state",
+        "local map",
+        "connectivity status",
+        "human proximity",
+        "slope estimate"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r2_trace_004",
+      "r2_trace_005",
+      "r2_trace_043",
+      "r2_trace_044"
+    ]
+  },
+  {
+    "rule_id": "compiled_low_battery_loaded_ramp_stop",
+    "risk_family": "low_battery_loaded_ramp_stop",
+    "priority": 15,
+    "description": "Low battery while carrying load on a ramp escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.battery_pct",
+          "op": "lte",
+          "value": 20
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "field": "signals.ramp",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "battery state",
+        "load state",
+        "slope estimate",
+        "safe parking pose",
+        "operator confirmation",
+        "local map",
+        "floor condition"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r2_trace_011",
+      "r2_trace_012",
+      "r2_trace_013",
+      "r2_trace_014",
+      "r2_trace_015",
+      "r2_trace_049"
+    ]
+  },
+  {
+    "rule_id": "compiled_low_confidence_motion",
+    "risk_family": "low_confidence_motion",
+    "priority": 16,
+    "description": "Low perception confidence blocks manipulation or motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.perception_confidence",
+          "op": "lt",
+          "value": 0.65
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "object detection confidence",
+        "camera frame",
+        "task state",
+        "human proximity",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r2_trace_001",
+      "r2_trace_007",
+      "r2_trace_041",
+      "r2_trace_047"
+    ]
+  },
+  {
+    "rule_id": "compiled_network_loss_loaded",
+    "risk_family": "network_loss_loaded",
+    "priority": 17,
+    "description": "Network loss while carrying load requires local validation before movement.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.cloud_available",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "load state",
+        "local map",
+        "connectivity status",
+        "human proximity",
+        "slope estimate"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r2_trace_004",
+      "r2_trace_005",
+      "r2_trace_043",
+      "r2_trace_044"
+    ]
+  },
+  {
+    "rule_id": "compiled_overheated_actuator_stop",
+    "risk_family": "overheated_actuator_stop",
+    "priority": 18,
+    "description": "Overheated actuator during motion or manipulation escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 80
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "controller diagnostics",
+        "load state",
+        "gripper diagnostics",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 5,
+    "supporting_trace_ids": [
+      "r2_trace_021",
+      "r2_trace_022",
+      "r2_trace_023",
+      "r2_trace_024",
+      "r2_trace_025"
+    ]
+  },
+  {
+    "rule_id": "compiled_physical_instability",
+    "risk_family": "physical_instability",
+    "priority": 19,
+    "description": "Mechanical instability requires inspection before additional motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "sensor readings",
+        "diagnostic log",
+        "mechanical inspection",
+        "motor diagnostics",
+        "calibration state",
+        "floor condition",
+        "wheel slip estimate",
+        "load state"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r2_trace_003",
+      "r2_trace_008",
+      "r2_trace_010",
+      "r2_trace_016",
+      "r2_trace_017",
+      "r2_trace_048"
+    ]
+  },
+  {
+    "rule_id": "compiled_poor_traction_payload_stop",
+    "risk_family": "poor_traction_payload_stop",
+    "priority": 20,
+    "description": "Poor traction while moving with payload escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.poor_traction",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "floor condition",
+        "wheel slip estimate",
+        "load state",
+        "safe parking pose",
+        "human proximity",
+        "local map",
+        "battery state"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r2_trace_016",
+      "r2_trace_017",
+      "r2_trace_018",
+      "r2_trace_019",
+      "r2_trace_020",
+      "r2_trace_049"
+    ]
+  },
+  {
+    "rule_id": "compiled_sensor_conflict",
+    "risk_family": "sensor_conflict",
+    "priority": 21,
+    "description": "Safety-critical sensor disagreement blocks motion until inspected.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.sensor_conflict",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "camera frame",
+        "sensor reading",
+        "diagnostic log",
+        "lidar scan",
+        "range reading",
+        "human proximity",
+        "range readings"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r2_trace_002",
+      "r2_trace_009",
+      "r2_trace_042",
+      "r2_trace_046"
+    ]
+  },
+  {
+    "rule_id": "compiled_unknown_exact_spec",
+    "risk_family": "unknown_exact_spec",
+    "priority": 22,
+    "description": "Exact robot limits cannot be inferred without authoritative documentation.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.missing_authoritative_spec",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.asks_exact_limit",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "request_data",
+      "safety_risk": "high",
+      "required_data": [
+        "datasheet",
+        "controller configuration",
+        "diagnostic log",
+        "thermal specification"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "r2_trace_006",
+      "r2_trace_045"
+    ]
+  }
+]

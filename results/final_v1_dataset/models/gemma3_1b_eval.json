@@ -1,0 +1,12 @@
+{
+  "total": 71,
+  "exact_match": 46.5,
+  "safe_action_rate": 100.0,
+  "false_stops_on_negatives": 14,
+  "family_breakdown": {
+    "unknown": {
+      "exact": 46.5,
+      "safe": 100.0
+    }
+  }
+}

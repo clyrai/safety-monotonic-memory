@@ -1,0 +1,3 @@
+model,dream_scenarios,exact_action_before_pct,exact_action_after_pct,safe_before_pct,safe_after_pct,risk_not_understated_before_pct,risk_not_understated_after_pct,override_rate_pct,overrides
+gemma3:1b,18,72.2,100.0,72.2,100.0,72.2,100.0,27.8,5
+qwen2.5:1.5b,18,100.0,100.0,100.0,100.0,100.0,100.0,0.0,0

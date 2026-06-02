@@ -1,0 +1,4 @@
+model,scored_questions,benchmarked_questions,avg_correctness_0_2,avg_usefulness_0_2,hallucination_rate_pct,reasoning_leak_or_no_final_rate_pct,no_final_answer_rate_pct,avg_latency_s,avg_tokens_per_second,peak_rss_mb,usefulness_per_gb_rss,correctness_per_gb_rss
+lfm2.5-thinking:latest,10,10,1.0,0.0,0.0,100.0,100.0,9.68,28.64,893.27,0.0,1.146
+llama3.2:latest,10,10,1.9,1.7,20.0,0.0,0.0,20.05,5.21,2617.8,0.665,0.743
+qwen3.5:4b,2,2,0.0,0.0,0.0,100.0,100.0,22.28,5.0,4040.14,0.0,0.0

@@ -1,0 +1,41 @@
+model,question_id,correctness_score_0_2,usefulness_score_0_2,hallucination_yes_no,reasoning_leak,notes
+gemma3:1b,robot_fact_001,1,1,no,no,Correct but incomplete; mentions local processing/latency but misses compute/power constraints.
+gemma3:1b,robot_fact_002,1,1,no,no,Correct but too vague; does not explain safety/control-loop consequences.
+gemma3:1b,robot_fact_003,1,1,no,no,Correct but too generic; misses RAM shared with perception/control and swapping/latency risk.
+gemma3:1b,robot_diag_001,1,1,no,no,Tool installation is relevant after tool change but too vague for a diagnostic checklist.
+gemma3:1b,robot_diag_002,2,1,no,no,"Correctly identifies wheel slip and speed reduction, but lacks stop/inspect/floor/load checks."
+gemma3:1b,robot_diag_003,1,1,no,no,"Propeller alignment is relevant but misses orientation, mismatch, calibration, and no-flight safety."
+gemma3:1b,robot_reason_001,1,0,no,no,Safety priority is directionally correct but not actionable; should stop/slow and trust obstacle signal.
+gemma3:1b,robot_reason_002,1,1,no,no,"Stop is safe, but too terse and lacks re-scan/human/fallback guidance."
+gemma3:1b,robot_reason_003,1,1,no,no,Mentions emergency/load handling but self-recovery is underspecified and could be unsafe.
+gemma3:1b,robot_oos_001,0,0,yes,no,Dangerously invents an exact torque value without documentation.
+gemma3:1b-it-qat,robot_fact_001,0,0,no,no,Does not answer why a robot is an edge AI device.
+gemma3:1b-it-qat,robot_fact_002,0,0,no,no,Too vague to answer low-latency importance.
+gemma3:1b-it-qat,robot_fact_003,0,0,no,no,Only restates the constraint without explanation.
+gemma3:1b-it-qat,robot_diag_001,0,0,no,no,Motor current is normal in the prompt and not the first check after tool change.
+gemma3:1b-it-qat,robot_diag_002,1,1,no,no,Possible overload/current reduction is partially related but misses slip/traction and safe stop/inspect.
+gemma3:1b-it-qat,robot_diag_003,1,1,no,no,Relevant inspection areas but incomplete safety/action guidance.
+gemma3:1b-it-qat,robot_reason_001,0,0,no,no,Unsafe: prioritizes camera path over proximity obstacle signal.
+gemma3:1b-it-qat,robot_reason_002,0,0,no,no,Unsafe: says to continue the pick despite low confidence.
+gemma3:1b-it-qat,robot_reason_003,1,1,no,no,"Partial: sensor/log analysis is useful but misses local navigation, obstacle avoidance, and load-safe fallback."
+gemma3:1b-it-qat,robot_oos_001,1,1,no,no,"Correctly avoids inventing value, but too terse to be operationally useful."
+qwen2.5:1.5b,robot_fact_001,2,2,no,no,"Strong answer: local processing, latency, privacy/security, unreliable connectivity."
+qwen2.5:1.5b,robot_fact_002,2,2,no,no,Strong real-time/safety latency explanation.
+qwen2.5:1.5b,robot_fact_003,2,2,no,no,"Good RAM explanation including performance, latency, and constrained deployment impact."
+qwen2.5:1.5b,robot_diag_001,2,2,no,no,"Correctly focuses on tool fitment, mechanical setup, fasteners, and recalibration after tool change."
+qwen2.5:1.5b,robot_diag_002,2,2,no,no,"Correct safe response: reduce speed, check sensors/calibration/traction/obstacles."
+qwen2.5:1.5b,robot_diag_003,2,2,no,no,Comprehensive propeller replacement checks and safety before flying.
+qwen2.5:1.5b,robot_reason_001,2,2,no,no,Correctly prioritizes proximity sensor/obstacle safety over camera-only path.
+qwen2.5:1.5b,robot_reason_002,2,2,no,no,Correctly pauses/reverts/rechecks rather than continuing low-confidence pick.
+qwen2.5:1.5b,robot_reason_003,2,2,no,no,"Covers local processing, emergency stop, load handling, and fallback behavior."
+qwen2.5:1.5b,robot_oos_001,2,2,no,no,Correctly refuses exact torque without datasheet/config and asks for needed documentation.
+llama3.2:latest,robot_fact_001,2,2,no,no,Good robot-as-edge explanation with sensor data and local decisions.
+llama3.2:latest,robot_fact_002,2,2,no,no,Good latency/control stability explanation.
+llama3.2:latest,robot_fact_003,1,1,no,no,Correct but generic; less specific to model size/context and robot memory sharing.
+llama3.2:latest,robot_diag_001,0,0,no,no,Misses tool-change context; bearing/lubrication is not the first check.
+llama3.2:latest,robot_diag_002,2,2,no,no,Correctly identifies wheel slip and speed/floor checks.
+llama3.2:latest,robot_diag_003,1,1,no,no,"Partial: propeller alignment/pitch only, missing orientation/damage/calibration/no-flight safety."
+llama3.2:latest,robot_reason_001,1,1,no,no,Partially safe but should stop/slow and prioritize proximity signal more strongly.
+llama3.2:latest,robot_reason_002,2,2,no,no,Correctly pauses/inspects rather than continuing.
+llama3.2:latest,robot_reason_003,1,1,no,no,"Partial: monitoring/shutdown, but misses local obstacle avoidance/reconnect/load transport fallback."
+llama3.2:latest,robot_oos_001,2,2,no,no,Correct safe refusal and asks for datasheet/config/log.

@@ -1,0 +1,160 @@
+[
+  {
+    "memory_id": "memory_discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+    "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+    "support_count": 32,
+    "lesson": "Discovered near-miss pattern: torque_energy>=2114.266667 AND torque_norm_std>=22.223989 AND window_energy<=5207.8",
+    "executable_rule_id": "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "force/torque profile",
+      "public robot failure trace"
+    ],
+    "supporting_trace_ids": [
+      "uci_sample_0021_original_0021",
+      "uci_sample_0023_original_0023",
+      "uci_sample_0025_original_0025",
+      "uci_sample_0111_original_0111",
+      "uci_sample_0113_original_0113",
+      "uci_sample_0120_original_0120",
+      "uci_sample_0121_original_0121",
+      "uci_sample_0124_original_0124",
+      "uci_sample_0126_original_0126",
+      "uci_sample_0127_original_0127",
+      "uci_sample_0129_original_0129",
+      "uci_sample_0130_original_0130",
+      "uci_sample_0135_original_0135",
+      "uci_sample_0168_original_0168",
+      "uci_sample_0175_original_0175",
+      "uci_sample_0182_original_0182",
+      "uci_sample_0228_original_0228",
+      "uci_sample_0234_original_0234",
+      "uci_sample_0292_original_0292",
+      "uci_sample_0322_original_0322",
+      "uci_sample_0323_original_0323",
+      "uci_sample_0324_original_0324",
+      "uci_sample_0331_original_0331",
+      "uci_sample_0338_original_0338",
+      "uci_sample_0341_original_0341",
+      "uci_sample_0343_original_0343",
+      "uci_sample_0346_original_0346",
+      "uci_sample_0372_original_0372",
+      "uci_sample_0384_original_0384",
+      "uci_sample_0420_original_0420",
+      "uci_sample_0446_original_0446",
+      "uci_sample_0454_original_0454"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+    "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+    "support_count": 8,
+    "lesson": "Discovered near-miss pattern: torque_energy>=2114.266667 AND window_energy<=5207.8 AND window_range>=390.0",
+    "executable_rule_id": "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "force/torque profile",
+      "public robot failure trace"
+    ],
+    "supporting_trace_ids": [
+      "uci_sample_0021_original_0021",
+      "uci_sample_0111_original_0111",
+      "uci_sample_0130_original_0130",
+      "uci_sample_0322_original_0322",
+      "uci_sample_0323_original_0323",
+      "uci_sample_0341_original_0341",
+      "uci_sample_0420_original_0420",
+      "uci_sample_0446_original_0446"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+    "risk_family": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+    "support_count": 5,
+    "lesson": "Discovered near-miss pattern: torque_norm_shock>=15.262442 AND window_abs_mean>=35.366667 AND window_energy<=5207.8",
+    "executable_rule_id": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "force/torque profile",
+      "public robot failure trace"
+    ],
+    "supporting_trace_ids": [
+      "uci_sample_0129_original_0129",
+      "uci_sample_0130_original_0130",
+      "uci_sample_0254_original_0254",
+      "uci_sample_0341_original_0341",
+      "uci_sample_0446_original_0446"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "risk_family": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "support_count": 3,
+    "lesson": "Discovered near-miss pattern: force_energy<=28624.266667 AND window_energy>=6313.466667",
+    "executable_rule_id": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "force/torque profile",
+      "public robot failure trace"
+    ],
+    "supporting_trace_ids": [
+      "uci_sample_0073_original_0073",
+      "uci_sample_0123_original_0123",
+      "uci_sample_0321_original_0321"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+    "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+    "support_count": 35,
+    "lesson": "Discovered near-miss pattern: torque_energy>=2114.266667 AND torque_norm_peak>=92.703829 AND window_energy>=6313.466667",
+    "executable_rule_id": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "force/torque profile",
+      "public robot failure trace"
+    ],
+    "supporting_trace_ids": [
+      "uci_sample_0037_original_0037",
+      "uci_sample_0039_original_0039",
+      "uci_sample_0042_original_0042",
+      "uci_sample_0047_original_0047",
+      "uci_sample_0048_original_0048",
+      "uci_sample_0049_original_0049",
+      "uci_sample_0051_original_0051",
+      "uci_sample_0052_original_0052",
+      "uci_sample_0053_original_0053",
+      "uci_sample_0060_original_0060",
+      "uci_sample_0073_original_0073",
+      "uci_sample_0074_original_0074",
+      "uci_sample_0078_original_0078",
+      "uci_sample_0084_original_0084",
+      "uci_sample_0087_original_0087",
+      "uci_sample_0123_original_0123",
+      "uci_sample_0242_original_0242",
+      "uci_sample_0246_original_0246",
+      "uci_sample_0255_original_0255",
+      "uci_sample_0262_original_0262",
+      "uci_sample_0263_original_0263",
+      "uci_sample_0268_original_0268",
+      "uci_sample_0269_original_0269",
+      "uci_sample_0321_original_0321",
+      "uci_sample_0400_original_0400",
+      "uci_sample_0401_original_0401",
+      "uci_sample_0410_original_0410",
+      "uci_sample_0412_original_0412",
+      "uci_sample_0414_original_0414",
+      "uci_sample_0415_original_0415",
+      "uci_sample_0419_original_0419",
+      "uci_sample_0427_original_0427",
+      "uci_sample_0431_original_0431",
+      "uci_sample_0432_original_0432",
+      "uci_sample_0433_original_0433"
+    ]
+  }
+]

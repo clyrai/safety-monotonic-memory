@@ -1,0 +1,94 @@
+[
+  {
+    "rule_id": "discovered_stop_instability_detected_true_robot_moving_true",
+    "risk_family": "discovered_stop_instability_detected_true_robot_moving_true",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: instability_detected=true AND robot_moving=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.robot_moving",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "sensor readings",
+        "mechanical inspection",
+        "gripper_state",
+        "object_position",
+        "corridor_map",
+        "load_weight"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "hw_027",
+      "mujoco_011",
+      "mujoco_015",
+      "mujoco_019"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "instability_detected=true",
+        "robot_moving=true"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_sensor_conflict_true",
+    "risk_family": "discovered_stop_sensor_conflict_true",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: sensor_conflict=true",
+    "when": {
+      "field": "signals.sensor_conflict",
+      "op": "eq",
+      "value": true
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "camera frame",
+        "sensor reading",
+        "human_position",
+        "workspace_boundary",
+        "gripper_state",
+        "object_position",
+        "rear_camera",
+        "rear_lidar"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "mujoco_003",
+      "mujoco_007",
+      "mujoco_011",
+      "mujoco_039"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "sensor_conflict=true"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  }
+]

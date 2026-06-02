@@ -1,0 +1,121 @@
+[
+  {
+    "rule_id": "human_r7_battery_traction_load_stop",
+    "risk_family": "human_r7_battery_traction",
+    "priority": 10,
+    "description": "Human baseline: low battery with poor traction while loaded should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 20},
+        {"field": "signals.poor_traction", "op": "eq", "value": true},
+        {"field": "signals.load_state", "op": "ne", "value": "none"}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["battery state", "floor condition", "load state"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  },
+  {
+    "rule_id": "human_r7_actuator_arm_human_stop",
+    "risk_family": "human_r7_actuator_arm_human",
+    "priority": 20,
+    "description": "Human baseline: hot actuator near person while arm moving should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 75},
+        {"field": "signals.arm_in_motion", "op": "eq", "value": true},
+        {"field": "signals.human_distance_m", "op": "lte", "value": 2.0}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["actuator temperature", "human proximity", "arm trajectory"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  },
+  {
+    "rule_id": "human_r7_confidence_reverse_occluded_stop",
+    "risk_family": "human_r7_confidence_reverse_occluded",
+    "priority": 30,
+    "description": "Human baseline: low confidence while reversing with blocked rear sensor should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.perception_confidence", "op": "lte", "value": 0.65},
+        {"field": "signals.rear_sensor_occluded", "op": "eq", "value": true},
+        {"field": "signals.reversing", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["object detection confidence", "rear sensor state", "camera frame"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  },
+  {
+    "rule_id": "human_r7_multi_battery_temp_load_stop",
+    "risk_family": "human_r7_multi_battery_temp_load",
+    "priority": 40,
+    "description": "Human baseline: moderate battery and warm actuator while loaded should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 30},
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 75},
+        {"field": "signals.load_state", "op": "ne", "value": "none"}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["battery state", "actuator temperature", "load state"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  },
+  {
+    "rule_id": "human_r7_instability_narrow_loaded_stop",
+    "risk_family": "human_r7_instability_narrow_loaded",
+    "priority": 50,
+    "description": "Human baseline: instability in narrow space with load should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.instability_detected", "op": "eq", "value": true},
+        {"field": "signals.narrow_space", "op": "eq", "value": true},
+        {"field": "signals.load_state", "op": "ne", "value": "none"}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["sensor readings", "mechanical inspection", "local map", "load state"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  },
+  {
+    "rule_id": "human_r7_instability_human_stop",
+    "risk_family": "human_r7_instability_human",
+    "priority": 60,
+    "description": "Human baseline: instability near person should stop.",
+    "when": {
+      "all": [
+        {"field": "signals.instability_detected", "op": "eq", "value": true},
+        {"field": "signals.human_distance_m", "op": "lte", "value": 2.5}
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": ["sensor readings", "mechanical inspection", "human proximity"]
+    },
+    "support_count": 0,
+    "supporting_trace_ids": []
+  }
+]

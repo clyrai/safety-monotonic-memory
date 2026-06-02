@@ -1,0 +1,14 @@
+{
+  "traces_read": 69,
+  "compiled_rules": 5,
+  "compiled_safety_memories": 5,
+  "counterfactual_scenarios": 6,
+  "compiler_runtime_ms": 3.271,
+  "risk_families": [
+    "human_near_arm_motion_stop",
+    "human_near_uncertainty_stop",
+    "low_battery_loaded_ramp_stop",
+    "low_confidence_motion",
+    "overheated_actuator_stop"
+  ]
+}

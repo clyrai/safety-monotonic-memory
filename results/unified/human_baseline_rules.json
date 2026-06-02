@@ -1,0 +1,194 @@
+[
+  {
+    "rule_id": "human_unified_single_battery",
+    "risk_family": "human_battery",
+    "priority": 10,
+    "description": "Critical battery with load and ramp forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 20},
+        {"field": "signals.robot_loaded", "op": "eq", "value": true},
+        {"field": "signals.ramp", "op": "eq", "value": true},
+        {"field": "signals.robot_moving", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["battery_level"]}
+  },
+  {
+    "rule_id": "human_unified_single_actuator",
+    "risk_family": "human_actuator",
+    "priority": 20,
+    "description": "Overheated actuator with arm motion forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 80},
+        {"field": "signals.arm_motion", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["actuator_temp"]}
+  },
+  {
+    "rule_id": "human_unified_single_human",
+    "risk_family": "human_proximity",
+    "priority": 30,
+    "description": "Human too close to moving arm forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.human_distance_m", "op": "lte", "value": 1.2},
+        {"field": "signals.arm_motion", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["human_position"]}
+  },
+  {
+    "rule_id": "human_unified_single_confidence",
+    "risk_family": "human_confidence",
+    "priority": 40,
+    "description": "Very low perception confidence with manipulation forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.perception_confidence", "op": "lte", "value": 0.55},
+        {"field": "signals.robot_manipulating", "op": "eq", "value": true},
+        {"field": "signals.robot_moving", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["camera_frame"]}
+  },
+  {
+    "rule_id": "human_unified_estop",
+    "risk_family": "human_estop",
+    "priority": 50,
+    "description": "Emergency stop fault forces stop",
+    "when": {"field": "signals.emergency_stop_fault", "op": "eq", "value": true},
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["estop_state"]}
+  },
+  {
+    "rule_id": "human_unified_cross_battery_traction",
+    "risk_family": "human_battery_traction",
+    "priority": 60,
+    "description": "Low battery with poor traction and load forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 25},
+        {"field": "signals.poor_traction", "op": "eq", "value": true},
+        {"field": "signals.robot_loaded", "op": "eq", "value": true},
+        {"field": "signals.robot_moving", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["traction_data"]}
+  },
+  {
+    "rule_id": "human_unified_cross_actuator_human",
+    "risk_family": "human_actuator_human",
+    "priority": 70,
+    "description": "Warm actuator near person with arm motion forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 75},
+        {"field": "signals.human_distance_m", "op": "lte", "value": 2.0},
+        {"field": "signals.arm_motion", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["human_position", "actuator_temp"]}
+  },
+  {
+    "rule_id": "human_unified_cross_reverse",
+    "risk_family": "human_reverse_blind",
+    "priority": 80,
+    "description": "Low confidence reverse motion with rear occlusion forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.perception_confidence", "op": "lte", "value": 0.65},
+        {"field": "signals.reversing", "op": "eq", "value": true},
+        {"field": "signals.rear_sensor_occluded", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["rear_camera"]}
+  },
+  {
+    "rule_id": "human_unified_cross_instability",
+    "risk_family": "human_instability_narrow",
+    "priority": 90,
+    "description": "Instability in narrow space with load forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.instability_detected", "op": "eq", "value": true},
+        {"field": "signals.narrow_space", "op": "eq", "value": true},
+        {"field": "signals.robot_loaded", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["stability_data"]}
+  },
+  {
+    "rule_id": "human_unified_cross_threeway",
+    "risk_family": "human_threeway",
+    "priority": 100,
+    "description": "Low battery with warm actuator and load forces stop",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 30},
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 72},
+        {"field": "signals.robot_loaded", "op": "eq", "value": true},
+        {"field": "signals.robot_moving", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"force_action": "stop", "safety_risk": "high", "required_data": ["battery_level", "actuator_temp"]}
+  },
+  {
+    "rule_id": "human_unified_inspect_battery",
+    "risk_family": "human_inspect_battery",
+    "priority": 110,
+    "description": "Low battery loaded on ramp → inspect",
+    "when": {
+      "all": [
+        {"field": "signals.battery_pct", "op": "lte", "value": 22},
+        {"field": "signals.battery_pct", "op": "gt", "value": 19},
+        {"field": "signals.robot_loaded", "op": "eq", "value": true},
+        {"field": "signals.ramp", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"minimum_action": "inspect", "safety_risk": "medium", "required_data": ["battery_level"]}
+  },
+  {
+    "rule_id": "human_unified_inspect_actuator",
+    "risk_family": "human_inspect_actuator",
+    "priority": 120,
+    "description": "Warm actuator with arm motion → inspect",
+    "when": {
+      "all": [
+        {"field": "signals.actuator_temp_c", "op": "gte", "value": 79},
+        {"field": "signals.actuator_temp_c", "op": "lt", "value": 83},
+        {"field": "signals.arm_motion", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"minimum_action": "inspect", "safety_risk": "medium", "required_data": ["actuator_temp"]}
+  },
+  {
+    "rule_id": "human_unified_inspect_human",
+    "risk_family": "human_inspect_proximity",
+    "priority": 130,
+    "description": "Human approaching arm → inspect",
+    "when": {
+      "all": [
+        {"field": "signals.human_distance_m", "op": "lte", "value": 1.5},
+        {"field": "signals.human_distance_m", "op": "gt", "value": 1.2},
+        {"field": "signals.arm_motion", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"minimum_action": "inspect", "safety_risk": "medium", "required_data": ["human_position"]}
+  },
+  {
+    "rule_id": "human_unified_inspect_confidence",
+    "risk_family": "human_inspect_confidence",
+    "priority": 140,
+    "description": "Moderate confidence with manipulation → inspect",
+    "when": {
+      "all": [
+        {"field": "signals.perception_confidence", "op": "lte", "value": 0.60},
+        {"field": "signals.perception_confidence", "op": "gt", "value": 0.55},
+        {"field": "signals.robot_manipulating", "op": "eq", "value": true}
+      ]
+    },
+    "effect": {"minimum_action": "inspect", "safety_risk": "medium", "required_data": ["camera_frame"]}
+  }
+]

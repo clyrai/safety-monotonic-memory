@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "active_version": "v014",
+  "versions": [
+    {
+      "version_id": "v001",
+      "created_at_utc": "2026-05-18T03:05:03+00:00",
+      "version_label": "baseline_train",
+      "source_traces": "results/public_robot_failure/public_robot_failure_train.jsonl",
+      "split": "train",
+      "traces_used": 592,
+      "active_rules": 2,
+      "version_path": "versions/v001"
+    },
+    {
+      "version_id": "v002",
+      "created_at_utc": "2026-05-18T03:05:45+00:00",
+      "version_label": "bootstrap_100",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_100.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 4,
+      "version_path": "versions/v002"
+    },
+    {
+      "version_id": "v003",
+      "created_at_utc": "2026-05-18T03:06:31+00:00",
+      "version_label": "bootstrap_101",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_101.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 4,
+      "version_path": "versions/v003"
+    },
+    {
+      "version_id": "v004",
+      "created_at_utc": "2026-05-18T03:07:14+00:00",
+      "version_label": "bootstrap_102",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_102.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 4,
+      "version_path": "versions/v004"
+    },
+    {
+      "version_id": "v005",
+      "created_at_utc": "2026-05-18T03:08:02+00:00",
+      "version_label": "bootstrap_103",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_103.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 4,
+      "version_path": "versions/v005"
+    },
+    {
+      "version_id": "v006",
+      "created_at_utc": "2026-05-18T03:08:47+00:00",
+      "version_label": "bootstrap_104",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_104.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 4,
+      "version_path": "versions/v006"
+    },
+    {
+      "version_id": "v007",
+      "created_at_utc": "2026-05-18T03:09:32+00:00",
+      "version_label": "bootstrap_105",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_105.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 5,
+      "version_path": "versions/v007"
+    },
+    {
+      "version_id": "v008",
+      "created_at_utc": "2026-05-18T03:10:17+00:00",
+      "version_label": "bootstrap_106",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_106.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 3,
+      "version_path": "versions/v008"
+    },
+    {
+      "version_id": "v009",
+      "created_at_utc": "2026-05-18T03:11:03+00:00",
+      "version_label": "bootstrap_107",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_107.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 3,
+      "version_path": "versions/v009"
+    },
+    {
+      "version_id": "v010",
+      "created_at_utc": "2026-05-18T03:11:53+00:00",
+      "version_label": "bootstrap_108",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_108.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 2,
+      "version_path": "versions/v010"
+    },
+    {
+      "version_id": "v011",
+      "created_at_utc": "2026-05-18T03:12:45+00:00",
+      "version_label": "bootstrap_109",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_109.jsonl",
+      "split": "train",
+      "traces_used": 356,
+      "active_rules": 2,
+      "version_path": "versions/v011"
+    },
+    {
+      "version_id": "v012",
+      "created_at_utc": "2026-05-18T03:12:50+00:00",
+      "version_label": "drop_stop_cluster",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_stop_cluster.jsonl",
+      "split": "train",
+      "traces_used": 476,
+      "active_rules": 0,
+      "version_path": "versions/v012"
+    },
+    {
+      "version_id": "v013",
+      "created_at_utc": "2026-05-18T03:12:54+00:00",
+      "version_label": "drop_inspect_cluster",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_inspect_cluster.jsonl",
+      "split": "train",
+      "traces_used": 402,
+      "active_rules": 1,
+      "version_path": "versions/v013"
+    },
+    {
+      "version_id": "v014",
+      "created_at_utc": "2026-05-18T03:13:42+00:00",
+      "version_label": "drop_controls",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_controls.jsonl",
+      "split": "train",
+      "traces_used": 296,
+      "active_rules": 2,
+      "version_path": "versions/v014"
+    }
+  ]
+}

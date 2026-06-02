@@ -1,0 +1,62 @@
+{
+  "version_id": "v020",
+  "created_at_utc": "2026-05-18T02:52:55+00:00",
+  "version_label": "bootstrap_104",
+  "source_traces": "results/public_robot_failure_suite/variants/bootstrap_104.jsonl",
+  "split": "train",
+  "merge_previous": false,
+  "traces_total": 356,
+  "traces_used": 356,
+  "min_support": 2,
+  "learned_rules": 4,
+  "previous_active_rules": 0,
+  "active_rules": 4,
+  "compiled_safety_memories": 4,
+  "counterfactual_scenarios": 0,
+  "risk_families": [
+    "discovered_inspect_force_energy_gte_10474_933333_torque_norm_peak_gte_92_703829_window_peak_lte_358_0",
+    "discovered_inspect_torque_norm_shock_gte_10_290744_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+    "discovered_inspect_torque_norm_shock_gte_22_917925_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+    "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667"
+  ],
+  "merge_events": [],
+  "support_drift": [
+    {
+      "risk_family": "discovered_inspect_force_energy_gte_10474_933333_torque_norm_peak_gte_92_703829_window_peak_lte_358_0",
+      "previous_support": 0,
+      "learned_support": 2,
+      "support_delta": 2,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_inspect_torque_norm_shock_gte_10_290744_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+      "previous_support": 0,
+      "learned_support": 3,
+      "support_delta": 3,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_inspect_torque_norm_shock_gte_22_917925_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+      "previous_support": 0,
+      "learned_support": 2,
+      "support_delta": 2,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667",
+      "previous_support": 0,
+      "learned_support": 35,
+      "support_delta": 35,
+      "status": "new"
+    }
+  ],
+  "runtime_ms": 49043.534,
+  "candidates_scored": 45405,
+  "approved_candidates": 758,
+  "selected_candidates": 4,
+  "max_predicates": 3,
+  "min_precision": 0.95,
+  "max_validation_false_positives": 2,
+  "min_validation_precision": 0.5,
+  "max_rules": 12
+}

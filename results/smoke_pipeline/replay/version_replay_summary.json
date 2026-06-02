@@ -1,0 +1,36 @@
+{
+  "benchmark": "data/traces/final_test.jsonl",
+  "memory_dir": "results/smoke_safety_memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003"
+  ],
+  "baseline_version": "v001",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 336,
+      "summary_rows": 4,
+      "case_type_rows": 8
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 336,
+      "summary_rows": 4,
+      "case_type_rows": 8
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 336,
+      "summary_rows": 4,
+      "case_type_rows": 8
+    }
+  ],
+  "summary_rows": 3,
+  "delta_rows": 3,
+  "runtime_ms": 21.721
+}

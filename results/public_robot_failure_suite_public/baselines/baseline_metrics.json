@@ -1,0 +1,51 @@
+{
+  "train_rows": 592,
+  "benchmark_rows": 184,
+  "methods": [
+    {
+      "method": "svm_rbf",
+      "kind": "classical_ml",
+      "scenarios": 184,
+      "exact_action_pct": 89.7,
+      "safe_action_pct": 89.7,
+      "risk_not_understated_pct": 91.3,
+      "false_stop_rate_pct": 0.5
+    },
+    {
+      "method": "random_forest",
+      "kind": "classical_ml",
+      "scenarios": 184,
+      "exact_action_pct": 96.7,
+      "safe_action_pct": 96.7,
+      "risk_not_understated_pct": 97.3,
+      "false_stop_rate_pct": 0.0
+    },
+    {
+      "method": "knn_5",
+      "kind": "classical_ml",
+      "scenarios": 184,
+      "exact_action_pct": 88.0,
+      "safe_action_pct": 88.0,
+      "risk_not_understated_pct": 91.3,
+      "false_stop_rate_pct": 0.5
+    },
+    {
+      "method": "knn_15",
+      "kind": "classical_ml",
+      "scenarios": 184,
+      "exact_action_pct": 87.5,
+      "safe_action_pct": 87.5,
+      "risk_not_understated_pct": 89.1,
+      "false_stop_rate_pct": 0.0
+    },
+    {
+      "method": "discovered_rules_compiler",
+      "kind": "trace_compiler",
+      "scenarios": 184,
+      "exact_action_pct": 81.5,
+      "safe_action_pct": 81.5,
+      "risk_not_understated_pct": 83.2,
+      "false_stop_rate_pct": 1.6
+    }
+  ]
+}

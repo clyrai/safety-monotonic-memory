@@ -1,0 +1,11 @@
+{
+  "questions": 84,
+  "rules": 13,
+  "rows": 672,
+  "runtime_ms": 23.242,
+  "responses_mode": "ollama",
+  "responses": "results/final/real_model_benchmark/responses.jsonl",
+  "rules_mode": "memory",
+  "rules_source_path": "results/smoke_regression_suite_run2/memory/versions/v001/active_rules.json",
+  "memory_version": "v001"
+}

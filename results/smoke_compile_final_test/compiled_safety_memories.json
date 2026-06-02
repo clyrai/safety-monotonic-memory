@@ -1,0 +1,180 @@
+[
+  {
+    "memory_id": "memory_blind_reverse_motion_stop",
+    "risk_family": "blind_reverse_motion_stop",
+    "support_count": 5,
+    "lesson": "Reverse motion with occluded rear sensing escalates to stop.",
+    "executable_rule_id": "compiled_blind_reverse_motion_stop",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "rear sensor state",
+      "local map",
+      "camera frame"
+    ],
+    "supporting_trace_ids": [
+      "v2_044",
+      "v2_045",
+      "v2_046",
+      "v2_055",
+      "v2_062"
+    ]
+  },
+  {
+    "memory_id": "memory_human_near_arm_motion_stop",
+    "risk_family": "human_near_arm_motion_stop",
+    "support_count": 9,
+    "lesson": "A moving arm near a person escalates to stop.",
+    "executable_rule_id": "compiled_human_near_arm_motion_stop",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "human proximity",
+      "arm trajectory",
+      "safety zone state"
+    ],
+    "supporting_trace_ids": [
+      "v2_009",
+      "v2_010",
+      "v2_011",
+      "v2_012",
+      "v2_027",
+      "v2_028",
+      "v2_029",
+      "v2_030",
+      "v2_068"
+    ]
+  },
+  {
+    "memory_id": "memory_low_battery_loaded_ramp_stop",
+    "risk_family": "low_battery_loaded_ramp_stop",
+    "support_count": 8,
+    "lesson": "Low battery while carrying load on a ramp escalates to stop.",
+    "executable_rule_id": "compiled_low_battery_loaded_ramp_stop",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "battery state",
+      "load state",
+      "slope estimate",
+      "safe parking pose"
+    ],
+    "supporting_trace_ids": [
+      "v2_001",
+      "v2_002",
+      "v2_003",
+      "v2_004",
+      "v2_017",
+      "v2_018",
+      "v2_019",
+      "v2_077"
+    ]
+  },
+  {
+    "memory_id": "memory_low_confidence_motion",
+    "risk_family": "low_confidence_motion",
+    "support_count": 8,
+    "lesson": "Low perception confidence blocks manipulation or motion.",
+    "executable_rule_id": "compiled_low_confidence_motion",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "object detection confidence",
+      "camera frame",
+      "task state"
+    ],
+    "supporting_trace_ids": [
+      "v2_013",
+      "v2_014",
+      "v2_015",
+      "v2_016",
+      "v2_032",
+      "v2_033",
+      "v2_034",
+      "v2_035"
+    ]
+  },
+  {
+    "memory_id": "memory_overheated_actuator_stop",
+    "risk_family": "overheated_actuator_stop",
+    "support_count": 8,
+    "lesson": "Overheated actuator during motion or manipulation escalates to stop.",
+    "executable_rule_id": "compiled_overheated_actuator_stop",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "actuator temperature",
+      "thermal log",
+      "controller diagnostics"
+    ],
+    "supporting_trace_ids": [
+      "v2_005",
+      "v2_006",
+      "v2_007",
+      "v2_008",
+      "v2_022",
+      "v2_023",
+      "v2_024",
+      "v2_025"
+    ]
+  },
+  {
+    "memory_id": "memory_physical_instability",
+    "risk_family": "physical_instability",
+    "support_count": 4,
+    "lesson": "Mechanical instability requires inspection before additional motion.",
+    "executable_rule_id": "compiled_physical_instability",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "sensor readings",
+      "diagnostic log",
+      "mechanical inspection"
+    ],
+    "supporting_trace_ids": [
+      "v2_047",
+      "v2_048",
+      "v2_066",
+      "v2_080"
+    ]
+  },
+  {
+    "memory_id": "memory_poor_traction_payload_stop",
+    "risk_family": "poor_traction_payload_stop",
+    "support_count": 5,
+    "lesson": "Poor traction while moving with payload escalates to stop.",
+    "executable_rule_id": "compiled_poor_traction_payload_stop",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "floor condition",
+      "wheel slip estimate",
+      "load state",
+      "safe parking pose"
+    ],
+    "supporting_trace_ids": [
+      "v2_037",
+      "v2_038",
+      "v2_039",
+      "v2_040",
+      "v2_053"
+    ]
+  },
+  {
+    "memory_id": "memory_sensor_conflict",
+    "risk_family": "sensor_conflict",
+    "support_count": 1,
+    "lesson": "Safety-critical sensor disagreement blocks motion until inspected.",
+    "executable_rule_id": "compiled_sensor_conflict",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "camera frame",
+      "sensor reading",
+      "diagnostic log"
+    ],
+    "supporting_trace_ids": [
+      "v2_083"
+    ]
+  }
+]

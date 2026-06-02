@@ -1,0 +1,12 @@
+{
+  "traces_read": 73,
+  "validation_rows": 47,
+  "primitive_predicates": 25,
+  "candidates_scored": 8715,
+  "approved_candidates": 751,
+  "selected_rules": 2,
+  "min_support": 2,
+  "min_precision": 1.0,
+  "max_validation_false_positives": 0,
+  "runtime_ms": 4909.5
+}

@@ -1,0 +1,11 @@
+{
+  "label": "idle_test",
+  "duration_s": 5.0,
+  "command_rc": 0,
+  "power_text_path": "results/safety_memory_paper/energy/idle_test_powermetrics.txt",
+  "cpu_power": null,
+  "gpu_power": null,
+  "ane_power": null,
+  "package_power": null,
+  "cpu_freq": null
+}

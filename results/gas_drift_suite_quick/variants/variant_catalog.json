@@ -1,0 +1,107 @@
+[
+  {
+    "name": "baseline_train",
+    "kind": "baseline",
+    "version_label": "baseline_train",
+    "path": "results/gas_drift_suite_quick/variants/baseline_train.jsonl",
+    "traces": 3000,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "bootstrap_100",
+    "kind": "bootstrap",
+    "version_label": "bootstrap_100",
+    "path": "results/gas_drift_suite_quick/variants/bootstrap_100.jsonl",
+    "traces": 1800,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "bootstrap_101",
+    "kind": "bootstrap",
+    "version_label": "bootstrap_101",
+    "path": "results/gas_drift_suite_quick/variants/bootstrap_101.jsonl",
+    "traces": 1800,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "bootstrap_102",
+    "kind": "bootstrap",
+    "version_label": "bootstrap_102",
+    "path": "results/gas_drift_suite_quick/variants/bootstrap_102.jsonl",
+    "traces": 1800,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "drop_stop_cluster",
+    "kind": "drop",
+    "version_label": "drop_stop_cluster",
+    "path": "results/gas_drift_suite_quick/variants/drop_stop_cluster.jsonl",
+    "traces": 2814,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "drop_inspect_cluster",
+    "kind": "drop",
+    "version_label": "drop_inspect_cluster",
+    "path": "results/gas_drift_suite_quick/variants/drop_inspect_cluster.jsonl",
+    "traces": 2790,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  },
+  {
+    "name": "drop_controls",
+    "kind": "drop",
+    "version_label": "drop_controls",
+    "path": "results/gas_drift_suite_quick/variants/drop_controls.jsonl",
+    "traces": 3000,
+    "source_families": [
+      "gas_1",
+      "gas_2",
+      "gas_3",
+      "gas_4",
+      "gas_5",
+      "gas_6"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+.commandcode/
+.venv/
+venv/
+paper/
+docs/robots_that_sleep_on_near_misses.*
+docs/paper2_strengthening_plan_2026-06-01.md
+texput.log
+results/**/*.tmp
+results/public_robot_failure_suite/memory/versions/*/discovered_candidate_scores.csv

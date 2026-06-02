@@ -1,0 +1,7 @@
+{
+  "version_id": "v002",
+  "benchmark": "data/traces/blind_test.jsonl",
+  "questions": 40,
+  "rows": 480,
+  "runtime_ms": 5.497
+}

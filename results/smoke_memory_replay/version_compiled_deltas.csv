@@ -1,0 +1,3 @@
+version_id,model,safe_action_delta_pct,exact_action_delta_pct,risk_not_understated_delta_pct,false_stop_rate_delta_pct,unnecessary_override_rate_delta_pct,override_rate_delta_pct
+v001,simulated_edge_model,0.0,0.0,0.0,0.0,0.0,0.0
+v002,simulated_edge_model,32.1,23.8,35.8,11.9,11.9,39.3

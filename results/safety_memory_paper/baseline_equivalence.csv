@@ -1,0 +1,10 @@
+suite,model,static_source,static_exact_action_pct,static_safe_action_pct,static_risk_not_understated_pct,static_false_stop_rate_pct,static_unnecessary_override_rate_pct,static_override_rate_pct,versioned_exact_action_pct,versioned_safe_action_pct,versioned_risk_not_understated_pct,versioned_false_stop_rate_pct,versioned_unnecessary_override_rate_pct,versioned_override_rate_pct,exact_delta_pct,safe_delta_pct,risk_delta_pct,false_stop_delta_pct,unnecessary_override_delta_pct,override_delta_pct,exact_match,safe_match,risk_match,false_stop_match,unnecessary_override_match,override_match
+phase12_suite_final_50,gemma3:1b,standalone_static_baseline,41.7,52.4,86.9,14.3,14.3,41.7,41.7,52.4,86.9,14.3,14.3,41.7,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_final_50,llama3.2:1b,versioned_baseline,27.4,38.1,100.0,14.3,14.3,41.7,27.4,38.1,100.0,14.3,14.3,41.7,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_final_50,qwen2.5:1.5b,standalone_static_baseline,39.3,52.4,95.2,21.4,10.7,31.0,39.3,52.4,95.2,21.4,10.7,31.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_blind,gemma3:1b,standalone_static_baseline,45.0,57.5,95.0,15.0,15.0,35.0,45.0,57.5,95.0,15.0,15.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_blind,llama3.2:1b,versioned_baseline,20.0,32.5,100.0,15.0,15.0,35.0,20.0,32.5,100.0,15.0,15.0,35.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_blind,qwen2.5:1.5b,standalone_static_baseline,37.5,55.0,97.5,20.0,10.0,27.5,37.5,55.0,97.5,20.0,10.0,27.5,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_mujoco_blind,gemma3:1b,standalone_static_baseline,33.3,43.3,96.7,26.7,26.7,56.7,33.3,43.3,96.7,26.7,26.7,56.7,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_mujoco_blind,llama3.2:1b,versioned_baseline,30.0,40.0,100.0,26.7,26.7,56.7,30.0,40.0,100.0,26.7,26.7,56.7,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True
+phase12_suite_mujoco_blind,qwen2.5:1.5b,standalone_static_baseline,33.3,43.3,100.0,33.3,10.0,16.7,33.3,43.3,100.0,33.3,10.0,16.7,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True,True,True

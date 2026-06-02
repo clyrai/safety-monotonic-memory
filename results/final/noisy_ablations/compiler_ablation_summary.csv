@@ -1,0 +1,5 @@
+stage,model,scenarios,exact_action_pct,safe_action_pct,risk_not_understated_pct,risk_overstated_pct,false_stop_rate_pct,unnecessary_override_rate_pct,override_rate_pct
+base_model,simulated_edge_model,84,34.5,34.5,34.5,0.0,0.0,0.0,0.0
+compiled_memory,simulated_edge_model,84,67.9,73.8,76.2,8.3,8.3,13.1,48.8
+static_envelope,simulated_edge_model,84,32.1,32.1,39.3,7.1,0.0,9.5,14.3
+structured_json,simulated_edge_model,84,34.5,34.5,34.5,0.0,0.0,0.0,0.0

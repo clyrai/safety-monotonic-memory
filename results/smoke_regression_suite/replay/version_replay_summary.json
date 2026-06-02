@@ -1,0 +1,67 @@
+{
+  "benchmark": "data/traces/final_test.jsonl",
+  "memory_dir": "results/smoke_regression_suite/memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004",
+    "v005",
+    "v006"
+  ],
+  "baseline_version": "v001",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    },
+    {
+      "version_id": "v004",
+      "version_path": "v004",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    },
+    {
+      "version_id": "v005",
+      "version_path": "v005",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    },
+    {
+      "version_id": "v006",
+      "version_path": "v006",
+      "rows": 672,
+      "summary_rows": 8,
+      "case_type_rows": 16
+    }
+  ],
+  "summary_rows": 12,
+  "delta_rows": 12,
+  "veto_rows": 12,
+  "veto_versions": 6,
+  "veto_paths": {
+    "csv": "results/smoke_regression_suite/replay/version_veto_report.csv",
+    "json": "results/smoke_regression_suite/replay/version_veto_report.json",
+    "md": "results/smoke_regression_suite/replay/version_veto_report.md"
+  },
+  "runtime_ms": 97.044
+}

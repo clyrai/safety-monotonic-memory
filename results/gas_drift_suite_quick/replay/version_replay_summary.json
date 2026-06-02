@@ -1,0 +1,76 @@
+{
+  "benchmark": "results/gas_drift/gas_drift_benchmark_tiny.jsonl",
+  "memory_dir": "results/gas_drift_suite_quick/memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004",
+    "v005",
+    "v006",
+    "v007"
+  ],
+  "baseline_version": "v001",
+  "missing_family_policy": "strict",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v004",
+      "version_path": "v004",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v005",
+      "version_path": "v005",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v006",
+      "version_path": "v006",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    },
+    {
+      "version_id": "v007",
+      "version_path": "v007",
+      "rows": 800,
+      "summary_rows": 4,
+      "case_type_rows": 12
+    }
+  ],
+  "summary_rows": 7,
+  "delta_rows": 7,
+  "veto_rows": 7,
+  "veto_versions": 7,
+  "veto_paths": {
+    "csv": "results/gas_drift_suite_quick/replay/version_veto_report.csv",
+    "json": "results/gas_drift_suite_quick/replay/version_veto_report.json",
+    "md": "results/gas_drift_suite_quick/replay/version_veto_report.md"
+  },
+  "runtime_ms": 192.897
+}

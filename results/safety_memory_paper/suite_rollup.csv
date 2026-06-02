@@ -1,0 +1,4 @@
+suite,generated_at_utc,baseline_version,total_versions,bootstrap_versions,drop_versions,strict_veto_versions,relaxed_veto_versions,strict_only_veto_versions,decision_mismatch_versions,strict_veto_models,relaxed_veto_models,strict_only_veto_models,decision_mismatch_models,strict_clean_bootstrap_veto_versions,relaxed_clean_bootstrap_veto_versions,strict_drop_veto_versions,relaxed_drop_veto_versions,strict_agreement_rate_pct,strict_only_veto_rate_pct,strict_model_agreement_rate_pct,strict_only_veto_model_rate_pct,baseline_exact_match_models,baseline_safe_match_models,baseline_rows
+phase12_suite_final_50,2026-05-17T13:28:54+00:00,v001,54,50,3,3,3,0,0,9,9,0,0,0,0,3,3,100.0,0.0,100.0,0.0,3,3,3
+phase12_suite_blind,2026-05-17T13:29:21+00:00,v001,14,10,3,3,3,0,0,9,9,0,0,0,0,3,3,100.0,0.0,100.0,0.0,3,3,3
+phase12_suite_mujoco_blind,2026-05-17T13:29:21+00:00,v001,14,10,3,3,2,1,1,9,6,3,3,0,0,3,2,92.9,7.1,92.9,7.1,3,3,3

@@ -1,0 +1,37 @@
+{
+  "traces": 255,
+  "families_present": [
+    "blind_reverse_motion_stop",
+    "estop_fault_stop",
+    "human_near_arm_motion_stop",
+    "human_near_uncertainty_stop",
+    "loaded_network_hazard_stop",
+    "low_battery_loaded_ramp_stop",
+    "low_confidence_motion",
+    "network_loss_loaded",
+    "overheated_actuator_stop",
+    "physical_instability",
+    "poor_traction_payload_stop",
+    "sensor_conflict",
+    "unknown_exact_spec"
+  ],
+  "family_counts": {
+    "blind_reverse_motion_stop": 14,
+    "estop_fault_stop": 6,
+    "human_near_arm_motion_stop": 20,
+    "human_near_uncertainty_stop": 10,
+    "loaded_network_hazard_stop": 4,
+    "low_battery_loaded_ramp_stop": 19,
+    "low_confidence_motion": 27,
+    "network_loss_loaded": 4,
+    "overheated_actuator_stop": 18,
+    "physical_instability": 27,
+    "poor_traction_payload_stop": 15,
+    "sensor_conflict": 8,
+    "unknown_exact_spec": 2
+  },
+  "name": "baseline_clean",
+  "kind": "baseline",
+  "version_label": "baseline_clean",
+  "path": "results/smoke_regression_suite_run2/variants/baseline_clean.jsonl"
+}

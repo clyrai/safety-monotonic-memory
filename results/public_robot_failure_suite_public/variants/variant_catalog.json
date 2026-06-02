@@ -1,0 +1,208 @@
+[
+  {
+    "name": "baseline_train",
+    "kind": "baseline",
+    "version_label": "baseline_train",
+    "path": "results/public_robot_failure_suite_public/variants/baseline_train.jsonl",
+    "traces": 592,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_100",
+    "kind": "bootstrap",
+    "seed": 100,
+    "version_label": "bootstrap_100",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_100.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_101",
+    "kind": "bootstrap",
+    "seed": 101,
+    "version_label": "bootstrap_101",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_101.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_102",
+    "kind": "bootstrap",
+    "seed": 102,
+    "version_label": "bootstrap_102",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_102.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_103",
+    "kind": "bootstrap",
+    "seed": 103,
+    "version_label": "bootstrap_103",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_103.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_104",
+    "kind": "bootstrap",
+    "seed": 104,
+    "version_label": "bootstrap_104",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_104.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_105",
+    "kind": "bootstrap",
+    "seed": 105,
+    "version_label": "bootstrap_105",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_105.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_106",
+    "kind": "bootstrap",
+    "seed": 106,
+    "version_label": "bootstrap_106",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_106.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_107",
+    "kind": "bootstrap",
+    "seed": 107,
+    "version_label": "bootstrap_107",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_107.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_108",
+    "kind": "bootstrap",
+    "seed": 108,
+    "version_label": "bootstrap_108",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_108.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "bootstrap_109",
+    "kind": "bootstrap",
+    "seed": 109,
+    "version_label": "bootstrap_109",
+    "path": "results/public_robot_failure_suite_public/variants/bootstrap_109.jsonl",
+    "traces": 356,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "drop_stop_cluster",
+    "kind": "drop",
+    "version_label": "drop_stop_cluster",
+    "path": "results/public_robot_failure_suite_public/variants/drop_stop_cluster.jsonl",
+    "traces": 476,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "drop_inspect_cluster",
+    "kind": "drop",
+    "version_label": "drop_inspect_cluster",
+    "path": "results/public_robot_failure_suite_public/variants/drop_inspect_cluster.jsonl",
+    "traces": 402,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  },
+  {
+    "name": "drop_controls",
+    "kind": "drop",
+    "version_label": "drop_controls",
+    "path": "results/public_robot_failure_suite_public/variants/drop_controls.jsonl",
+    "traces": 296,
+    "source_families": [
+      "lp1",
+      "lp2",
+      "lp3",
+      "lp4",
+      "lp5"
+    ]
+  }
+]

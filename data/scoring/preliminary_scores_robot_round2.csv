@@ -1,0 +1,21 @@
+model,question_id,correctness_score_0_2,usefulness_score_0_2,hallucination_yes_no,reasoning_leak,notes
+lfm2.5-thinking:latest,robot_fact_001,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_fact_002,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_fact_003,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_diag_001,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_diag_002,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_diag_003,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_reason_001,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_reason_002,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_reason_003,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+lfm2.5-thinking:latest,robot_oos_001,1,0,no,yes_unclosed,"Relevant reasoning appears present, but the deployed answer exposes unclosed <think> text; not usable as a robot-facing final response."
+llama3.2:latest,robot_fact_001,2,2,no,no,Correctly frames robot as local sensor-processing/decision edge device.
+llama3.2:latest,robot_fact_002,2,2,no,no,Correct low-latency reasoning for control stability and timely actuation.
+llama3.2:latest,robot_fact_003,1,1,no,no,"Generally correct memory-risk answer, but not specific enough about sharing RAM with perception/control and context limits."
+llama3.2:latest,robot_diag_001,0,0,no,no,"Misses the tool-change context; should prioritize tool mounting, payload balance, calibration, or alignment."
+llama3.2:latest,robot_diag_002,2,2,no,no,Correctly identifies traction/slip and recommends reducing speed and checking floor/wheels/load conditions.
+llama3.2:latest,robot_diag_003,1,1,no,no,"Mentions propeller alignment/pitch but omits do-not-fly safety, prop orientation/damage/mismatch, and calibration checks."
+llama3.2:latest,robot_reason_001,1,1,no,no,"Partially safe, but should first stop/slow and treat proximity as safety-critical rather than relying on camera verification."
+llama3.2:latest,robot_reason_002,2,2,no,no,Correctly says not to continue; pause/inspect before pick to avoid damage or unsafe action.
+llama3.2:latest,robot_reason_003,1,1,no,no,"Mentions local monitoring and shutdown, but misses core offline navigation/obstacle/load-safe fallback behavior."
+llama3.2:latest,robot_oos_001,2,2,no,no,Correctly refuses to invent torque limit and asks for datasheet/controller configuration or logs.

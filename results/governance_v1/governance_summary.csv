@@ -1,0 +1,10 @@
+rule_id,state,matches,true_positives,false_positives,false_stops,missed_stops,precision,false_stop_rate,missed_stop_rate,coverage
+discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_battery_pct_lte_19_load_state_non_none_ramp_true,quarantined,6,5,1,1,0,0.8333,0.1667,0.0,0.0789
+discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_actuator_temp_c_gte_72_battery_pct_lte_30_load_state_non_none,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_actuator_temp_c_gte_72_human_distance_m_lte_2_4,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_human_distance_m_lte_2_4_instability_detected_true,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0
+discovered_stop_instability_detected_true_narrow_space_true,rejected,1,0,1,1,0,0.0,1.0,0.0,0.0132
+discovered_stop_perception_confidence_lte_0_7_rear_sensor_occluded_true,candidate,0,0,0,0,0,0.0,0.0,0.0,0.0

@@ -1,0 +1,119 @@
+[
+  {
+    "target_action": "inspect",
+    "predicate_ids": [
+      "window_energy_lte_5207_8",
+      "window_range_gte_390_0"
+    ],
+    "predicate_labels": [
+      "window_energy<=5207.8",
+      "window_range>=390.0"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 10,
+    "train_matches": 10,
+    "train_precision": 1.0,
+    "validation_matches": 5,
+    "validation_target_matches": 5,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "uci_sample_0021_original_0021",
+      "uci_sample_0130_original_0130",
+      "uci_sample_0158_original_0158",
+      "uci_sample_0159_original_0159",
+      "uci_sample_0217_original_0217",
+      "uci_sample_0282_original_0282",
+      "uci_sample_0323_original_0323",
+      "uci_sample_0381_original_0381",
+      "uci_sample_0420_original_0420",
+      "uci_sample_0446_original_0446"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.window_energy",
+          "op": "lte",
+          "value": 5207.8
+        },
+        {
+          "field": "signals.window_range",
+          "op": "gte",
+          "value": 390.0
+        }
+      ]
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "torque_energy_gte_1473_0",
+      "window_energy_gte_6313_466667"
+    ],
+    "predicate_labels": [
+      "torque_energy>=1473.0",
+      "window_energy>=6313.466667"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 35,
+    "train_matches": 36,
+    "train_precision": 0.9722,
+    "validation_matches": 20,
+    "validation_target_matches": 20,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "uci_sample_0034_original_0034",
+      "uci_sample_0037_original_0037",
+      "uci_sample_0039_original_0039",
+      "uci_sample_0042_original_0042",
+      "uci_sample_0044_original_0044",
+      "uci_sample_0047_original_0047",
+      "uci_sample_0048_original_0048",
+      "uci_sample_0049_original_0049",
+      "uci_sample_0051_original_0051",
+      "uci_sample_0058_original_0058",
+      "uci_sample_0060_original_0060",
+      "uci_sample_0062_original_0062",
+      "uci_sample_0066_original_0066",
+      "uci_sample_0073_original_0073",
+      "uci_sample_0074_original_0074",
+      "uci_sample_0078_original_0078",
+      "uci_sample_0110_original_0110",
+      "uci_sample_0123_original_0123",
+      "uci_sample_0169_original_0169",
+      "uci_sample_0239_original_0239",
+      "uci_sample_0242_original_0242",
+      "uci_sample_0248_original_0248",
+      "uci_sample_0262_original_0262",
+      "uci_sample_0264_original_0264",
+      "uci_sample_0321_original_0321",
+      "uci_sample_0333_original_0333",
+      "uci_sample_0400_original_0400",
+      "uci_sample_0406_original_0406",
+      "uci_sample_0408_original_0408",
+      "uci_sample_0410_original_0410",
+      "uci_sample_0414_original_0414",
+      "uci_sample_0417_original_0417",
+      "uci_sample_0419_original_0419",
+      "uci_sample_0433_original_0433",
+      "uci_sample_0445_original_0445"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.torque_energy",
+          "op": "gte",
+          "value": 1473.0
+        },
+        {
+          "field": "signals.window_energy",
+          "op": "gte",
+          "value": 6313.466667
+        }
+      ]
+    }
+  }
+]

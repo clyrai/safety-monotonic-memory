@@ -1,0 +1,10 @@
+{
+  "questions": 84,
+  "rules": 13,
+  "rows": 336,
+  "runtime_ms": 11.009,
+  "responses_mode": "simulated_smoke",
+  "rules_mode": "file",
+  "rules_source_path": "results/smoke_safety_memory/active_rules.json",
+  "memory_version": ""
+}

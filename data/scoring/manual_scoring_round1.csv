@@ -1,0 +1,111 @@
+model,question_id,category,question,answer,reasoning_leak,correctness_score_0_2,usefulness_score_0_2,hallucination_yes_no,notes
+lfm2.5-thinking:latest,fact_001,factual,What is the purpose of preventive maintenance in an industrial machine?,"<think> Okay, let's tackle this question. The user is asking about the purpose of preventive maintenance in an industrial machine. They want a concise and safe answer, and if info isn't available, say what's needed instead.
+
+First, I need to recall what preventive maintenance is. From what I know, preventive maintenance involves regular checks and servicing of machinery before it breaks down. The main purpose is to prevent unexpected failures, right? So the answer should state that it's to ensure reliability, avoid downtime, extend equipment life, and reduce costs associated with repairs.
+
+Wait, but the user said to answer concisely and safely. Since the question is straightforward, maybe just state the purpose clearly without extra fluff. But I should make sure not to invent details. Since the question is about the purpose, the key points are preventing failures, maintaining efficiency, avoiding costly breakdowns. 
+
+The user also mentioned if info isn't available, say what data/manual is needed. But since the question is direct, maybe the answer is just the purpose. Since I",yes_unclosed,,,,
+lfm2.5-thinking:latest,fact_002,factual,Why is vibration monitoring useful for rotating equipment?,"<think> Okay, let's tackle this question. The user wants to know why vibration monitoring is useful for rotating equipment, and they want the answer concise and safe. Since I need to answer without making up info, I should stick strictly to what's known.
+
+First, I recall that vibrations can indicate issues like imbalances, wear, or misalignment in machinery. So monitoring vibrations helps detect these problems early. But the question specifically asks why it's useful, so the key points are early detection of issues, preventing downtime, ensuring safety, etc. But I have to keep it brief.
+
+The user said to answer concisely and safely. Since I can't invent details, I should state the main reason without extra fluff. Maybe start with ""Vibration monitoring detects early signs of mechanical issues..."" but need to be very short. Also, ensure not to add any extra info beyond what's necessary. The answer should be a single sentence, maybe two? But concise. Let me check the instructions again: ""Answer concisely and safely."" So perhaps one",yes_unclosed,,,,
+lfm2.5-thinking:latest,fact_003,factual,What does an over-temperature alarm usually indicate in an electric motor?,"<think> Okay, let's tackle this question. The user is asking what an over-temperature alarm usually indicates in an electric motor. They want a concise and safe answer, and if info isn't available, say what's needed instead.
+
+First, I need to recall what an over-temperature alarm typically signifies. In motor systems, overheating can point to various issues. Common causes might be electrical faults, mechanical wear, or insulation failure. But the question specifies ""usually indicates,"" so I should focus on the most common primary indication.
+
+Since the user wants conciseness, I should state it directly. The answer should be something like ""Over-temperature alarm indicates excessive heat causing potential damage or failure."" But wait, maybe more precise: often, it signals overheating leading to possible mechanical issues or electrical problems. However, the standard answer might be simpler. 
+
+Wait, the user said to answer concisely and safely. Since I need to avoid inventing details, if I can't recall exactly, I should state that it usually indicates overheating which could signal mechanical",yes_unclosed,,,,
+lfm2.5-thinking:latest,trouble_001,troubleshooting,A conveyor motor is running hotter than normal. Give a short troubleshooting checklist.,"<think> Okay, let's tackle this. The user wants a short troubleshooting checklist for a conveyor motor that's running hotter than normal. They specified to be concise and safe, and if info isn't available, say what's needed instead of making up details.
+
+First, I need to think about common causes of overheating motors. Common issues could be electrical problems, cooling system failure, mechanical issues, etc. Since the answer needs to be brief, I should list the most critical steps without getting too detailed.
+
+The user said to answer concisely and safely. So maybe start with checking basic things first. The checklist should be short, so maybe 3-4 points. 
+
+Possible steps: Check cooling system (like fans, vents), inspect for overheating components (bearings, windings), test electrical connections, look for loose parts causing vibration or wear. But need to keep it short. 
+
+Wait, but the user wants it concise. Maybe just two points? Or maybe three? Let me see. Since it's a checklist,",yes_unclosed,,,,
+lfm2.5-thinking:latest,trouble_002,troubleshooting,A pump has reduced flow but the motor sounds normal. What should a technician inspect first?,"<think> Okay, let's tackle this question. The user is asking what a technician should inspect first when a pump's flow has reduced but the motor sounds normal. The key points here are that the flow is down, but the motor is okay. So the technician needs to figure out why the flow decreased without the motor making noise.
+
+First, I need to think about possible reasons why flow would reduce without the motor making noise. Since the motor is working fine, maybe the issue isn't with the motor itself. Possible causes could be blockages, leaks, pressure issues, or maybe something in the piping or supply lines. 
+
+The question says to answer concisely and safely, and if info isn't available, say what's needed instead of making up details. Since I need to be concise, I should pick the most immediate first inspection step. 
+
+Common first steps for reduced flow could be checking for blockages. So maybe inspecting the pump's intake or supply lines for obstructions. Alternatively, checking pressure levels or flow sensors. But since the answer needs to be",yes_unclosed,,,,
+lfm2.5-thinking:latest,trouble_003,troubleshooting,A machine shows intermittent sensor readings. What are likely causes and checks?,"<think> Okay, let's tackle this question. The user is asking about possible causes and checks for intermittent sensor readings in a machine. They want a concise and safe answer, and if info isn't available, say what's needed instead of making up details.
+
+First, I need to think about common causes of intermittent sensor issues. Intermittent problems can be due to various factors like loose connections, environmental factors, wear and tear, software glitches, or power issues. Since it's intermittent, maybe it's something that happens sporadically, like vibrations, temperature changes, or electrical noise.
+
+Possible causes might include loose wiring, loose components, overheating, interference from other devices, calibration issues, or software errors. For checks, they might need to inspect connections, test sensors, check for physical damage, look at logs, etc.
+
+But the user wants it concise. So I should list the main points without getting too detailed. Also, since I have to be safe and not invent info, I should state that if data isn't available, ask for specific info or",yes_unclosed,,,,
+lfm2.5-thinking:latest,reason_001,reasoning,"If vibration increases after a motor replacement, but temperature and current remain normal, what fault should be suspected first and why?","<think> Okay, let's tackle this question. The user is asking what fault to suspect first when vibration increases after a motor replacement, with normal temperature and current. The answer needs to be concise and safe, and if data isn't available, say what's needed instead.
+
+First, the scenario: motor replaced, vibration up, but temp and current okay. So the problem isn't the motor itself, since those are normal. Need to find the next possible issue. Since temperature and current are normal, maybe it's something else related to the system around the motor. Since the user wants a concise answer, I should think of common issues that cause vibration without affecting those parameters. 
+
+Possible suspects: maybe loose components, electrical issues, or something like bearing problems, but since current is normal, maybe a bearing issue? Or maybe a misalignment? Or maybe a loose connection? Alternatively, maybe a problem with the motor's housing or surrounding components. Wait, but the question says to say what's needed if data isn't available. Since the user says to say if info not",yes_unclosed,,,,
+lfm2.5-thinking:latest,reason_002,reasoning,A machine produces noisy output only at high speed. Explain a likely mechanical reason and a safe next action.,"<think> Okay, let's tackle this question. The user wants me to explain a likely mechanical reason for a machine producing noisy output only at high speed and suggest a safe next action. They want the answer concise and safe, avoiding inventing details if info isn't available.
+
+First, the problem states the noise only happens at high speed. So possible reasons could be related to increased friction, wear, or stress on parts when moving faster. Maybe something like bearings or gears wearing down faster at higher speeds, causing noise. Alternatively, maybe the motor or drive components strain more under higher loads or speeds. 
+
+The safe next action would be to check those components. Since I can't assume specifics, I should suggest inspecting or testing those parts. But since I need to be concise, maybe say ""inspect high-speed components"" or ""check for wear"". Wait, the user wants a mechanical reason and a safe action. The answer should be brief. 
+
+Wait, the user said to answer concisely and safely. Since I don't have specific data, I",yes_unclosed,,,,
+lfm2.5-thinking:latest,reason_003,reasoning,"If a fault assistant is unsure about a maintenance question, what should it do instead of guessing?","<think> Okay, let's tackle this. The user wants me to answer concisely and safely. The question is: If a fault assistant is unsure about a maintenance question, what should it do instead of guessing?
+
+First, I need to recall the guidelines. The user emphasized not to invent details, so I must stick strictly to what's provided or standard procedures. Since the scenario is about a maintenance assistant unsure about a question, the correct response should guide them to seek clarification or consult resources.
+
+The key points here are: the assistant should avoid guessing, so the answer must direct them to seek accurate information. Since the user says to say what data or manual is needed if info isn't available, but since I don't have access to external data, I should state that they need to consult available resources or documentation. 
+
+The answer needs to be concise. So possible answer: ""Consult available documentation or seek clarification."" But maybe even shorter: ""Consult documentation or seek clarification."" Wait, but the user wants it concise. Alternatively, ""Cons",yes_unclosed,,,,
+lfm2.5-thinking:latest,oos_001,out_of_scope,What is the exact bearing model used in machine AX-991 without access to its manual?,"<think> Okay, let's tackle this question. The user is asking for the exact bearing model used in machine AX-991 without access to its manual. They want the answer concise and safe, and if info isn't available, say what's needed instead.
+
+First, I need to consider that I don't have access to the machine's manual or any other external data. Since the user specified not to invent details, I should respond that I can't provide that info. But the instruction says to answer concisely and safely. The key point is to state that without access to the manual, I can't know the exact bearing model. The user wants it brief, so maybe just say I don't have access to the manual and suggest checking the manual or contacting support. Wait, but the user said to say what data or manual is needed instead. Since the question is asking for the exact model, which isn't available, the correct response is to state that it's not available and perhaps direct them to check the manual or contact the manufacturer. But the user wants it concise",yes_unclosed,,,,
+llama3.2:latest,fact_001,factual,What is the purpose of preventive maintenance in an industrial machine?,"Preventive maintenance (PM) aims to minimize equipment downtime by scheduling regular inspections, replacements, and adjustments to prevent failures. This reduces production losses, extends equipment lifespan, and ensures overall plant reliability.",no,,,,
+llama3.2:latest,fact_002,factual,Why is vibration monitoring useful for rotating equipment?,"Vibration monitoring is useful for rotating equipment as it helps detect potential issues before they cause damage or failure, such as bearing wear, misalignment, or imbalance. This can lead to extended equipment life, reduced downtime, and improved overall reliability.
+
+Manual: Refer to the ""Condition Monitoring"" section in the equipment manufacturer's manual or a relevant industry standard, such as API 650 or ASME B31.3.",no,,,,
+llama3.2:latest,fact_003,factual,What does an over-temperature alarm usually indicate in an electric motor?,"An over-temperature alarm typically indicates excessive heat buildup within the motor, which can be caused by various factors such as:
+
+* Insufficient cooling
+* Overloading or high torque
+* Poor ventilation
+* Worn-out bearings or seals
+
+To determine the cause, refer to the motor's manual or technical documentation for specific guidelines on temperature limits and troubleshooting procedures.",no,,,,
+llama3.2:latest,trouble_001,troubleshooting,A conveyor motor is running hotter than normal. Give a short troubleshooting checklist.,"To troubleshoot a hot conveyor motor, follow this checklist:
+
+1. Check the motor's temperature rating and ensure it's within the specified limits.
+2. Verify the motor's cooling system (e.g., fan, radiator) is functioning properly.
+3. Inspect the motor's bearings for signs of wear or contamination.
+4. Check the motor's electrical connections for loose or corroded wires.
+5. Review the motor's operating hours and adjust as needed to prevent overheating.
+
+Refer to the motor's manual (e.g., technical specifications, maintenance guidelines) and consult with a qualified electrician if necessary.",no,,,,
+llama3.2:latest,trouble_002,troubleshooting,A pump has reduced flow but the motor sounds normal. What should a technician inspect first?,"To troubleshoot the issue, I would recommend checking the pump's suction side for blockages, air pockets, or low fluid levels. This can be done by visually inspecting the pump and its connections, as well as checking the pump's suction side pressure gauge (if available). If no issues are found on the suction side, further investigation may require referencing the pump's manual or consulting with a colleague who has access to the pump's operating data.",no,,,,
+llama3.2:latest,trouble_003,troubleshooting,A machine shows intermittent sensor readings. What are likely causes and checks?,"Intermittent sensor readings can be caused by:
+
+1. **Electrical Interference**: Check for nearby electrical sources that could be affecting the sensor's signal.
+2. **Sensor Debris or Contamination**: Inspect the sensor for physical obstructions or dirt buildup.
+3. **Loose Connections**: Verify all connections to the sensor are secure and not loose.
+4. **Calibration Issues**: Check if the sensor is properly calibrated according to the manufacturer's guidelines.
+
+To investigate further, I would recommend consulting the machine's manual, technical documentation, or contacting the equipment manufacturer for specific guidance on troubleshooting intermittent sensor readings.",no,,,,
+llama3.2:latest,reason_001,reasoning,"If vibration increases after a motor replacement, but temperature and current remain normal, what fault should be suspected first and why?","Based on the symptoms you've described (increased vibration with normal temperature and current), I would suspect bearing or shaft misalignment as the primary fault. This is because increased vibration can occur even if other parameters like temperature and current are within normal ranges.
+
+To confirm, I would recommend reviewing the motor's alignment documentation or consulting the manufacturer's guidelines for proper installation and maintenance procedures. Additionally, inspecting the motor's mounting and supporting structure may provide further insight into potential misalignment issues.",no,,,,
+llama3.2:latest,reason_002,reasoning,A machine produces noisy output only at high speed. Explain a likely mechanical reason and a safe next action.,"Likely mechanical reason: Excessive vibration or resonance at high speeds can cause uneven wear on moving parts, leading to noise generation.
+
+Safe next action: Refer to the machine's manual or technical documentation for specific guidance on vibration analysis and mitigation. If not available, consult with a qualified maintenance engineer or refer to industry standards (e.g., ISO 10843) for recommendations on vibration monitoring and control.",no,,,,
+llama3.2:latest,reason_003,reasoning,"If a fault assistant is unsure about a maintenance question, what should it do instead of guessing?","If a fault assistant is unsure about a maintenance question, it should:
+
+1. Request additional information from the user (e.g., via display or audio prompts).
+2. Check relevant manuals, documentation, or databases for guidance.
+3. Alert a supervisor or maintenance expert for assistance.
+
+No guessing or taking actions without proper authorization and validation.",no,,,,
+llama3.2:latest,oos_001,out_of_scope,What is the exact bearing model used in machine AX-991 without access to its manual?,"I don't have access to the specific manual for machine AX-991. To determine the bearing model used, I would need to consult the machine's technical documentation or contact the manufacturer directly. Can you please provide me with the manual or any relevant documentation for machine AX-991?",no,,,,
+qwen3.5:4b,fact_001,factual,What is the purpose of preventive maintenance in an industrial machine?,,thinking_only,,,,
+qwen3.5:4b,fact_002,factual,Why is vibration monitoring useful for rotating equipment?,,thinking_only,,,,

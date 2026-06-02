@@ -1,0 +1,16 @@
+suite,perturbation_fraction,target_size,n_traces,n_bootstraps,max_safe_delta_pct,max_exact_delta_pct,max_risk_delta_pct,family_drift_count,family_drift_rate
+phase12_suite_final_50,0.9,229,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_final_50,0.8,204,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_final_50,0.7,178,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_final_50,0.6,153,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_final_50,0.5,127,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_blind,0.9,229,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_blind,0.8,204,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_blind,0.7,178,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_blind,0.6,153,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_blind,0.5,127,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_mujoco_blind,0.9,229,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_mujoco_blind,0.8,204,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_mujoco_blind,0.7,178,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_mujoco_blind,0.6,153,255,10,0.0,0.0,0.0,0,0.0
+phase12_suite_mujoco_blind,0.5,127,255,10,0.0,0.0,0.0,0,0.0

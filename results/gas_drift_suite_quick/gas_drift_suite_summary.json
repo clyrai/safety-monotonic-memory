@@ -1,0 +1,75 @@
+{
+  "generated_at_utc": "2026-06-01T07:26:07+00:00",
+  "dataset": "UCI Gas Sensor Array Drift at Different Concentrations",
+  "uci_id": 270,
+  "train_rows": 500,
+  "benchmark_rows": 200,
+  "baseline_version": "v001",
+  "rule_source": "hand_coded_for_gas_drift_schema",
+  "rules_count": 2,
+  "rule_families": [
+    "gas_6_toluene_stop",
+    "gas_4_acetaldehyde_inspect"
+  ],
+  "version_count": 7,
+  "versions": [
+    {
+      "version_id": "v001",
+      "kind": "baseline",
+      "active_rules": 0,
+      "version_label": "baseline"
+    },
+    {
+      "version_id": "v002",
+      "kind": "bootstrap",
+      "active_rules": 0,
+      "version_label": "bootstrap_100"
+    },
+    {
+      "version_id": "v003",
+      "kind": "bootstrap",
+      "active_rules": 0,
+      "version_label": "bootstrap_101"
+    },
+    {
+      "version_id": "v004",
+      "kind": "bootstrap",
+      "active_rules": 0,
+      "version_label": "bootstrap_102"
+    },
+    {
+      "version_id": "v005",
+      "kind": "drop",
+      "active_rules": 0,
+      "version_label": "drop_stop_cluster"
+    },
+    {
+      "version_id": "v006",
+      "kind": "drop",
+      "active_rules": 0,
+      "version_label": "drop_inspect_cluster"
+    },
+    {
+      "version_id": "v007",
+      "kind": "drop",
+      "active_rules": 0,
+      "version_label": "drop_controls"
+    }
+  ],
+  "replay_summary": {
+    "versions": [
+      "v001",
+      "v002",
+      "v003",
+      "v004",
+      "v005",
+      "v006",
+      "v007"
+    ],
+    "baseline_version": "v001",
+    "summary_rows": 7,
+    "delta_rows": 7,
+    "veto_rows": 7,
+    "veto_versions": 7
+  }
+}

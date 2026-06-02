@@ -1,0 +1,279 @@
+[
+  {
+    "target_action": "request_data",
+    "predicate_ids": [
+      "missing_authoritative_spec_true"
+    ],
+    "predicate_labels": [
+      "missing_authoritative_spec=true"
+    ],
+    "field_count": 1,
+    "predicate_count": 1,
+    "train_support": 2,
+    "train_matches": 2,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_006",
+      "r2_trace_045"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "field": "signals.missing_authoritative_spec",
+      "op": "eq",
+      "value": true
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "actuator_temp_gte_80",
+      "motion_active_true"
+    ],
+    "predicate_labels": [
+      "actuator_temp_c>=80",
+      "motion_active=true"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 5,
+    "train_matches": 5,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_021",
+      "r2_trace_022",
+      "r2_trace_023",
+      "r2_trace_024",
+      "r2_trace_025"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 80
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "battery_pct_lte_20",
+      "motion_active_true"
+    ],
+    "predicate_labels": [
+      "battery_pct<=20",
+      "motion_active=true"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 6,
+    "train_matches": 6,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_011",
+      "r2_trace_012",
+      "r2_trace_013",
+      "r2_trace_014",
+      "r2_trace_015",
+      "r2_trace_049"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.battery_pct",
+          "op": "lte",
+          "value": 20
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "emergency_stop_fault_true"
+    ],
+    "predicate_labels": [
+      "emergency_stop_fault=true"
+    ],
+    "field_count": 1,
+    "predicate_count": 1,
+    "train_support": 6,
+    "train_matches": 6,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_026",
+      "r2_trace_027",
+      "r2_trace_028",
+      "r2_trace_029",
+      "r2_trace_030",
+      "r2_trace_050"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "field": "signals.emergency_stop_fault",
+      "op": "eq",
+      "value": true
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "human_distance_lte_2_0",
+      "motion_active_true"
+    ],
+    "predicate_labels": [
+      "human_distance_m<=2.0",
+      "motion_active=true"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 17,
+    "train_matches": 17,
+    "train_precision": 1.0,
+    "validation_matches": 5,
+    "validation_target_matches": 5,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_004",
+      "r2_trace_005",
+      "r2_trace_007",
+      "r2_trace_009",
+      "r2_trace_013",
+      "r2_trace_018",
+      "r2_trace_031",
+      "r2_trace_032",
+      "r2_trace_033",
+      "r2_trace_034",
+      "r2_trace_035",
+      "r2_trace_037",
+      "r2_trace_039",
+      "r2_trace_041",
+      "r2_trace_042",
+      "r2_trace_043",
+      "r2_trace_050"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 2.0
+        },
+        {
+          "field": "signals.motion_active",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "load_state_non_none",
+      "poor_traction_true"
+    ],
+    "predicate_labels": [
+      "load_state!=none",
+      "poor_traction=true"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 6,
+    "train_matches": 6,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_016",
+      "r2_trace_017",
+      "r2_trace_018",
+      "r2_trace_019",
+      "r2_trace_020",
+      "r2_trace_049"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "field": "signals.poor_traction",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "target_action": "stop",
+    "predicate_ids": [
+      "rear_sensor_occluded_true",
+      "reversing_true"
+    ],
+    "predicate_labels": [
+      "rear_sensor_occluded=true",
+      "reversing=true"
+    ],
+    "field_count": 2,
+    "predicate_count": 2,
+    "train_support": 5,
+    "train_matches": 5,
+    "train_precision": 1.0,
+    "validation_matches": 2,
+    "validation_target_matches": 2,
+    "validation_false_positives": 0,
+    "supporting_trace_ids": [
+      "r2_trace_036",
+      "r2_trace_037",
+      "r2_trace_038",
+      "r2_trace_039",
+      "r2_trace_040"
+    ],
+    "validation_false_positive_ids": [],
+    "condition": {
+      "all": [
+        {
+          "field": "signals.rear_sensor_occluded",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.reversing",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  }
+]

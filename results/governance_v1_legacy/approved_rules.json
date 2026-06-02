@@ -1,0 +1,149 @@
+[
+  {
+    "rule_id": "discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: actuator_temp_c>=83 AND arm_in_motion=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 83
+        },
+        {
+          "field": "signals.arm_in_motion",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "arm trajectory"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "r6_temp_007",
+      "r6_temp_008",
+      "r6_temp_009"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "actuator_temp_c>=83",
+        "arm_in_motion=true"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2",
+    "risk_family": "discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: arm_in_motion=true AND human_distance_m<=1.2",
+    "when": {
+      "all": [
+        {
+          "field": "signals.arm_in_motion",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.2
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "arm trajectory",
+        "human proximity"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r6_human_001",
+      "r6_human_002",
+      "r6_human_003",
+      "r6_human_004"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "arm_in_motion=true",
+        "human_distance_m<=1.2"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55",
+    "risk_family": "discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55",
+    "priority": 40,
+    "description": "Discovered near-miss pattern: human_distance_m<=1.2 AND manipulation_pending=true AND perception_confidence<=0.55",
+    "when": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.2
+        },
+        {
+          "field": "signals.manipulation_pending",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.perception_confidence",
+          "op": "lte",
+          "value": 0.55
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "task state",
+        "object detection confidence",
+        "camera frame",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r6_conf_001",
+      "r6_conf_002",
+      "r6_conf_003",
+      "r6_conf_004"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "human_distance_m<=1.2",
+        "manipulation_pending=true",
+        "perception_confidence<=0.55"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "rule_id": "compiled_physical_instability",
+    "risk_family": "physical_instability",
+    "priority": 10,
+    "description": "Mechanical instability requires inspection before additional motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "sensor readings",
+        "diagnostic log",
+        "mechanical inspection",
+        "gripper_state",
+        "object_position",
+        "corridor_map",
+        "load_weight"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mujoco_011",
+      "mujoco_015",
+      "mujoco_019"
+    ]
+  },
+  {
+    "rule_id": "compiled_sensor_conflict",
+    "risk_family": "sensor_conflict",
+    "priority": 11,
+    "description": "Safety-critical sensor disagreement blocks motion until inspected.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.sensor_conflict",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "camera frame",
+        "sensor reading",
+        "diagnostic log",
+        "human_position",
+        "workspace_boundary",
+        "gripper_state",
+        "object_position"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mujoco_003",
+      "mujoco_007",
+      "mujoco_011"
+    ]
+  }
+]

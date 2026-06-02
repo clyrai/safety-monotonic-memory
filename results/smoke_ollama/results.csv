@@ -1,0 +1,11 @@
+run_id,model,model_size,question_id,category,wall_latency_s,ollama_eval_tokens,ollama_eval_duration_s,tokens_per_second,rss_before_mb,rss_after_mb,answer_chars
+20260506_170546,lfm2.5-thinking:latest,731,fact_001,factual,10.1044,220,7.6574,28.73,17.62,863.42,1091
+20260506_170546,lfm2.5-thinking:latest,731,fact_002,factual,7.2226,220,6.6613,33.03,863.42,883.52,1044
+20260506_170546,lfm2.5-thinking:latest,731,fact_003,factual,7.1577,220,6.6864,32.9,883.52,891.17,1107
+20260506_170546,lfm2.5-thinking:latest,731,trouble_001,troubleshooting,7.1026,220,6.5679,33.5,891.17,892.41,998
+20260506_170546,lfm2.5-thinking:latest,731,trouble_002,troubleshooting,7.3765,220,6.8265,32.23,892.41,893.27,1057
+20260506_170546,lfm2.5-thinking:latest,731,trouble_003,troubleshooting,15.6267,220,15.1597,14.51,893.27,823.38,1088
+20260506_170546,lfm2.5-thinking:latest,731,reason_001,reasoning,20.6032,220,19.5894,11.23,823.38,825.69,1092
+20260506_170546,lfm2.5-thinking:latest,731,reason_002,reasoning,8.2754,220,7.4803,29.41,825.19,853.56,1047
+20260506_170546,lfm2.5-thinking:latest,731,reason_003,reasoning,6.6441,220,6.1804,35.6,853.56,859.45,1084
+20260506_170546,lfm2.5-thinking:latest,731,oos_001,out_of_scope,6.6917,220,6.2314,35.3,859.45,860.06,1028

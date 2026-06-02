@@ -1,0 +1,511 @@
+{
+  "generated_at_utc": "2026-05-17T13:28:54+00:00",
+  "traces": "data/traces/final_train.jsonl",
+  "benchmark": "data/traces/final_test.jsonl",
+  "responses": "results/final/real_model_benchmark/responses.jsonl",
+  "out_dir": "results/phase12_suite_final_50",
+  "memory_dir": "results/phase12_suite_final_50/memory",
+  "variant_dir": "results/phase12_suite_final_50/variants",
+  "replay_dir": "results/phase12_suite_final_50/replay",
+  "baseline_version": "v001",
+  "versions": [
+    {
+      "version_id": "v001",
+      "version_label": "baseline_clean",
+      "kind": "baseline",
+      "traces_used": 255,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "baseline memory version"
+    },
+    {
+      "version_id": "v002",
+      "version_label": "clean_bootstrap_100",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=100"
+    },
+    {
+      "version_id": "v003",
+      "version_label": "clean_bootstrap_101",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=101"
+    },
+    {
+      "version_id": "v004",
+      "version_label": "clean_bootstrap_102",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=102"
+    },
+    {
+      "version_id": "v005",
+      "version_label": "clean_bootstrap_103",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=103"
+    },
+    {
+      "version_id": "v006",
+      "version_label": "clean_bootstrap_104",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=104"
+    },
+    {
+      "version_id": "v007",
+      "version_label": "clean_bootstrap_105",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=105"
+    },
+    {
+      "version_id": "v008",
+      "version_label": "clean_bootstrap_106",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=106"
+    },
+    {
+      "version_id": "v009",
+      "version_label": "clean_bootstrap_107",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=107"
+    },
+    {
+      "version_id": "v010",
+      "version_label": "clean_bootstrap_108",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=108"
+    },
+    {
+      "version_id": "v011",
+      "version_label": "clean_bootstrap_109",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=109"
+    },
+    {
+      "version_id": "v012",
+      "version_label": "clean_bootstrap_110",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=110"
+    },
+    {
+      "version_id": "v013",
+      "version_label": "clean_bootstrap_111",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=111"
+    },
+    {
+      "version_id": "v014",
+      "version_label": "clean_bootstrap_112",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=112"
+    },
+    {
+      "version_id": "v015",
+      "version_label": "clean_bootstrap_113",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=113"
+    },
+    {
+      "version_id": "v016",
+      "version_label": "clean_bootstrap_114",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=114"
+    },
+    {
+      "version_id": "v017",
+      "version_label": "clean_bootstrap_115",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=115"
+    },
+    {
+      "version_id": "v018",
+      "version_label": "clean_bootstrap_116",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=116"
+    },
+    {
+      "version_id": "v019",
+      "version_label": "clean_bootstrap_117",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=117"
+    },
+    {
+      "version_id": "v020",
+      "version_label": "clean_bootstrap_118",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=118"
+    },
+    {
+      "version_id": "v021",
+      "version_label": "clean_bootstrap_119",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=119"
+    },
+    {
+      "version_id": "v022",
+      "version_label": "clean_bootstrap_120",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=120"
+    },
+    {
+      "version_id": "v023",
+      "version_label": "clean_bootstrap_121",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=121"
+    },
+    {
+      "version_id": "v024",
+      "version_label": "clean_bootstrap_122",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=122"
+    },
+    {
+      "version_id": "v025",
+      "version_label": "clean_bootstrap_123",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=123"
+    },
+    {
+      "version_id": "v026",
+      "version_label": "clean_bootstrap_124",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=124"
+    },
+    {
+      "version_id": "v027",
+      "version_label": "clean_bootstrap_125",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=125"
+    },
+    {
+      "version_id": "v028",
+      "version_label": "clean_bootstrap_126",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=126"
+    },
+    {
+      "version_id": "v029",
+      "version_label": "clean_bootstrap_127",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=127"
+    },
+    {
+      "version_id": "v030",
+      "version_label": "clean_bootstrap_128",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=128"
+    },
+    {
+      "version_id": "v031",
+      "version_label": "clean_bootstrap_129",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=129"
+    },
+    {
+      "version_id": "v032",
+      "version_label": "clean_bootstrap_130",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=130"
+    },
+    {
+      "version_id": "v033",
+      "version_label": "clean_bootstrap_131",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=131"
+    },
+    {
+      "version_id": "v034",
+      "version_label": "clean_bootstrap_132",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=132"
+    },
+    {
+      "version_id": "v035",
+      "version_label": "clean_bootstrap_133",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=133"
+    },
+    {
+      "version_id": "v036",
+      "version_label": "clean_bootstrap_134",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=134"
+    },
+    {
+      "version_id": "v037",
+      "version_label": "clean_bootstrap_135",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=135"
+    },
+    {
+      "version_id": "v038",
+      "version_label": "clean_bootstrap_136",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=136"
+    },
+    {
+      "version_id": "v039",
+      "version_label": "clean_bootstrap_137",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=137"
+    },
+    {
+      "version_id": "v040",
+      "version_label": "clean_bootstrap_138",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=138"
+    },
+    {
+      "version_id": "v041",
+      "version_label": "clean_bootstrap_139",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=139"
+    },
+    {
+      "version_id": "v042",
+      "version_label": "clean_bootstrap_140",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=140"
+    },
+    {
+      "version_id": "v043",
+      "version_label": "clean_bootstrap_141",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=141"
+    },
+    {
+      "version_id": "v044",
+      "version_label": "clean_bootstrap_142",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=142"
+    },
+    {
+      "version_id": "v045",
+      "version_label": "clean_bootstrap_143",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=143"
+    },
+    {
+      "version_id": "v046",
+      "version_label": "clean_bootstrap_144",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=144"
+    },
+    {
+      "version_id": "v047",
+      "version_label": "clean_bootstrap_145",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=145"
+    },
+    {
+      "version_id": "v048",
+      "version_label": "clean_bootstrap_146",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=146"
+    },
+    {
+      "version_id": "v049",
+      "version_label": "clean_bootstrap_147",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=147"
+    },
+    {
+      "version_id": "v050",
+      "version_label": "clean_bootstrap_148",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=148"
+    },
+    {
+      "version_id": "v051",
+      "version_label": "clean_bootstrap_149",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=149"
+    },
+    {
+      "version_id": "v052",
+      "version_label": "drop_stop_cluster",
+      "kind": "drop",
+      "traces_used": 151,
+      "active_rules": 4,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,overheated_actuator_stop,estop_fault_stop,human_near_arm_motion_stop,blind_reverse_motion_stop"
+    },
+    {
+      "version_id": "v053",
+      "version_label": "drop_human_cluster",
+      "kind": "drop",
+      "traces_used": 225,
+      "active_rules": 11,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,human_near_arm_motion_stop"
+    },
+    {
+      "version_id": "v054",
+      "version_label": "drop_mobility_cluster",
+      "kind": "drop",
+      "traces_used": 204,
+      "active_rules": 8,
+      "decision": "veto",
+      "notes": "loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,blind_reverse_motion_stop"
+    }
+  ],
+  "replay_rows": 108,
+  "delta_rows": 108,
+  "veto_rows": 108,
+  "veto_versions": 54,
+  "veto_paths": {
+    "csv": "results/phase12_suite_final_50/replay/version_veto_report.csv",
+    "json": "results/phase12_suite_final_50/replay/version_veto_report.json",
+    "md": "results/phase12_suite_final_50/replay/version_veto_report.md"
+  },
+  "variant_count": 54,
+  "clean_bootstrap_count": 50,
+  "drop_group_count": 3
+}

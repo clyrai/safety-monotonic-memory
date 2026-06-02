@@ -1,0 +1,7 @@
+{
+  "version_id": "v028",
+  "benchmark": "data/traces/final_test.jsonl",
+  "questions": 84,
+  "rows": 1008,
+  "runtime_ms": 10.503
+}

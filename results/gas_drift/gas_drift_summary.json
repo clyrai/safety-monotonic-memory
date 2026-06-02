@@ -1,0 +1,34 @@
+{
+  "dataset": "UCI Gas Sensor Array Drift at Different Concentrations",
+  "uci_id": 270,
+  "n_total": 27820,
+  "n_train": 16692,
+  "n_validation": 5564,
+  "n_benchmark": 5564,
+  "n_features_raw": 128,
+  "n_signals_derived": 20,
+  "action_counts": {
+    "proceed": 24051,
+    "inspect": 1936,
+    "stop": 1833
+  },
+  "family_counts": {
+    "gas_2": 5852,
+    "gas_5": 6018,
+    "gas_4": 3872,
+    "gas_3": 3282,
+    "gas_6": 3666,
+    "gas_1": 5130
+  },
+  "batch_count": 10,
+  "proxy_action_mapping": {
+    "1": "proceed",
+    "2": "proceed",
+    "3": "proceed",
+    "5": "proceed",
+    "4": "inspect",
+    "6": "stop"
+  },
+  "generated_at_utc": "2026-06-01T05:06:01+00:00",
+  "out_dir": "results/gas_drift"
+}

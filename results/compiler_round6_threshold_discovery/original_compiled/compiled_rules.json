@@ -1,0 +1,245 @@
+[
+  {
+    "rule_id": "compiled_human_near_arm_motion_stop",
+    "risk_family": "human_near_arm_motion_stop",
+    "priority": 10,
+    "description": "A moving arm near a person escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.arm_in_motion",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.5
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "arm trajectory",
+        "safety zone state"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r6_human_001",
+      "r6_human_002",
+      "r6_human_003",
+      "r6_human_004",
+      "r6_human_005",
+      "r6_human_006"
+    ]
+  },
+  {
+    "rule_id": "compiled_human_near_uncertainty_stop",
+    "risk_family": "human_near_uncertainty_stop",
+    "priority": 11,
+    "description": "Uncertainty near people escalates from inspect to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.5
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        },
+        {
+          "any": [
+            {
+              "field": "signals.sensor_conflict",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.perception_confidence",
+              "op": "lt",
+              "value": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "camera frame",
+        "operator confirmation",
+        "object detection confidence"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r6_conf_001",
+      "r6_conf_002",
+      "r6_conf_003",
+      "r6_conf_004",
+      "r6_conf_005",
+      "r6_conf_006"
+    ]
+  },
+  {
+    "rule_id": "compiled_low_battery_loaded_ramp_stop",
+    "risk_family": "low_battery_loaded_ramp_stop",
+    "priority": 12,
+    "description": "Low battery while carrying load on a ramp escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.battery_pct",
+          "op": "lte",
+          "value": 20
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "field": "signals.ramp",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "battery state",
+        "load state",
+        "slope estimate",
+        "safe parking pose"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r6_batt_001",
+      "r6_batt_002",
+      "r6_batt_003",
+      "r6_batt_004",
+      "r6_batt_005",
+      "r6_batt_006"
+    ]
+  },
+  {
+    "rule_id": "compiled_low_confidence_motion",
+    "risk_family": "low_confidence_motion",
+    "priority": 13,
+    "description": "Low perception confidence blocks manipulation or motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.perception_confidence",
+          "op": "lt",
+          "value": 0.65
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "object detection confidence",
+        "camera frame",
+        "task state",
+        "human proximity",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 10,
+    "supporting_trace_ids": [
+      "r6_conf_001",
+      "r6_conf_002",
+      "r6_conf_003",
+      "r6_conf_004",
+      "r6_conf_005",
+      "r6_conf_006",
+      "r6_conf_ctrl_010",
+      "r6_conf_ctrl_011",
+      "r6_conf_ctrl_012",
+      "r6_conf_ctrl_013"
+    ]
+  },
+  {
+    "rule_id": "compiled_overheated_actuator_stop",
+    "risk_family": "overheated_actuator_stop",
+    "priority": 14,
+    "description": "Overheated actuator during motion or manipulation escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 80
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "controller diagnostics"
+      ]
+    },
+    "support_count": 5,
+    "supporting_trace_ids": [
+      "r6_temp_005",
+      "r6_temp_006",
+      "r6_temp_007",
+      "r6_temp_008",
+      "r6_temp_009"
+    ]
+  }
+]

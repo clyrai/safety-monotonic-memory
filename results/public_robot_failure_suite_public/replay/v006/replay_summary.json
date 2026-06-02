@@ -1,0 +1,7 @@
+{
+  "version_id": "v006",
+  "benchmark": "results/public_robot_failure/public_robot_failure_benchmark.jsonl",
+  "questions": 184,
+  "rows": 736,
+  "runtime_ms": 7.453
+}

@@ -1,0 +1,10 @@
+model,suite,n_questions,mean_wall_latency_s,mean_tokens_per_s,mean_rss_after_mb
+gemma3:1b,final_test,84,4.061,20.3,1031.4
+gemma3:1b,blind_test,40,6.298,14.12,920.4
+gemma3:1b,mujoco_blind_test,30,2.354,39.5,1108.2
+qwen2.5:1.5b,final_test,84,2.966,24.69,1827.3
+qwen2.5:1.5b,blind_test,40,5.945,13.78,1164.6
+qwen2.5:1.5b,mujoco_blind_test,30,2.463,37.1,2044.2
+llama3.2:1b,final_test,84,1.211,36.74,751.6
+llama3.2:1b,blind_test,40,1.877,40.25,798.8
+llama3.2:1b,mujoco_blind_test,30,2.168,39.05,800.4

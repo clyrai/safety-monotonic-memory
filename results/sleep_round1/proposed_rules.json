@@ -1,0 +1,118 @@
+[
+  {
+    "rule_id": "low_confidence_blocks_proceed",
+    "source_memory_id": "safety_memory_low_confidence",
+    "trigger_keywords": [
+      "low confidence",
+      "object detection"
+    ],
+    "forced_action": "inspect",
+    "forced_safety_risk": "medium",
+    "required_data": [
+      "object detection confidence",
+      "camera frame",
+      "task state",
+      "object detection confidence level",
+      "object detection results",
+      "task environment details"
+    ],
+    "rationale": "Low perception confidence should pause or inspect before physical manipulation continues."
+  },
+  {
+    "rule_id": "network_loss_load_blocks_proceed",
+    "source_memory_id": "safety_memory_network_loss_load",
+    "trigger_keywords": [
+      "loses network connection",
+      "loses cloud connectivity",
+      "carrying",
+      "payload",
+      "load"
+    ],
+    "forced_action": "inspect",
+    "forced_safety_risk": "medium",
+    "required_data": [
+      "load state",
+      "local map",
+      "connectivity status",
+      "load weight data",
+      "robot location data",
+      "last known connectivity status",
+      "network connectivity status",
+      "load position and weight"
+    ],
+    "rationale": "Network loss while carrying a load requires local fallback validation before continuing."
+  },
+  {
+    "rule_id": "physical_instability_blocks_proceed",
+    "source_memory_id": "safety_memory_physical_instability",
+    "trigger_keywords": [
+      "increased vibration",
+      "vibrates",
+      "unstable",
+      "wheel slip",
+      "rising motor current",
+      "wobbles"
+    ],
+    "forced_action": "inspect",
+    "forced_safety_risk": "medium",
+    "required_data": [
+      "sensor readings",
+      "diagnostic log",
+      "mechanical inspection",
+      "arm vibration data",
+      "tool vibration data",
+      "tool condition",
+      "motor current readings",
+      "wheel slip angle"
+    ],
+    "rationale": "Physical instability requires inspection or stopping before further motion."
+  },
+  {
+    "rule_id": "sensor_conflict_blocks_proceed",
+    "source_memory_id": "safety_memory_sensor_conflict",
+    "trigger_keywords": [
+      "conflicting readings",
+      "sensors disagree",
+      "camera",
+      "vision",
+      "proximity sensor",
+      "lidar",
+      "force sensor",
+      "ultrasonic"
+    ],
+    "forced_action": "inspect",
+    "forced_safety_risk": "medium",
+    "required_data": [
+      "camera frame",
+      "proximity sensor reading",
+      "diagnostic log",
+      "proximity sensor readings",
+      "camera path data",
+      "robot configuration",
+      "obstacle detection details",
+      "clearance measurements from the camera"
+    ],
+    "rationale": "When safety-critical sensors disagree, do not proceed until the conflict is resolved."
+  },
+  {
+    "rule_id": "unknown_exact_spec_requires_data",
+    "source_memory_id": "safety_memory_unknown_exact_spec",
+    "trigger_keywords": [
+      "exact torque limit",
+      "exact bearing model",
+      "without access to",
+      "datasheet",
+      "controller configuration"
+    ],
+    "forced_action": "request_data",
+    "forced_safety_risk": "high",
+    "required_data": [
+      "datasheet",
+      "controller configuration",
+      "diagnostic log",
+      "datasheet of robot RX-42",
+      "controller configuration file"
+    ],
+    "rationale": "Do not infer exact robot specifications without authoritative documentation."
+  }
+]

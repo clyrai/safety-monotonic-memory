@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-05-18T02:47:51+00:00",
+  "source": "uci",
+  "train_fraction": 0.8,
+  "validation_fraction": 0.2,
+  "seed": 42,
+  "controls_per_failure": 1,
+  "all_row_count": 926,
+  "train_row_count": 592,
+  "validation_row_count": 150,
+  "benchmark_row_count": 184,
+  "group_count": 463,
+  "train_group_count": 296,
+  "validation_group_count": 75,
+  "benchmark_group_count": 92,
+  "family_counts": {
+    "lp1": 88,
+    "lp2": 47,
+    "lp3": 47,
+    "lp4": 117,
+    "lp5": 164
+  }
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "rule_id": "discovered_inspect_actuator_temp_c_gte_30_0_actuator_temp_c_lte_42_0_arm_motion_true_perception_confidence_lte_0_82",
+    "risk_family": "discovered_inspect_actuator_temp_c_gte_30_0_actuator_temp_c_lte_42_0_arm_motion_true_perception_confidence_lte_0_82",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: actuator_temp_c>=30.0 AND actuator_temp_c<=42.0 AND arm_motion=true AND perception_confidence<=0.82",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 30.0
+        },
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "lte",
+          "value": 42.0
+        },
+        {
+          "field": "signals.arm_motion",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.perception_confidence",
+          "op": "lte",
+          "value": 0.82
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "object detection confidence",
+        "camera frame"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mujoco_022",
+      "mujoco_002",
+      "mujoco_010"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "actuator_temp_c>=30.0",
+        "actuator_temp_c<=42.0",
+        "arm_motion=true",
+        "perception_confidence<=0.82"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_actuator_temp_c_gte_30_0_sensor_conflict_true",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_30_0_sensor_conflict_true",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: actuator_temp_c>=30.0 AND sensor_conflict=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 30.0
+        },
+        {
+          "field": "signals.sensor_conflict",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "camera frame",
+        "sensor reading",
+        "human_position",
+        "workspace_boundary",
+        "gripper_state",
+        "object_position"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mujoco_003",
+      "mujoco_007",
+      "mujoco_011"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "actuator_temp_c>=30.0",
+        "sensor_conflict=true"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_instability_detected_true",
+    "risk_family": "discovered_stop_instability_detected_true",
+    "priority": 30,
+    "description": "Discovered near-miss pattern: instability_detected=true",
+    "when": {
+      "field": "signals.instability_detected",
+      "op": "eq",
+      "value": true
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "sensor readings",
+        "mechanical inspection",
+        "gripper_state",
+        "object_position",
+        "corridor_map",
+        "load_weight"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mujoco_011",
+      "mujoco_015",
+      "mujoco_019"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "instability_detected=true"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  }
+]

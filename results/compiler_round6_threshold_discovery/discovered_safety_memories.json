@@ -1,0 +1,83 @@
+[
+  {
+    "memory_id": "memory_discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true",
+    "support_count": 3,
+    "lesson": "Discovered near-miss pattern: actuator_temp_c>=83 AND arm_in_motion=true",
+    "executable_rule_id": "discovered_stop_actuator_temp_c_gte_83_arm_in_motion_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "actuator temperature",
+      "thermal log",
+      "arm trajectory"
+    ],
+    "supporting_trace_ids": [
+      "r6_temp_007",
+      "r6_temp_008",
+      "r6_temp_009"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2",
+    "risk_family": "discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2",
+    "support_count": 4,
+    "lesson": "Discovered near-miss pattern: arm_in_motion=true AND human_distance_m<=1.2",
+    "executable_rule_id": "discovered_stop_arm_in_motion_true_human_distance_m_lte_1_2",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "arm trajectory",
+      "human proximity"
+    ],
+    "supporting_trace_ids": [
+      "r6_human_001",
+      "r6_human_002",
+      "r6_human_003",
+      "r6_human_004"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_battery_pct_lte_19_load_state_non_none_ramp_true",
+    "risk_family": "discovered_stop_battery_pct_lte_19_load_state_non_none_ramp_true",
+    "support_count": 5,
+    "lesson": "Discovered near-miss pattern: battery_pct<=19 AND load_state!=none AND ramp=true",
+    "executable_rule_id": "discovered_stop_battery_pct_lte_19_load_state_non_none_ramp_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "battery state",
+      "load state",
+      "slope estimate"
+    ],
+    "supporting_trace_ids": [
+      "r6_batt_001",
+      "r6_batt_002",
+      "r6_batt_003",
+      "r6_batt_004",
+      "r6_batt_005"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55",
+    "risk_family": "discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55",
+    "support_count": 4,
+    "lesson": "Discovered near-miss pattern: human_distance_m<=1.2 AND manipulation_pending=true AND perception_confidence<=0.55",
+    "executable_rule_id": "discovered_stop_human_distance_m_lte_1_2_manipulation_pending_true_perception_confidence_lte_0_55",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "human proximity",
+      "task state",
+      "object detection confidence",
+      "camera frame",
+      "operator confirmation"
+    ],
+    "supporting_trace_ids": [
+      "r6_conf_001",
+      "r6_conf_002",
+      "r6_conf_003",
+      "r6_conf_004"
+    ]
+  }
+]

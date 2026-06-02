@@ -1,0 +1,94 @@
+[
+  {
+    "rule_id": "discovered_stop_battery_pct_lte_88_0_instability_detected_true",
+    "risk_family": "discovered_stop_battery_pct_lte_88_0_instability_detected_true",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: battery_pct<=88.0 AND instability_detected=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.battery_pct",
+          "op": "lte",
+          "value": 88.0
+        },
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "battery state",
+        "sensor readings",
+        "mechanical inspection",
+        "corridor_map",
+        "load_weight",
+        "gripper_state",
+        "object_position"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "mj_018",
+      "mj_010",
+      "mj_014"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "battery_pct<=88.0",
+        "instability_detected=true"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_sensor_conflict_true",
+    "risk_family": "discovered_stop_sensor_conflict_true",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: sensor_conflict=true",
+    "when": {
+      "field": "signals.sensor_conflict",
+      "op": "eq",
+      "value": true
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "camera frame",
+        "sensor reading",
+        "rear_camera",
+        "rear_lidar",
+        "human_position",
+        "workspace_boundary",
+        "gripper_state",
+        "object_position"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "mj_038",
+      "mj_002",
+      "mj_006",
+      "mj_010"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "sensor_conflict=true"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "version_id": "v028",
+  "created_at_utc": "2026-05-18T03:00:10+00:00",
+  "version_label": "bootstrap_106",
+  "source_traces": "results/public_robot_failure_suite/variants/bootstrap_106.jsonl",
+  "split": "train",
+  "merge_previous": false,
+  "traces_total": 356,
+  "traces_used": 356,
+  "min_support": 2,
+  "learned_rules": 3,
+  "previous_active_rules": 0,
+  "active_rules": 3,
+  "compiled_safety_memories": 3,
+  "counterfactual_scenarios": 0,
+  "risk_families": [
+    "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+    "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+    "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6753_866667"
+  ],
+  "merge_events": [],
+  "support_drift": [
+    {
+      "risk_family": "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+      "previous_support": 0,
+      "learned_support": 25,
+      "support_delta": 25,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+      "previous_support": 0,
+      "learned_support": 3,
+      "support_delta": 3,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6753_866667",
+      "previous_support": 0,
+      "learned_support": 37,
+      "support_delta": 37,
+      "status": "new"
+    }
+  ],
+  "runtime_ms": 45589.164,
+  "candidates_scored": 48647,
+  "approved_candidates": 705,
+  "selected_candidates": 3,
+  "max_predicates": 3,
+  "min_precision": 0.95,
+  "max_validation_false_positives": 2,
+  "min_validation_precision": 0.5,
+  "max_rules": 12
+}

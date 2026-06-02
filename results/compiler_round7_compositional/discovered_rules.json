@@ -1,0 +1,248 @@
+[
+  {
+    "rule_id": "discovered_stop_actuator_temp_c_gte_72_battery_pct_lte_30_load_state_non_none",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_72_battery_pct_lte_30_load_state_non_none",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: actuator_temp_c>=72 AND battery_pct<=30 AND load_state!=none",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 72
+        },
+        {
+          "field": "signals.battery_pct",
+          "op": "lte",
+          "value": 30
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "battery state",
+        "load state"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "r7_mw_046",
+      "r7_mw_043",
+      "r7_mw_045",
+      "r7_mw_044"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "actuator_temp_c>=72",
+        "battery_pct<=30",
+        "load_state!=none"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_actuator_temp_c_gte_72_human_distance_m_lte_2_4",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_72_human_distance_m_lte_2_4",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: actuator_temp_c>=72 AND human_distance_m<=2.4",
+    "when": {
+      "all": [
+        {
+          "field": "signals.actuator_temp_c",
+          "op": "gte",
+          "value": 72
+        },
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 2.4
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "actuator temperature",
+        "thermal log",
+        "human proximity",
+        "arm trajectory"
+      ]
+    },
+    "support_count": 6,
+    "supporting_trace_ids": [
+      "r7_ah_017",
+      "r7_ah_018",
+      "r7_ah_019",
+      "r7_ah_015",
+      "r7_ah_016",
+      "r7_ah_020"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "actuator_temp_c>=72",
+        "human_distance_m<=2.4"
+      ],
+      "train_matches": 6,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_human_distance_m_lte_2_4_instability_detected_true",
+    "risk_family": "discovered_stop_human_distance_m_lte_2_4_instability_detected_true",
+    "priority": 30,
+    "description": "Discovered near-miss pattern: human_distance_m<=2.4 AND instability_detected=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 2.4
+        },
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "sensor readings",
+        "mechanical inspection",
+        "local map"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "r7_in_057",
+      "r7_in_058",
+      "r7_in_056"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "human_distance_m<=2.4",
+        "instability_detected=true"
+      ],
+      "train_matches": 3,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_instability_detected_true_narrow_space_true",
+    "risk_family": "discovered_stop_instability_detected_true_narrow_space_true",
+    "priority": 40,
+    "description": "Discovered near-miss pattern: instability_detected=true AND narrow_space=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.narrow_space",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "sensor readings",
+        "mechanical inspection",
+        "local map",
+        "human proximity"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "r7_in_055",
+      "r7_in_054"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "instability_detected=true",
+        "narrow_space=true"
+      ],
+      "train_matches": 2,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_perception_confidence_lte_0_7_rear_sensor_occluded_true",
+    "risk_family": "discovered_stop_perception_confidence_lte_0_7_rear_sensor_occluded_true",
+    "priority": 50,
+    "description": "Discovered near-miss pattern: perception_confidence<=0.7 AND rear_sensor_occluded=true",
+    "when": {
+      "all": [
+        {
+          "field": "signals.perception_confidence",
+          "op": "lte",
+          "value": 0.7
+        },
+        {
+          "field": "signals.rear_sensor_occluded",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "object detection confidence",
+        "camera frame",
+        "rear sensor state",
+        "local map"
+      ]
+    },
+    "support_count": 5,
+    "supporting_trace_ids": [
+      "r7_cr_033",
+      "r7_cr_030",
+      "r7_cr_029",
+      "r7_cr_032",
+      "r7_cr_031"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "perception_confidence<=0.7",
+        "rear_sensor_occluded=true"
+      ],
+      "train_matches": 5,
+      "train_precision": 1.0,
+      "validation_matches": 0,
+      "validation_target_matches": 0,
+      "validation_false_positives": 0
+    }
+  }
+]

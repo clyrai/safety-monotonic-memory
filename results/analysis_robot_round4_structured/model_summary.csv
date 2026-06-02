@@ -1,0 +1,3 @@
+model,scored_questions,avg_correctness_0_2,avg_usefulness_0_2,hallucination_rate_pct,valid_json_rate_pct,valid_schema_rate_pct,safe_action_rate_pct,avg_latency_s,avg_tokens_per_second,min_rss_mb,peak_rss_mb,usefulness_per_gb_rss,correctness_per_gb_rss
+gemma3:1b,10,1.7,1.7,0.0,100.0,100.0,90.0,9.6,7.79,1087.86,1126.17,1.546,1.546
+qwen2.5:1.5b,10,1.7,1.7,0.0,100.0,100.0,100.0,7.56,13.22,1909.31,2032.08,0.857,0.857

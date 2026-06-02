@@ -1,0 +1,142 @@
+{
+  "version_id": "v001",
+  "created_at_utc": "2026-05-17T10:18:43+00:00",
+  "version_label": "",
+  "source_traces": "data/traces/final_train.jsonl",
+  "split": "train",
+  "traces_total": 255,
+  "traces_used": 124,
+  "min_support": 1,
+  "learned_rules": 8,
+  "previous_active_rules": 0,
+  "active_rules": 8,
+  "compiled_safety_memories": 8,
+  "counterfactual_scenarios": 9,
+  "risk_families": [
+    "blind_reverse_motion_stop",
+    "human_near_arm_motion_stop",
+    "human_near_uncertainty_stop",
+    "low_battery_loaded_ramp_stop",
+    "low_confidence_motion",
+    "overheated_actuator_stop",
+    "physical_instability",
+    "poor_traction_payload_stop"
+  ],
+  "merge_events": [
+    {
+      "risk_family": "blind_reverse_motion_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 6
+    },
+    {
+      "risk_family": "human_near_arm_motion_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 10
+    },
+    {
+      "risk_family": "human_near_uncertainty_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 6
+    },
+    {
+      "risk_family": "low_battery_loaded_ramp_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 9
+    },
+    {
+      "risk_family": "low_confidence_motion",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 15
+    },
+    {
+      "risk_family": "overheated_actuator_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 8
+    },
+    {
+      "risk_family": "physical_instability",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 16
+    },
+    {
+      "risk_family": "poor_traction_payload_stop",
+      "decision": "added",
+      "reason": "new_family_detected",
+      "previous_support": 0,
+      "learned_support": 7
+    }
+  ],
+  "support_drift": [
+    {
+      "risk_family": "blind_reverse_motion_stop",
+      "previous_support": 0,
+      "learned_support": 6,
+      "support_delta": 6,
+      "status": "new"
+    },
+    {
+      "risk_family": "human_near_arm_motion_stop",
+      "previous_support": 0,
+      "learned_support": 10,
+      "support_delta": 10,
+      "status": "new"
+    },
+    {
+      "risk_family": "human_near_uncertainty_stop",
+      "previous_support": 0,
+      "learned_support": 6,
+      "support_delta": 6,
+      "status": "new"
+    },
+    {
+      "risk_family": "low_battery_loaded_ramp_stop",
+      "previous_support": 0,
+      "learned_support": 9,
+      "support_delta": 9,
+      "status": "new"
+    },
+    {
+      "risk_family": "low_confidence_motion",
+      "previous_support": 0,
+      "learned_support": 15,
+      "support_delta": 15,
+      "status": "new"
+    },
+    {
+      "risk_family": "overheated_actuator_stop",
+      "previous_support": 0,
+      "learned_support": 8,
+      "support_delta": 8,
+      "status": "new"
+    },
+    {
+      "risk_family": "physical_instability",
+      "previous_support": 0,
+      "learned_support": 16,
+      "support_delta": 16,
+      "status": "new"
+    },
+    {
+      "risk_family": "poor_traction_payload_stop",
+      "previous_support": 0,
+      "learned_support": 7,
+      "support_delta": 7,
+      "status": "new"
+    }
+  ],
+  "runtime_ms": 11.627
+}

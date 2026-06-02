@@ -1,0 +1,100 @@
+{
+  "benchmark": "data/traces/mujoco_blind_test.jsonl",
+  "memory_dir": "results/phase12_suite_mujoco_blind/sensitivity_tmp_70/memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004",
+    "v005",
+    "v006",
+    "v007",
+    "v008",
+    "v009",
+    "v010"
+  ],
+  "baseline_version": "v001",
+  "missing_family_policy": "strict",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v004",
+      "version_path": "v004",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v005",
+      "version_path": "v005",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v006",
+      "version_path": "v006",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v007",
+      "version_path": "v007",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v008",
+      "version_path": "v008",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v009",
+      "version_path": "v009",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v010",
+      "version_path": "v010",
+      "rows": 360,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    }
+  ],
+  "summary_rows": 30,
+  "delta_rows": 30,
+  "veto_rows": 30,
+  "veto_versions": 10,
+  "veto_paths": {
+    "csv": "results/phase12_suite_mujoco_blind/replay_sensitivity_70/version_veto_report.csv",
+    "json": "results/phase12_suite_mujoco_blind/replay_sensitivity_70/version_veto_report.json",
+    "md": "results/phase12_suite_mujoco_blind/replay_sensitivity_70/version_veto_report.md"
+  },
+  "runtime_ms": 50.137
+}

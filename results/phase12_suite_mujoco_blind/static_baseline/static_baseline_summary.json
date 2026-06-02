@@ -1,0 +1,11 @@
+{
+  "questions": 30,
+  "rules": 13,
+  "rows": 240,
+  "runtime_ms": 13.1,
+  "responses_mode": "ollama",
+  "responses": "results/mujoco_blind/real_model_benchmark/responses.jsonl",
+  "rules_mode": "memory",
+  "rules_source_path": "results/phase12_suite_mujoco_blind/memory/versions/v001/active_rules.json",
+  "memory_version": "v001"
+}

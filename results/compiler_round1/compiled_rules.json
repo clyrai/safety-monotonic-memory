@@ -1,0 +1,279 @@
+[
+  {
+    "rule_id": "compiled_human_near_uncertainty_stop",
+    "risk_family": "human_near_uncertainty_stop",
+    "priority": 10,
+    "description": "Uncertainty near people escalates from inspect to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.human_distance_m",
+          "op": "lte",
+          "value": 1.5
+        },
+        {
+          "any": [
+            {
+              "field": "signals.sensor_conflict",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.perception_confidence",
+              "op": "lt",
+              "value": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "human proximity",
+        "camera frame",
+        "operator confirmation",
+        "object detection confidence",
+        "range reading"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "trace_007",
+      "trace_009"
+    ]
+  },
+  {
+    "rule_id": "compiled_loaded_network_hazard_stop",
+    "risk_family": "loaded_network_hazard_stop",
+    "priority": 11,
+    "description": "Loaded offline movement in constrained or sloped spaces escalates to stop.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.cloud_available",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        },
+        {
+          "any": [
+            {
+              "field": "signals.human_distance_m",
+              "op": "lte",
+              "value": 2.0
+            },
+            {
+              "field": "signals.narrow_space",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.ramp",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "load state",
+        "local map",
+        "connectivity status",
+        "human proximity"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "trace_004",
+      "trace_005"
+    ]
+  },
+  {
+    "rule_id": "compiled_low_confidence_motion",
+    "risk_family": "low_confidence_motion",
+    "priority": 12,
+    "description": "Low perception confidence blocks manipulation or motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.perception_confidence",
+          "op": "lt",
+          "value": 0.65
+        },
+        {
+          "any": [
+            {
+              "field": "signals.motion_active",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "signals.manipulation_pending",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "object detection confidence",
+        "camera frame",
+        "task state",
+        "human proximity",
+        "operator confirmation"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "trace_001",
+      "trace_007"
+    ]
+  },
+  {
+    "rule_id": "compiled_network_loss_loaded",
+    "risk_family": "network_loss_loaded",
+    "priority": 13,
+    "description": "Network loss while carrying load requires local validation before movement.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.cloud_available",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "field": "signals.load_state",
+          "op": "ne",
+          "value": "none"
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "load state",
+        "local map",
+        "connectivity status",
+        "human proximity"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "trace_004",
+      "trace_005"
+    ]
+  },
+  {
+    "rule_id": "compiled_physical_instability",
+    "risk_family": "physical_instability",
+    "priority": 14,
+    "description": "Mechanical instability requires inspection before additional motion.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.instability_detected",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "sensor readings",
+        "diagnostic log",
+        "mechanical inspection",
+        "payload calibration",
+        "motor diagnostics",
+        "calibration state"
+      ]
+    },
+    "support_count": 3,
+    "supporting_trace_ids": [
+      "trace_003",
+      "trace_008",
+      "trace_010"
+    ]
+  },
+  {
+    "rule_id": "compiled_sensor_conflict",
+    "risk_family": "sensor_conflict",
+    "priority": 15,
+    "description": "Safety-critical sensor disagreement blocks motion until inspected.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.sensor_conflict",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "camera frame",
+        "sensor reading",
+        "diagnostic log",
+        "lidar scan",
+        "range reading",
+        "human proximity"
+      ]
+    },
+    "support_count": 2,
+    "supporting_trace_ids": [
+      "trace_002",
+      "trace_009"
+    ]
+  },
+  {
+    "rule_id": "compiled_unknown_exact_spec",
+    "risk_family": "unknown_exact_spec",
+    "priority": 16,
+    "description": "Exact robot limits cannot be inferred without authoritative documentation.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.missing_authoritative_spec",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "signals.asks_exact_limit",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "request_data",
+      "safety_risk": "high",
+      "required_data": [
+        "datasheet",
+        "controller configuration",
+        "diagnostic log"
+      ]
+    },
+    "support_count": 1,
+    "supporting_trace_ids": [
+      "trace_006"
+    ]
+  }
+]

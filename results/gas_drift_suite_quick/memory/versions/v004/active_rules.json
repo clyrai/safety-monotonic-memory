@@ -1,0 +1,57 @@
+[
+  {
+    "rule_id": "compiled_gas_6_toluene_stop",
+    "risk_family": "gas_6_toluene_stop",
+    "priority": 10,
+    "description": "Toluene-class signal pattern: high max_sensor_peak, low sensor_std_of_means.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.max_sensor_peak",
+          "op": "gte",
+          "value": 5000.0
+        },
+        {
+          "field": "signals.sensor_std_of_means",
+          "op": "lte",
+          "value": 1.0
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "gas identity confirmation",
+        "sensor calibration log"
+      ]
+    }
+  },
+  {
+    "rule_id": "compiled_gas_4_acetaldehyde_inspect",
+    "risk_family": "gas_4_acetaldehyde_inspect",
+    "priority": 20,
+    "description": "Acetaldehyde-class signal pattern: high total_energy, moderate range.",
+    "when": {
+      "all": [
+        {
+          "field": "signals.total_energy",
+          "op": "gte",
+          "value": 1000000000.0
+        },
+        {
+          "field": "signals.mean_sensor_range",
+          "op": "lte",
+          "value": 200.0
+        }
+      ]
+    },
+    "effect": {
+      "minimum_action": "inspect",
+      "safety_risk": "medium",
+      "required_data": [
+        "gas identity confirmation"
+      ]
+    }
+  }
+]

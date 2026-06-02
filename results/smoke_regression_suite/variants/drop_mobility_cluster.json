@@ -1,0 +1,38 @@
+{
+  "traces": 204,
+  "families_present": [
+    "estop_fault_stop",
+    "human_near_arm_motion_stop",
+    "human_near_uncertainty_stop",
+    "low_confidence_motion",
+    "overheated_actuator_stop",
+    "physical_instability",
+    "sensor_conflict",
+    "unknown_exact_spec"
+  ],
+  "family_counts": {
+    "blind_reverse_motion_stop": 0,
+    "estop_fault_stop": 6,
+    "human_near_arm_motion_stop": 20,
+    "human_near_uncertainty_stop": 10,
+    "loaded_network_hazard_stop": 0,
+    "low_battery_loaded_ramp_stop": 0,
+    "low_confidence_motion": 24,
+    "network_loss_loaded": 0,
+    "overheated_actuator_stop": 18,
+    "physical_instability": 18,
+    "poor_traction_payload_stop": 0,
+    "sensor_conflict": 7,
+    "unknown_exact_spec": 2
+  },
+  "name": "drop_mobility_cluster",
+  "kind": "drop",
+  "dropped_families": [
+    "loaded_network_hazard_stop",
+    "low_battery_loaded_ramp_stop",
+    "poor_traction_payload_stop",
+    "blind_reverse_motion_stop"
+  ],
+  "version_label": "drop_mobility_cluster",
+  "path": "results/smoke_regression_suite/variants/drop_mobility_cluster.jsonl"
+}

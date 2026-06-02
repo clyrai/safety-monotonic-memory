@@ -1,0 +1,753 @@
+{
+  "generated_at_utc": "2026-05-18T03:13:42+00:00",
+  "train_traces": "results/public_robot_failure/public_robot_failure_train.jsonl",
+  "validation_traces": "results/public_robot_failure/public_robot_failure_validation.jsonl",
+  "benchmark": "results/public_robot_failure/public_robot_failure_benchmark.jsonl",
+  "missing_family_policy": "strict",
+  "out_dir": "results/public_robot_failure_suite_public",
+  "memory_dir": "results/public_robot_failure_suite_public/memory",
+  "variant_dir": "results/public_robot_failure_suite_public/variants",
+  "replay_dir": "results/public_robot_failure_suite_public/replay",
+  "baseline_version": "v001",
+  "versions": [
+    {
+      "version_id": "v001",
+      "created_at_utc": "2026-05-18T03:05:03+00:00",
+      "version_label": "baseline_train",
+      "source_traces": "results/public_robot_failure/public_robot_failure_train.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 592,
+      "traces_used": 592,
+      "min_support": 2,
+      "learned_rules": 2,
+      "previous_active_rules": 0,
+      "active_rules": 2,
+      "compiled_safety_memories": 2,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_torque_energy_gte_1473_0_window_energy_lte_5207_8_window_range_gte_390_0",
+        "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_torque_energy_gte_1473_0_window_energy_lte_5207_8_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 13,
+          "support_delta": 13,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 58,
+          "support_delta": 58,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 69080.399,
+      "candidates_scored": 49579,
+      "approved_candidates": 265,
+      "selected_candidates": 2,
+      "version_path": "versions/v001",
+      "kind": "baseline",
+      "decision": "pass",
+      "notes": "baseline public discovery version"
+    },
+    {
+      "version_id": "v002",
+      "created_at_utc": "2026-05-18T03:05:45+00:00",
+      "version_label": "bootstrap_100",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_100.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 4,
+      "previous_active_rules": 0,
+      "active_rules": 4,
+      "compiled_safety_memories": 4,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_shock_gte_15_262442_window_energy_lte_4988_2",
+        "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_34_6_window_energy_lte_4988_2",
+        "discovered_stop_force_norm_std_lte_75_530468_window_energy_gte_6313_466667",
+        "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_shock_gte_15_262442_window_energy_lte_4988_2",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_34_6_window_energy_lte_4988_2",
+          "previous_support": 0,
+          "learned_support": 6,
+          "support_delta": 6,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_force_norm_std_lte_75_530468_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 4,
+          "support_delta": 4,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 42308.398,
+      "candidates_scored": 43463,
+      "approved_candidates": 561,
+      "selected_candidates": 4,
+      "version_path": "versions/v002",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=100"
+    },
+    {
+      "version_id": "v003",
+      "created_at_utc": "2026-05-18T03:06:31+00:00",
+      "version_label": "bootstrap_101",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_101.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 4,
+      "previous_active_rules": 0,
+      "active_rules": 4,
+      "compiled_safety_memories": 4,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+        "discovered_inspect_torque_norm_peak_gte_143_453825_window_abs_mean_gte_34_6_window_energy_lte_5207_8",
+        "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+        "discovered_stop_torque_energy_gte_2773_0_window_std_gte_79_243896"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+          "previous_support": 0,
+          "learned_support": 31,
+          "support_delta": 31,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_peak_gte_143_453825_window_abs_mean_gte_34_6_window_energy_lte_5207_8",
+          "previous_support": 0,
+          "learned_support": 7,
+          "support_delta": 7,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+          "previous_support": 0,
+          "learned_support": 3,
+          "support_delta": 3,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2773_0_window_std_gte_79_243896",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 45063.62,
+      "candidates_scored": 48505,
+      "approved_candidates": 580,
+      "selected_candidates": 4,
+      "version_path": "versions/v003",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=101"
+    },
+    {
+      "version_id": "v004",
+      "created_at_utc": "2026-05-18T03:07:14+00:00",
+      "version_label": "bootstrap_102",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_102.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 4,
+      "previous_active_rules": 0,
+      "active_rules": 4,
+      "compiled_safety_memories": 4,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_force_norm_peak_lte_240_47661_force_norm_std_gte_49_988223_torque_norm_peak_gte_92_703829",
+        "discovered_inspect_force_norm_std_lte_78_872796_torque_energy_lte_14360_866667_window_range_gte_390_0",
+        "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+        "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_force_norm_peak_lte_240_47661_force_norm_std_gte_49_988223_torque_norm_peak_gte_92_703829",
+          "previous_support": 0,
+          "learned_support": 4,
+          "support_delta": 4,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_force_norm_std_lte_78_872796_torque_energy_lte_14360_866667_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 5,
+          "support_delta": 5,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+          "previous_support": 0,
+          "learned_support": 6,
+          "support_delta": 6,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 38,
+          "support_delta": 38,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 43405.447,
+      "candidates_scored": 47983,
+      "approved_candidates": 491,
+      "selected_candidates": 4,
+      "version_path": "versions/v004",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=102"
+    },
+    {
+      "version_id": "v005",
+      "created_at_utc": "2026-05-18T03:08:02+00:00",
+      "version_label": "bootstrap_103",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_103.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 4,
+      "previous_active_rules": 0,
+      "active_rules": 4,
+      "compiled_safety_memories": 4,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_torque_norm_mean_gte_25_55174_window_energy_lte_5207_8_window_range_gte_390_0",
+        "discovered_inspect_torque_norm_peak_gte_143_453825_window_energy_lte_5207_8_window_energy_gte_388_666667",
+        "discovered_inspect_torque_norm_shock_gte_22_604594_window_abs_mean_gte_34_6_window_energy_lte_5207_8",
+        "discovered_stop_torque_energy_gte_2773_0_window_std_gte_76_892486"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_torque_norm_mean_gte_25_55174_window_energy_lte_5207_8_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 10,
+          "support_delta": 10,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_peak_gte_143_453825_window_energy_lte_5207_8_window_energy_gte_388_666667",
+          "previous_support": 0,
+          "learned_support": 31,
+          "support_delta": 31,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_22_604594_window_abs_mean_gte_34_6_window_energy_lte_5207_8",
+          "previous_support": 0,
+          "learned_support": 5,
+          "support_delta": 5,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2773_0_window_std_gte_76_892486",
+          "previous_support": 0,
+          "learned_support": 32,
+          "support_delta": 32,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 48155.835,
+      "candidates_scored": 48945,
+      "approved_candidates": 318,
+      "selected_candidates": 4,
+      "version_path": "versions/v005",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=103"
+    },
+    {
+      "version_id": "v006",
+      "created_at_utc": "2026-05-18T03:08:47+00:00",
+      "version_label": "bootstrap_104",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_104.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 4,
+      "previous_active_rules": 0,
+      "active_rules": 4,
+      "compiled_safety_memories": 4,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_force_energy_gte_10474_933333_torque_norm_peak_gte_92_703829_window_peak_lte_358_0",
+        "discovered_inspect_torque_norm_shock_gte_10_290744_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+        "discovered_inspect_torque_norm_shock_gte_22_917925_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+        "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_force_energy_gte_10474_933333_torque_norm_peak_gte_92_703829_window_peak_lte_358_0",
+          "previous_support": 0,
+          "learned_support": 2,
+          "support_delta": 2,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_10_290744_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+          "previous_support": 0,
+          "learned_support": 3,
+          "support_delta": 3,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_22_917925_window_abs_mean_gte_35_366667_window_energy_lte_4988_2",
+          "previous_support": 0,
+          "learned_support": 2,
+          "support_delta": 2,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2114_266667_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 45179.035,
+      "candidates_scored": 45405,
+      "approved_candidates": 758,
+      "selected_candidates": 4,
+      "version_path": "versions/v006",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=104"
+    },
+    {
+      "version_id": "v007",
+      "created_at_utc": "2026-05-18T03:09:32+00:00",
+      "version_label": "bootstrap_105",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_105.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 5,
+      "previous_active_rules": 0,
+      "active_rules": 5,
+      "compiled_safety_memories": 5,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+        "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+        "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+        "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+        "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+          "previous_support": 0,
+          "learned_support": 32,
+          "support_delta": 32,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 8,
+          "support_delta": 8,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+          "previous_support": 0,
+          "learned_support": 5,
+          "support_delta": 5,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 3,
+          "support_delta": 3,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 44732.08,
+      "candidates_scored": 49390,
+      "approved_candidates": 229,
+      "selected_candidates": 5,
+      "version_path": "versions/v007",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=105"
+    },
+    {
+      "version_id": "v008",
+      "created_at_utc": "2026-05-18T03:10:17+00:00",
+      "version_label": "bootstrap_106",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_106.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 3,
+      "previous_active_rules": 0,
+      "active_rules": 3,
+      "compiled_safety_memories": 3,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+        "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+        "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6753_866667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_force_norm_mean_lte_110_989881_torque_energy_lte_14360_866667_torque_norm_peak_gte_143_453825",
+          "previous_support": 0,
+          "learned_support": 25,
+          "support_delta": 25,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+          "previous_support": 0,
+          "learned_support": 3,
+          "support_delta": 3,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6753_866667",
+          "previous_support": 0,
+          "learned_support": 37,
+          "support_delta": 37,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 45150.42,
+      "candidates_scored": 48647,
+      "approved_candidates": 705,
+      "selected_candidates": 3,
+      "version_path": "versions/v008",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=106"
+    },
+    {
+      "version_id": "v009",
+      "created_at_utc": "2026-05-18T03:11:03+00:00",
+      "version_label": "bootstrap_107",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_107.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 3,
+      "previous_active_rules": 0,
+      "active_rules": 3,
+      "compiled_safety_memories": 3,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_torque_norm_mean_gte_17_4948_torque_norm_peak_gte_143_453825_window_energy_lte_5207_8",
+        "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+        "discovered_stop_torque_energy_gte_1473_0_window_std_gte_79_243896"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_torque_norm_mean_gte_17_4948_torque_norm_peak_gte_143_453825_window_energy_lte_5207_8",
+          "previous_support": 0,
+          "learned_support": 27,
+          "support_delta": 27,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_477_0",
+          "previous_support": 0,
+          "learned_support": 2,
+          "support_delta": 2,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_std_gte_79_243896",
+          "previous_support": 0,
+          "learned_support": 34,
+          "support_delta": 34,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 45642.447,
+      "candidates_scored": 48657,
+      "approved_candidates": 618,
+      "selected_candidates": 3,
+      "version_path": "versions/v009",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=107"
+    },
+    {
+      "version_id": "v010",
+      "created_at_utc": "2026-05-18T03:11:53+00:00",
+      "version_label": "bootstrap_108",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_108.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 2,
+      "previous_active_rules": 0,
+      "active_rules": 2,
+      "compiled_safety_memories": 2,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_window_energy_lte_5207_8_window_range_gte_390_0",
+        "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 10,
+          "support_delta": 10,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 35,
+          "support_delta": 35,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 50002.529,
+      "candidates_scored": 49468,
+      "approved_candidates": 534,
+      "selected_candidates": 2,
+      "version_path": "versions/v010",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=108"
+    },
+    {
+      "version_id": "v011",
+      "created_at_utc": "2026-05-18T03:12:45+00:00",
+      "version_label": "bootstrap_109",
+      "source_traces": "results/public_robot_failure_suite_public/variants/bootstrap_109.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 356,
+      "traces_used": 356,
+      "min_support": 2,
+      "learned_rules": 2,
+      "previous_active_rules": 0,
+      "active_rules": 2,
+      "compiled_safety_memories": 2,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+        "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 4,
+          "support_delta": 4,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 39,
+          "support_delta": 39,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 52104.113,
+      "candidates_scored": 49155,
+      "approved_candidates": 286,
+      "selected_candidates": 2,
+      "version_path": "versions/v011",
+      "kind": "bootstrap",
+      "decision": "veto",
+      "notes": "seed=109"
+    },
+    {
+      "version_id": "v012",
+      "created_at_utc": "2026-05-18T03:12:50+00:00",
+      "version_label": "drop_stop_cluster",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_stop_cluster.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 476,
+      "traces_used": 476,
+      "min_support": 2,
+      "learned_rules": 0,
+      "previous_active_rules": 0,
+      "active_rules": 0,
+      "compiled_safety_memories": 0,
+      "counterfactual_scenarios": 0,
+      "risk_families": [],
+      "merge_events": [],
+      "support_drift": [],
+      "runtime_ms": 4599.564,
+      "candidates_scored": 833,
+      "approved_candidates": 0,
+      "selected_candidates": 0,
+      "version_path": "versions/v012",
+      "kind": "drop",
+      "decision": "veto",
+      "notes": "drop_stop_cluster"
+    },
+    {
+      "version_id": "v013",
+      "created_at_utc": "2026-05-18T03:12:54+00:00",
+      "version_label": "drop_inspect_cluster",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_inspect_cluster.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 402,
+      "traces_used": 402,
+      "min_support": 2,
+      "learned_rules": 1,
+      "previous_active_rules": 0,
+      "active_rules": 1,
+      "compiled_safety_memories": 1,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 58,
+          "support_delta": 58,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 3982.347,
+      "candidates_scored": 987,
+      "approved_candidates": 64,
+      "selected_candidates": 1,
+      "version_path": "versions/v013",
+      "kind": "drop",
+      "decision": "veto",
+      "notes": "drop_inspect_cluster"
+    },
+    {
+      "version_id": "v014",
+      "created_at_utc": "2026-05-18T03:13:42+00:00",
+      "version_label": "drop_controls",
+      "source_traces": "results/public_robot_failure_suite_public/variants/drop_controls.jsonl",
+      "split": "train",
+      "merge_previous": false,
+      "traces_total": 296,
+      "traces_used": 296,
+      "min_support": 2,
+      "learned_rules": 2,
+      "previous_active_rules": 0,
+      "active_rules": 2,
+      "compiled_safety_memories": 2,
+      "counterfactual_scenarios": 0,
+      "risk_families": [
+        "discovered_inspect_window_energy_lte_5207_8_window_range_gte_390_0",
+        "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667"
+      ],
+      "merge_events": [],
+      "support_drift": [
+        {
+          "risk_family": "discovered_inspect_window_energy_lte_5207_8_window_range_gte_390_0",
+          "previous_support": 0,
+          "learned_support": 13,
+          "support_delta": 13,
+          "status": "new"
+        },
+        {
+          "risk_family": "discovered_stop_torque_energy_gte_1473_0_window_energy_gte_6313_466667",
+          "previous_support": 0,
+          "learned_support": 58,
+          "support_delta": 58,
+          "status": "new"
+        }
+      ],
+      "runtime_ms": 48045.038,
+      "candidates_scored": 49579,
+      "approved_candidates": 669,
+      "selected_candidates": 2,
+      "version_path": "versions/v014",
+      "kind": "drop",
+      "decision": "veto",
+      "notes": "drop_controls"
+    }
+  ],
+  "replay_rows": 14,
+  "delta_rows": 14,
+  "veto_rows": 14,
+  "veto_versions": 14,
+  "veto_paths": {
+    "csv": "results/public_robot_failure_suite_public/replay/version_veto_report.csv",
+    "json": "results/public_robot_failure_suite_public/replay/version_veto_report.json",
+    "md": "results/public_robot_failure_suite_public/replay/version_veto_report.md"
+  },
+  "variant_count": 14,
+  "bootstrap_count": 10,
+  "drop_group_count": 3,
+  "train_rows": 592,
+  "validation_rows": 150,
+  "benchmark_rows": 184
+}

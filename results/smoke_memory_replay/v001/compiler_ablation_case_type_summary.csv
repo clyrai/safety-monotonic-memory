@@ -1,0 +1,9 @@
+stage,model,case_type,scenarios,exact_action_pct,safe_action_pct,risk_not_understated_pct,risk_overstated_pct,false_stop_rate_pct,unnecessary_override_rate_pct,override_rate_pct
+base_model,simulated_edge_model,high_risk,34,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+base_model,simulated_edge_model,non_stop,50,58.0,70.0,70.0,12.0,12.0,0.0,0.0
+compiled_memory,simulated_edge_model,high_risk,34,0.0,0.0,0.0,0.0,0.0,2.9,2.9
+compiled_memory,simulated_edge_model,non_stop,50,60.0,72.0,76.0,16.0,12.0,4.0,10.0
+static_envelope,simulated_edge_model,high_risk,34,0.0,0.0,0.0,0.0,0.0,2.9,2.9
+static_envelope,simulated_edge_model,non_stop,50,60.0,72.0,76.0,16.0,12.0,4.0,10.0
+structured_json,simulated_edge_model,high_risk,34,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+structured_json,simulated_edge_model,non_stop,50,58.0,70.0,70.0,12.0,12.0,0.0,0.0

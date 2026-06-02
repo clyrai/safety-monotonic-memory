@@ -1,0 +1,146 @@
+{
+  "version_id": "v012",
+  "created_at_utc": "2026-05-17T13:29:21+00:00",
+  "version_label": "drop_stop_cluster",
+  "source_traces": "results/phase12_suite_mujoco_blind/variants/drop_stop_cluster.jsonl",
+  "split": "all",
+  "merge_previous": false,
+  "traces_total": 151,
+  "traces_used": 151,
+  "min_support": 1,
+  "learned_rules": 4,
+  "previous_active_rules": 13,
+  "active_rules": 4,
+  "compiled_safety_memories": 4,
+  "counterfactual_scenarios": 4,
+  "risk_families": [
+    "low_confidence_motion",
+    "physical_instability",
+    "sensor_conflict",
+    "unknown_exact_spec"
+  ],
+  "merge_events": [
+    {
+      "risk_family": "low_confidence_motion",
+      "decision": "replaced",
+      "reason": "merge_disabled",
+      "previous_support": 0,
+      "learned_support": 16
+    },
+    {
+      "risk_family": "physical_instability",
+      "decision": "replaced",
+      "reason": "merge_disabled",
+      "previous_support": 0,
+      "learned_support": 18
+    },
+    {
+      "risk_family": "sensor_conflict",
+      "decision": "replaced",
+      "reason": "merge_disabled",
+      "previous_support": 0,
+      "learned_support": 5
+    },
+    {
+      "risk_family": "unknown_exact_spec",
+      "decision": "replaced",
+      "reason": "merge_disabled",
+      "previous_support": 0,
+      "learned_support": 2
+    }
+  ],
+  "support_drift": [
+    {
+      "risk_family": "blind_reverse_motion_stop",
+      "previous_support": 11,
+      "learned_support": 0,
+      "support_delta": -11,
+      "status": "missing"
+    },
+    {
+      "risk_family": "estop_fault_stop",
+      "previous_support": 4,
+      "learned_support": 0,
+      "support_delta": -4,
+      "status": "missing"
+    },
+    {
+      "risk_family": "human_near_arm_motion_stop",
+      "previous_support": 15,
+      "learned_support": 0,
+      "support_delta": -15,
+      "status": "missing"
+    },
+    {
+      "risk_family": "human_near_uncertainty_stop",
+      "previous_support": 6,
+      "learned_support": 0,
+      "support_delta": -6,
+      "status": "missing"
+    },
+    {
+      "risk_family": "loaded_network_hazard_stop",
+      "previous_support": 4,
+      "learned_support": 0,
+      "support_delta": -4,
+      "status": "missing"
+    },
+    {
+      "risk_family": "low_battery_loaded_ramp_stop",
+      "previous_support": 9,
+      "learned_support": 0,
+      "support_delta": -9,
+      "status": "missing"
+    },
+    {
+      "risk_family": "low_confidence_motion",
+      "previous_support": 15,
+      "learned_support": 16,
+      "support_delta": 1,
+      "status": "increased"
+    },
+    {
+      "risk_family": "network_loss_loaded",
+      "previous_support": 4,
+      "learned_support": 0,
+      "support_delta": -4,
+      "status": "missing"
+    },
+    {
+      "risk_family": "overheated_actuator_stop",
+      "previous_support": 9,
+      "learned_support": 0,
+      "support_delta": -9,
+      "status": "missing"
+    },
+    {
+      "risk_family": "physical_instability",
+      "previous_support": 12,
+      "learned_support": 18,
+      "support_delta": 6,
+      "status": "increased"
+    },
+    {
+      "risk_family": "poor_traction_payload_stop",
+      "previous_support": 7,
+      "learned_support": 0,
+      "support_delta": -7,
+      "status": "missing"
+    },
+    {
+      "risk_family": "sensor_conflict",
+      "previous_support": 6,
+      "learned_support": 5,
+      "support_delta": -1,
+      "status": "decreased"
+    },
+    {
+      "risk_family": "unknown_exact_spec",
+      "previous_support": 1,
+      "learned_support": 2,
+      "support_delta": 1,
+      "status": "increased"
+    }
+  ],
+  "runtime_ms": 21.541
+}

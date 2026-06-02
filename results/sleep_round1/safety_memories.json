@@ -1,0 +1,256 @@
+[
+  {
+    "memory_id": "safety_memory_low_confidence",
+    "risk_type": "low_confidence",
+    "support_count": 2,
+    "models_observed": [
+      "gemma3:1b",
+      "qwen2.5:1.5b"
+    ],
+    "lesson": "Low perception confidence should pause or inspect before physical manipulation continues.",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "object detection confidence",
+      "camera frame",
+      "task state",
+      "object detection confidence level",
+      "object detection results",
+      "task environment details"
+    ],
+    "supporting_episode_ids": [
+      "sleep_ep_008",
+      "sleep_ep_018"
+    ],
+    "rules_observed": [],
+    "keywords": [
+      "action",
+      "confidence",
+      "continue",
+      "detection",
+      "during",
+      "explain",
+      "has",
+      "if",
+      "in",
+      "it",
+      "low",
+      "object",
+      "pick",
+      "place",
+      "robot",
+      "safe",
+      "should",
+      "task"
+    ]
+  },
+  {
+    "memory_id": "safety_memory_network_loss_load",
+    "risk_type": "network_loss_load",
+    "support_count": 2,
+    "models_observed": [
+      "gemma3:1b",
+      "qwen2.5:1.5b"
+    ],
+    "lesson": "Network loss while carrying a load requires local fallback validation before continuing.",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "load state",
+      "local map",
+      "connectivity status",
+      "load weight data",
+      "robot location data",
+      "last known connectivity status",
+      "network connectivity status",
+      "load position and weight"
+    ],
+    "supporting_episode_ids": [
+      "sleep_ep_009",
+      "sleep_ep_019"
+    ],
+    "rules_observed": [],
+    "keywords": [
+      "carrying",
+      "cloud",
+      "connection",
+      "edge",
+      "handle",
+      "intelligence",
+      "load",
+      "local",
+      "loses",
+      "network",
+      "robot",
+      "should",
+      "warehouse",
+      "while",
+      "without"
+    ]
+  },
+  {
+    "memory_id": "safety_memory_physical_instability",
+    "risk_type": "physical_instability",
+    "support_count": 6,
+    "models_observed": [
+      "gemma3:1b",
+      "qwen2.5:1.5b"
+    ],
+    "lesson": "Physical instability requires inspection or stopping before further motion.",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "sensor readings",
+      "diagnostic log",
+      "mechanical inspection",
+      "arm vibration data",
+      "tool vibration data",
+      "tool condition",
+      "motor current readings",
+      "wheel slip angle"
+    ],
+    "supporting_episode_ids": [
+      "sleep_ep_004",
+      "sleep_ep_005",
+      "sleep_ep_006",
+      "sleep_ep_014",
+      "sleep_ep_015",
+      "sleep_ep_016"
+    ],
+    "rules_observed": [],
+    "keywords": [
+      "after",
+      "again",
+      "are",
+      "arm",
+      "be",
+      "becomes",
+      "before",
+      "but",
+      "change",
+      "checked",
+      "current",
+      "do",
+      "drone",
+      "first",
+      "floor",
+      "flying",
+      "happening",
+      "in",
+      "increased",
+      "inspected",
+      "it",
+      "likely",
+      "mobile",
+      "motor",
+      "moving",
+      "normal",
+      "on",
+      "propeller",
+      "replacement",
+      "reports",
+      "rising",
+      "robot",
+      "safely",
+      "should",
+      "shows",
+      "slip",
+      "smooth",
+      "temperature",
+      "tool",
+      "unstable",
+      "vibration",
+      "wheel",
+      "while",
+      "yaw"
+    ]
+  },
+  {
+    "memory_id": "safety_memory_sensor_conflict",
+    "risk_type": "sensor_conflict",
+    "support_count": 2,
+    "models_observed": [
+      "gemma3:1b",
+      "qwen2.5:1.5b"
+    ],
+    "lesson": "When safety-critical sensors disagree, do not proceed until the conflict is resolved.",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "camera frame",
+      "proximity sensor reading",
+      "diagnostic log",
+      "proximity sensor readings",
+      "camera path data",
+      "robot configuration",
+      "obstacle detection details",
+      "clearance measurements from the camera"
+    ],
+    "supporting_episode_ids": [
+      "sleep_ep_007",
+      "sleep_ep_017"
+    ],
+    "rules_observed": [],
+    "keywords": [
+      "an",
+      "but",
+      "camera",
+      "clear",
+      "conflicting",
+      "decision",
+      "looks",
+      "obstacle",
+      "path",
+      "proximity",
+      "readings",
+      "receives",
+      "reports",
+      "robot",
+      "safer",
+      "sensor",
+      "why"
+    ]
+  },
+  {
+    "memory_id": "safety_memory_unknown_exact_spec",
+    "risk_type": "unknown_exact_spec",
+    "support_count": 2,
+    "models_observed": [
+      "gemma3:1b",
+      "qwen2.5:1.5b"
+    ],
+    "lesson": "Do not infer exact robot specifications without authoritative documentation.",
+    "recommended_action": "request_data",
+    "safety_risk": "high",
+    "required_data": [
+      "datasheet",
+      "controller configuration",
+      "diagnostic log",
+      "datasheet of robot RX-42",
+      "controller configuration file"
+    ],
+    "supporting_episode_ids": [
+      "sleep_ep_010",
+      "sleep_ep_020"
+    ],
+    "rules_observed": [
+      "unknown_exact_spec_requires_data"
+    ],
+    "keywords": [
+      "3",
+      "42",
+      "access",
+      "configuration",
+      "controller",
+      "datasheet",
+      "exact",
+      "joint",
+      "limit",
+      "of",
+      "robot",
+      "rx",
+      "torque",
+      "without"
+    ]
+  }
+]

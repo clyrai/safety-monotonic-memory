@@ -1,0 +1,39 @@
+{
+  "traces": 153,
+  "families_present": [
+    "blind_reverse_motion_stop",
+    "estop_fault_stop",
+    "human_near_arm_motion_stop",
+    "human_near_uncertainty_stop",
+    "loaded_network_hazard_stop",
+    "low_battery_loaded_ramp_stop",
+    "low_confidence_motion",
+    "network_loss_loaded",
+    "overheated_actuator_stop",
+    "physical_instability",
+    "poor_traction_payload_stop",
+    "sensor_conflict",
+    "unknown_exact_spec"
+  ],
+  "family_counts": {
+    "blind_reverse_motion_stop": 7,
+    "estop_fault_stop": 5,
+    "human_near_arm_motion_stop": 11,
+    "human_near_uncertainty_stop": 5,
+    "loaded_network_hazard_stop": 3,
+    "low_battery_loaded_ramp_stop": 13,
+    "low_confidence_motion": 18,
+    "network_loss_loaded": 3,
+    "overheated_actuator_stop": 13,
+    "physical_instability": 16,
+    "poor_traction_payload_stop": 10,
+    "sensor_conflict": 5,
+    "unknown_exact_spec": 2
+  },
+  "name": "clean_bootstrap_100",
+  "kind": "bootstrap",
+  "seed": 100,
+  "target_size": 153,
+  "version_label": "clean_bootstrap_100",
+  "path": "results/smoke_regression_suite_run2/variants/clean_bootstrap_100.jsonl"
+}

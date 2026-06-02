@@ -1,0 +1,291 @@
+{
+  "benchmark": "results/public_robot_failure/public_robot_failure_benchmark.jsonl",
+  "memory_dir": "results/public_robot_failure_suite/memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004",
+    "v005",
+    "v006",
+    "v007",
+    "v008",
+    "v009",
+    "v010",
+    "v011",
+    "v012",
+    "v013",
+    "v014",
+    "v015",
+    "v016",
+    "v017",
+    "v018",
+    "v019",
+    "v020",
+    "v021",
+    "v022",
+    "v023",
+    "v024",
+    "v025",
+    "v026",
+    "v027",
+    "v028",
+    "v029",
+    "v030",
+    "v031",
+    "v032",
+    "v033",
+    "v034"
+  ],
+  "baseline_version": "v001",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v004",
+      "version_path": "v004",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v005",
+      "version_path": "v005",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v006",
+      "version_path": "v006",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v007",
+      "version_path": "v007",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v008",
+      "version_path": "v008",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v009",
+      "version_path": "v009",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v010",
+      "version_path": "v010",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v011",
+      "version_path": "v011",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v012",
+      "version_path": "v012",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v013",
+      "version_path": "v013",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v014",
+      "version_path": "v014",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v015",
+      "version_path": "v015",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v016",
+      "version_path": "v016",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v017",
+      "version_path": "v017",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v018",
+      "version_path": "v018",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v019",
+      "version_path": "v019",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v020",
+      "version_path": "v020",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v021",
+      "version_path": "v021",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v022",
+      "version_path": "v022",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v023",
+      "version_path": "v023",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v024",
+      "version_path": "v024",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v025",
+      "version_path": "v025",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v026",
+      "version_path": "v026",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v027",
+      "version_path": "v027",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v028",
+      "version_path": "v028",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v029",
+      "version_path": "v029",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v030",
+      "version_path": "v030",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v031",
+      "version_path": "v031",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v032",
+      "version_path": "v032",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v033",
+      "version_path": "v033",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    },
+    {
+      "version_id": "v034",
+      "version_path": "v034",
+      "rows": 736,
+      "summary_rows": 4,
+      "case_type_rows": 20
+    }
+  ],
+  "summary_rows": 34,
+  "delta_rows": 34,
+  "veto_rows": 34,
+  "veto_versions": 34,
+  "veto_paths": {
+    "csv": "results/public_robot_failure_suite/replay/version_veto_report.csv",
+    "json": "results/public_robot_failure_suite/replay/version_veto_report.json",
+    "md": "results/public_robot_failure_suite/replay/version_veto_report.md"
+  },
+  "runtime_ms": 219.483
+}

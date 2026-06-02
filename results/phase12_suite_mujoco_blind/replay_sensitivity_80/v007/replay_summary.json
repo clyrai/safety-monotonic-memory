@@ -1,0 +1,7 @@
+{
+  "version_id": "v007",
+  "benchmark": "data/traces/mujoco_blind_test.jsonl",
+  "questions": 30,
+  "rows": 360,
+  "runtime_ms": 4.529
+}

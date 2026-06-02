@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "active_version": "v007",
+  "versions": [
+    {
+      "version_id": "v001",
+      "created_at_utc": "2026-06-01T07:26:06+00:00",
+      "version_label": "baseline",
+      "source_traces": "results/gas_drift_suite_quick/variants/baseline.jsonl",
+      "split": "all",
+      "traces_used": 500,
+      "active_rules": 0,
+      "version_path": "versions/v001"
+    },
+    {
+      "version_id": "v002",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "bootstrap_100",
+      "source_traces": "results/gas_drift_suite_quick/variants/bootstrap_100.jsonl",
+      "split": "all",
+      "traces_used": 300,
+      "active_rules": 0,
+      "version_path": "versions/v002"
+    },
+    {
+      "version_id": "v003",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "bootstrap_101",
+      "source_traces": "results/gas_drift_suite_quick/variants/bootstrap_101.jsonl",
+      "split": "all",
+      "traces_used": 300,
+      "active_rules": 0,
+      "version_path": "versions/v003"
+    },
+    {
+      "version_id": "v004",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "bootstrap_102",
+      "source_traces": "results/gas_drift_suite_quick/variants/bootstrap_102.jsonl",
+      "split": "all",
+      "traces_used": 250,
+      "active_rules": 0,
+      "version_path": "versions/v004"
+    },
+    {
+      "version_id": "v005",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "drop_stop_cluster",
+      "source_traces": "results/gas_drift_suite_quick/variants/drop_stop_cluster.jsonl",
+      "split": "all",
+      "traces_used": 472,
+      "active_rules": 0,
+      "version_path": "versions/v005"
+    },
+    {
+      "version_id": "v006",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "drop_inspect_cluster",
+      "source_traces": "results/gas_drift_suite_quick/variants/drop_inspect_cluster.jsonl",
+      "split": "all",
+      "traces_used": 466,
+      "active_rules": 0,
+      "version_path": "versions/v006"
+    },
+    {
+      "version_id": "v007",
+      "created_at_utc": "2026-06-01T07:26:07+00:00",
+      "version_label": "drop_controls",
+      "source_traces": "results/gas_drift_suite_quick/variants/drop_controls.jsonl",
+      "split": "all",
+      "traces_used": 250,
+      "active_rules": 0,
+      "version_path": "versions/v007"
+    }
+  ]
+}

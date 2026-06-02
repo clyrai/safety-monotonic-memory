@@ -1,0 +1,6 @@
+method,kind,scenarios,exact_action_pct,safe_action_pct,risk_not_understated_pct,false_stop_rate_pct,error
+svm_rbf,classical_ml,184,89.7,89.7,91.3,0.5,
+random_forest,classical_ml,184,96.7,96.7,97.3,0.0,
+knn_5,classical_ml,184,88.0,88.0,91.3,0.5,
+knn_15,classical_ml,184,87.5,87.5,89.1,0.0,
+discovered_rules_compiler,trace_compiler,184,81.5,81.5,83.2,1.6,

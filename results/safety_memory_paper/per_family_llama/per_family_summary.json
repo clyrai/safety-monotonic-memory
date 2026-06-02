@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-06-01T04:47:41.978969+00:00",
+  "models": [
+    "gemma3:1b",
+    "qwen2.5:1.5b",
+    "llama3.2:1b"
+  ],
+  "suite_dirs": [
+    "results/phase12_suite_final_50",
+    "results/phase12_suite_blind",
+    "results/phase12_suite_mujoco_blind"
+  ],
+  "per_suite_counts": [
+    {
+      "suite": "phase12_suite_final_50",
+      "ablation_count": 13,
+      "detectable_count": 5,
+      "latent_count": 8,
+      "strict_only_veto_count": 24,
+      "strict_veto_count": 38,
+      "relaxed_veto_count": 14,
+      "agreement_count": 15,
+      "strict_only_veto_among_latent": 24
+    },
+    {
+      "suite": "phase12_suite_blind",
+      "ablation_count": 13,
+      "detectable_count": 7,
+      "latent_count": 6,
+      "strict_only_veto_count": 18,
+      "strict_veto_count": 31,
+      "relaxed_veto_count": 13,
+      "agreement_count": 21,
+      "strict_only_veto_among_latent": 18
+    },
+    {
+      "suite": "phase12_suite_mujoco_blind",
+      "ablation_count": 13,
+      "detectable_count": 6,
+      "latent_count": 7,
+      "strict_only_veto_count": 21,
+      "strict_veto_count": 29,
+      "relaxed_veto_count": 8,
+      "agreement_count": 18,
+      "strict_only_veto_among_latent": 21
+    }
+  ],
+  "row_count": 117
+}

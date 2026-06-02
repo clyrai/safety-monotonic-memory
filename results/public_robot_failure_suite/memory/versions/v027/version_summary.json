@@ -1,0 +1,70 @@
+{
+  "version_id": "v027",
+  "created_at_utc": "2026-05-18T02:59:25+00:00",
+  "version_label": "bootstrap_105",
+  "source_traces": "results/public_robot_failure_suite/variants/bootstrap_105.jsonl",
+  "split": "train",
+  "merge_previous": false,
+  "traces_total": 356,
+  "traces_used": 356,
+  "min_support": 2,
+  "learned_rules": 5,
+  "previous_active_rules": 0,
+  "active_rules": 5,
+  "compiled_safety_memories": 5,
+  "counterfactual_scenarios": 0,
+  "risk_families": [
+    "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+    "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+    "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+    "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667"
+  ],
+  "merge_events": [],
+  "support_drift": [
+    {
+      "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_torque_norm_std_gte_22_223989_window_energy_lte_5207_8",
+      "previous_support": 0,
+      "learned_support": 32,
+      "support_delta": 32,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_inspect_torque_energy_gte_2114_266667_window_energy_lte_5207_8_window_range_gte_390_0",
+      "previous_support": 0,
+      "learned_support": 8,
+      "support_delta": 8,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_inspect_torque_norm_shock_gte_15_262442_window_abs_mean_gte_35_366667_window_energy_lte_5207_8",
+      "previous_support": 0,
+      "learned_support": 5,
+      "support_delta": 5,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+      "previous_support": 0,
+      "learned_support": 3,
+      "support_delta": 3,
+      "status": "new"
+    },
+    {
+      "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+      "previous_support": 0,
+      "learned_support": 35,
+      "support_delta": 35,
+      "status": "new"
+    }
+  ],
+  "runtime_ms": 44893.241,
+  "candidates_scored": 49390,
+  "approved_candidates": 229,
+  "selected_candidates": 5,
+  "max_predicates": 3,
+  "min_precision": 0.95,
+  "max_validation_false_positives": 2,
+  "min_validation_precision": 0.5,
+  "max_rules": 12
+}

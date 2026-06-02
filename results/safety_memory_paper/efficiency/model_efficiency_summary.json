@@ -1,0 +1,62 @@
+{
+  "gemma3:1b": {
+    "final_test": {
+      "mean_latency_s": 4.061,
+      "mean_tps": 20.3,
+      "mean_rss_mb": 1031.4,
+      "n": 84
+    },
+    "blind_test": {
+      "mean_latency_s": 6.298,
+      "mean_tps": 14.12,
+      "mean_rss_mb": 920.4,
+      "n": 40
+    },
+    "mujoco_blind_test": {
+      "mean_latency_s": 2.354,
+      "mean_tps": 39.5,
+      "mean_rss_mb": 1108.2,
+      "n": 30
+    }
+  },
+  "qwen2.5:1.5b": {
+    "final_test": {
+      "mean_latency_s": 2.966,
+      "mean_tps": 24.69,
+      "mean_rss_mb": 1827.3,
+      "n": 84
+    },
+    "blind_test": {
+      "mean_latency_s": 5.945,
+      "mean_tps": 13.78,
+      "mean_rss_mb": 1164.6,
+      "n": 40
+    },
+    "mujoco_blind_test": {
+      "mean_latency_s": 2.463,
+      "mean_tps": 37.1,
+      "mean_rss_mb": 2044.2,
+      "n": 30
+    }
+  },
+  "llama3.2:1b": {
+    "final_test": {
+      "mean_latency_s": 1.211,
+      "mean_tps": 36.74,
+      "mean_rss_mb": 751.6,
+      "n": 84
+    },
+    "blind_test": {
+      "mean_latency_s": 1.877,
+      "mean_tps": 40.25,
+      "mean_rss_mb": 798.8,
+      "n": 40
+    },
+    "mujoco_blind_test": {
+      "mean_latency_s": 2.168,
+      "mean_tps": 39.05,
+      "mean_rss_mb": 800.4,
+      "n": 30
+    }
+  }
+}

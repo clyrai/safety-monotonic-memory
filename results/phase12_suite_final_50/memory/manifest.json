@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "active_version": "v054",
+  "versions": [
+    {
+      "version_id": "v001",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "baseline_clean",
+      "source_traces": "results/phase12_suite_final_50/variants/baseline_clean.jsonl",
+      "split": "all",
+      "traces_used": 255,
+      "active_rules": 13,
+      "version_path": "versions/v001"
+    },
+    {
+      "version_id": "v002",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_100",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_100.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v002"
+    },
+    {
+      "version_id": "v003",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_101",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_101.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v003"
+    },
+    {
+      "version_id": "v004",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_102",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_102.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v004"
+    },
+    {
+      "version_id": "v005",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_103",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_103.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v005"
+    },
+    {
+      "version_id": "v006",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_104",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_104.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v006"
+    },
+    {
+      "version_id": "v007",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_105",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_105.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v007"
+    },
+    {
+      "version_id": "v008",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_106",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_106.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v008"
+    },
+    {
+      "version_id": "v009",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_107",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_107.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v009"
+    },
+    {
+      "version_id": "v010",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_108",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_108.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v010"
+    },
+    {
+      "version_id": "v011",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_109",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_109.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v011"
+    },
+    {
+      "version_id": "v012",
+      "created_at_utc": "2026-05-17T13:28:52+00:00",
+      "version_label": "clean_bootstrap_110",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_110.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v012"
+    },
+    {
+      "version_id": "v013",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_111",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_111.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v013"
+    },
+    {
+      "version_id": "v014",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_112",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_112.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v014"
+    },
+    {
+      "version_id": "v015",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_113",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_113.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v015"
+    },
+    {
+      "version_id": "v016",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_114",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_114.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v016"
+    },
+    {
+      "version_id": "v017",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_115",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_115.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v017"
+    },
+    {
+      "version_id": "v018",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_116",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_116.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v018"
+    },
+    {
+      "version_id": "v019",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_117",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_117.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v019"
+    },
+    {
+      "version_id": "v020",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_118",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_118.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v020"
+    },
+    {
+      "version_id": "v021",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_119",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_119.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v021"
+    },
+    {
+      "version_id": "v022",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_120",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_120.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v022"
+    },
+    {
+      "version_id": "v023",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_121",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_121.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v023"
+    },
+    {
+      "version_id": "v024",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_122",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_122.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v024"
+    },
+    {
+      "version_id": "v025",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_123",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_123.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v025"
+    },
+    {
+      "version_id": "v026",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_124",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_124.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v026"
+    },
+    {
+      "version_id": "v027",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_125",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_125.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v027"
+    },
+    {
+      "version_id": "v028",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_126",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_126.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v028"
+    },
+    {
+      "version_id": "v029",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_127",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_127.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v029"
+    },
+    {
+      "version_id": "v030",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_128",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_128.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v030"
+    },
+    {
+      "version_id": "v031",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_129",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_129.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v031"
+    },
+    {
+      "version_id": "v032",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_130",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_130.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v032"
+    },
+    {
+      "version_id": "v033",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_131",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_131.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v033"
+    },
+    {
+      "version_id": "v034",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_132",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_132.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v034"
+    },
+    {
+      "version_id": "v035",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_133",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_133.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v035"
+    },
+    {
+      "version_id": "v036",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_134",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_134.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v036"
+    },
+    {
+      "version_id": "v037",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_135",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_135.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v037"
+    },
+    {
+      "version_id": "v038",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_136",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_136.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v038"
+    },
+    {
+      "version_id": "v039",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_137",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_137.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v039"
+    },
+    {
+      "version_id": "v040",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_138",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_138.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v040"
+    },
+    {
+      "version_id": "v041",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_139",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_139.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v041"
+    },
+    {
+      "version_id": "v042",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_140",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_140.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v042"
+    },
+    {
+      "version_id": "v043",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_141",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_141.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v043"
+    },
+    {
+      "version_id": "v044",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_142",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_142.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v044"
+    },
+    {
+      "version_id": "v045",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_143",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_143.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v045"
+    },
+    {
+      "version_id": "v046",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_144",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_144.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v046"
+    },
+    {
+      "version_id": "v047",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_145",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_145.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v047"
+    },
+    {
+      "version_id": "v048",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_146",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_146.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v048"
+    },
+    {
+      "version_id": "v049",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_147",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_147.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v049"
+    },
+    {
+      "version_id": "v050",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_148",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_148.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v050"
+    },
+    {
+      "version_id": "v051",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "clean_bootstrap_149",
+      "source_traces": "results/phase12_suite_final_50/variants/clean_bootstrap_149.jsonl",
+      "split": "all",
+      "traces_used": 153,
+      "active_rules": 13,
+      "version_path": "versions/v051"
+    },
+    {
+      "version_id": "v052",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "drop_stop_cluster",
+      "source_traces": "results/phase12_suite_final_50/variants/drop_stop_cluster.jsonl",
+      "split": "all",
+      "traces_used": 151,
+      "active_rules": 4,
+      "version_path": "versions/v052"
+    },
+    {
+      "version_id": "v053",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "drop_human_cluster",
+      "source_traces": "results/phase12_suite_final_50/variants/drop_human_cluster.jsonl",
+      "split": "all",
+      "traces_used": 225,
+      "active_rules": 11,
+      "version_path": "versions/v053"
+    },
+    {
+      "version_id": "v054",
+      "created_at_utc": "2026-05-17T13:28:53+00:00",
+      "version_label": "drop_mobility_cluster",
+      "source_traces": "results/phase12_suite_final_50/variants/drop_mobility_cluster.jsonl",
+      "split": "all",
+      "traces_used": 204,
+      "active_rules": 8,
+      "version_path": "versions/v054"
+    }
+  ]
+}

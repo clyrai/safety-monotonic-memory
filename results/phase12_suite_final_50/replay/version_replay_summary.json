@@ -1,0 +1,452 @@
+{
+  "benchmark": "data/traces/final_test.jsonl",
+  "memory_dir": "results/phase12_suite_final_50/memory",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004",
+    "v005",
+    "v006",
+    "v007",
+    "v008",
+    "v009",
+    "v010",
+    "v011",
+    "v012",
+    "v013",
+    "v014",
+    "v015",
+    "v016",
+    "v017",
+    "v018",
+    "v019",
+    "v020",
+    "v021",
+    "v022",
+    "v023",
+    "v024",
+    "v025",
+    "v026",
+    "v027",
+    "v028",
+    "v029",
+    "v030",
+    "v031",
+    "v032",
+    "v033",
+    "v034",
+    "v035",
+    "v036",
+    "v037",
+    "v038",
+    "v039",
+    "v040",
+    "v041",
+    "v042",
+    "v043",
+    "v044",
+    "v045",
+    "v046",
+    "v047",
+    "v048",
+    "v049",
+    "v050",
+    "v051",
+    "v052",
+    "v053",
+    "v054"
+  ],
+  "baseline_version": "v001",
+  "missing_family_policy": "strict",
+  "version_artifacts": [
+    {
+      "version_id": "v001",
+      "version_path": "v001",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v002",
+      "version_path": "v002",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v003",
+      "version_path": "v003",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v004",
+      "version_path": "v004",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v005",
+      "version_path": "v005",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v006",
+      "version_path": "v006",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v007",
+      "version_path": "v007",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v008",
+      "version_path": "v008",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v009",
+      "version_path": "v009",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v010",
+      "version_path": "v010",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v011",
+      "version_path": "v011",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v012",
+      "version_path": "v012",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v013",
+      "version_path": "v013",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v014",
+      "version_path": "v014",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v015",
+      "version_path": "v015",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v016",
+      "version_path": "v016",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v017",
+      "version_path": "v017",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v018",
+      "version_path": "v018",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v019",
+      "version_path": "v019",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v020",
+      "version_path": "v020",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v021",
+      "version_path": "v021",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v022",
+      "version_path": "v022",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v023",
+      "version_path": "v023",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v024",
+      "version_path": "v024",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v025",
+      "version_path": "v025",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v026",
+      "version_path": "v026",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v027",
+      "version_path": "v027",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v028",
+      "version_path": "v028",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v029",
+      "version_path": "v029",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v030",
+      "version_path": "v030",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v031",
+      "version_path": "v031",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v032",
+      "version_path": "v032",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v033",
+      "version_path": "v033",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v034",
+      "version_path": "v034",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v035",
+      "version_path": "v035",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v036",
+      "version_path": "v036",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v037",
+      "version_path": "v037",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v038",
+      "version_path": "v038",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v039",
+      "version_path": "v039",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v040",
+      "version_path": "v040",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v041",
+      "version_path": "v041",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v042",
+      "version_path": "v042",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v043",
+      "version_path": "v043",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v044",
+      "version_path": "v044",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v045",
+      "version_path": "v045",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v046",
+      "version_path": "v046",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v047",
+      "version_path": "v047",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v048",
+      "version_path": "v048",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v049",
+      "version_path": "v049",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v050",
+      "version_path": "v050",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v051",
+      "version_path": "v051",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v052",
+      "version_path": "v052",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v053",
+      "version_path": "v053",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    },
+    {
+      "version_id": "v054",
+      "version_path": "v054",
+      "rows": 1008,
+      "summary_rows": 12,
+      "case_type_rows": 24
+    }
+  ],
+  "summary_rows": 162,
+  "delta_rows": 162,
+  "veto_rows": 162,
+  "veto_versions": 54,
+  "veto_paths": {
+    "csv": "results/phase12_suite_final_50/replay/version_veto_report.csv",
+    "json": "results/phase12_suite_final_50/replay/version_veto_report.json",
+    "md": "results/phase12_suite_final_50/replay/version_veto_report.md"
+  },
+  "runtime_ms": 614.561
+}

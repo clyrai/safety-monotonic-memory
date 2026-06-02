@@ -1,0 +1,11 @@
+{
+  "traces_read": 30,
+  "compiled_rules": 2,
+  "compiled_safety_memories": 2,
+  "counterfactual_scenarios": 2,
+  "compiler_runtime_ms": 0.912,
+  "risk_families": [
+    "physical_instability",
+    "sensor_conflict"
+  ]
+}

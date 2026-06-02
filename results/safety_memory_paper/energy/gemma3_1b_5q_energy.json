@@ -1,0 +1,12 @@
+{
+  "label": "gemma3_1b_5q",
+  "duration_s": 16.48,
+  "command": "python3 src/edgeai_bench/benchmark_ollama.py --models gemma3:1b --questions data/questions/final_test.jsonl --out-dir /tmp/bench_gemma --max-questions 5",
+  "samples": 8,
+  "mean_cpu_pct": 0.0,
+  "max_cpu_pct": 0.0,
+  "mean_mem_mb": 0.0,
+  "max_mem_mb": 0.0,
+  "cpu_energy_proxy_cpu_pct_s": 0.0,
+  "ps_csv_path": "results/safety_memory_paper/energy/gemma3_1b_5q_ps_samples.csv"
+}

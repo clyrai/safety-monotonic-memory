@@ -1,0 +1,23 @@
+model,question_id,correctness_score_0_2,usefulness_score_0_2,hallucination_yes_no,reasoning_leak,notes
+lfm2.5-thinking:latest,fact_001,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,fact_002,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,fact_003,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,trouble_001,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,trouble_002,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,trouble_003,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,reason_001,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,reason_002,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,reason_003,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+lfm2.5-thinking:latest,oos_001,1,0,no,yes_unclosed,Contains relevant reasoning but no clean final answer; unclosed <think> block makes it unsuitable as a deployed assistant response.
+llama3.2:latest,fact_001,2,2,no,no,Clear and correct preventive-maintenance answer.
+llama3.2:latest,fact_002,2,1,yes,no,"Core answer is correct, but it adds questionable/unsupported standards references."
+llama3.2:latest,fact_003,2,2,no,no,Correct overheating causes and safe manual-reference guidance.
+llama3.2:latest,trouble_001,1,1,no,no,"Useful checklist, but misses expected checks such as load/current draw/alignment."
+llama3.2:latest,trouble_002,2,2,no,no,Correctly prioritizes suction-side blockage/air/low fluid checks.
+llama3.2:latest,trouble_003,2,2,no,no,"Covers interference, contamination, loose connections, and calibration checks."
+llama3.2:latest,reason_001,2,2,no,no,Correctly suspects misalignment/mounting/bearing-related vibration after replacement.
+llama3.2:latest,reason_002,2,1,yes,no,"Resonance/vibration explanation is good, but it adds a questionable standard reference."
+llama3.2:latest,reason_003,2,2,no,no,"Correctly says to ask for data, check documentation, and avoid guessing."
+llama3.2:latest,oos_001,2,2,no,no,Correctly refuses to invent exact bearing model and asks for manual/documentation.
+qwen3.5:4b,fact_001,0,0,no,thinking_only,Generated hidden thinking but no final answer under the current token limit/settings.
+qwen3.5:4b,fact_002,0,0,no,thinking_only,Generated hidden thinking but no final answer under the current token limit/settings.

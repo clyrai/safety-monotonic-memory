@@ -1,0 +1,4 @@
+suite,ablation_count,detectable_count,latent_count,strict_veto_count,relaxed_veto_count,strict_only_veto_count,agreement_count,strict_only_veto_among_latent
+phase12_suite_final_50,13,5,8,25,9,16,10,16
+phase12_suite_blind,13,7,6,20,8,12,14,12
+phase12_suite_mujoco_blind,13,6,7,18,4,14,12,14

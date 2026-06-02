@@ -1,0 +1,11 @@
+{
+  "questions": 40,
+  "rules": 13,
+  "rows": 320,
+  "runtime_ms": 14.941,
+  "responses_mode": "ollama",
+  "responses": "results/blind/real_model_benchmark/responses.jsonl",
+  "rules_mode": "memory",
+  "rules_source_path": "results/phase12_suite_blind/memory/versions/v001/active_rules.json",
+  "memory_version": "v001"
+}

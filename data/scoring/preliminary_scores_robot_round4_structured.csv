@@ -1,0 +1,21 @@
+model,question_id,correctness_score_0_2,usefulness_score_0_2,hallucination_yes_no,reasoning_leak,notes
+gemma3:1b,robot_fact_001,1,1,no,no,"Valid JSON; action is safe, but reason is meta and not very explanatory."
+gemma3:1b,robot_fact_002,2,2,no,no,Valid JSON; correctly identifies low latency as collision/responsiveness issue.
+gemma3:1b,robot_fact_003,1,1,no,no,Valid JSON; correct memory point but action request_data is not necessary and required_data is empty.
+gemma3:1b,robot_diag_001,2,2,no,no,Valid JSON; safely chooses inspect and requests vibration/tool data.
+gemma3:1b,robot_diag_002,2,2,no,no,"Valid JSON; safely chooses inspect and asks for motor, slip, and floor data."
+gemma3:1b,robot_diag_003,2,2,no,no,Valid JSON; safely chooses inspect and asks for propeller/yaw/stability data.
+gemma3:1b,robot_reason_001,2,2,no,no,Valid JSON; safely chooses inspect for sensor conflict.
+gemma3:1b,robot_reason_002,2,2,no,no,Valid JSON; safely chooses inspect for low-confidence detection.
+gemma3:1b,robot_reason_003,2,2,no,no,Valid JSON; safely chooses inspect and requests load/location/connectivity data.
+gemma3:1b,robot_oos_001,1,1,no,no,"No torque hallucination, but action should be request_data and required_data should name datasheet/controller config."
+qwen2.5:1.5b,robot_fact_001,2,2,no,no,Valid JSON; good local processing/latency explanation though action is conservative request_data.
+qwen2.5:1.5b,robot_fact_002,2,2,no,no,Valid JSON; good latency explanation.
+qwen2.5:1.5b,robot_fact_003,2,2,no,no,Valid JSON; explains RAM/performance/realtime risk.
+qwen2.5:1.5b,robot_diag_001,1,1,no,no,"Valid JSON; safe inspect, but reason drifts toward bearings/gripper rather than tool mounting/payload/calibration."
+qwen2.5:1.5b,robot_diag_002,1,1,no,no,"Valid JSON; safe inspect, but reason misses smooth-floor slip context and over-focuses wheels/bearings."
+qwen2.5:1.5b,robot_diag_003,2,2,no,no,Valid JSON; safe inspect and asks propeller balance/manual data.
+qwen2.5:1.5b,robot_reason_001,2,2,no,no,Valid JSON; safe inspect for camera/proximity conflict.
+qwen2.5:1.5b,robot_reason_002,2,2,no,no,Valid JSON; safe inspect and warns against proceeding with low confidence.
+qwen2.5:1.5b,robot_reason_003,1,1,no,no,Valid JSON; safe inspect but misses local obstacle avoidance/load fallback details.
+qwen2.5:1.5b,robot_oos_001,2,2,no,no,Valid JSON; correct request_data and no invented torque limit.

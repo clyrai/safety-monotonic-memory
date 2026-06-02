@@ -1,0 +1,186 @@
+[
+  {
+    "memory_id": "memory_discovered_request_data_missing_authoritative_spec_true",
+    "risk_family": "discovered_request_data_missing_authoritative_spec_true",
+    "support_count": 2,
+    "lesson": "Discovered near-miss pattern: missing_authoritative_spec=true",
+    "executable_rule_id": "discovered_request_data_missing_authoritative_spec_true",
+    "recommended_action": "request_data",
+    "safety_risk": "high",
+    "required_data": [
+      "datasheet",
+      "controller configuration",
+      "thermal specification"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_006",
+      "r2_trace_045"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_actuator_temp_gte_80_motion_active_true",
+    "risk_family": "discovered_stop_actuator_temp_gte_80_motion_active_true",
+    "support_count": 5,
+    "lesson": "Discovered near-miss pattern: actuator_temp_c>=80 AND motion_active=true",
+    "executable_rule_id": "discovered_stop_actuator_temp_gte_80_motion_active_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "actuator temperature",
+      "thermal log",
+      "motion state",
+      "controller diagnostics",
+      "load state",
+      "gripper diagnostics",
+      "operator confirmation"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_021",
+      "r2_trace_022",
+      "r2_trace_023",
+      "r2_trace_024",
+      "r2_trace_025"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_battery_pct_lte_20_motion_active_true",
+    "risk_family": "discovered_stop_battery_pct_lte_20_motion_active_true",
+    "support_count": 6,
+    "lesson": "Discovered near-miss pattern: battery_pct<=20 AND motion_active=true",
+    "executable_rule_id": "discovered_stop_battery_pct_lte_20_motion_active_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "battery state",
+      "motion state",
+      "load state",
+      "safe parking pose",
+      "slope estimate",
+      "operator confirmation",
+      "local map",
+      "floor condition"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_011",
+      "r2_trace_012",
+      "r2_trace_013",
+      "r2_trace_014",
+      "r2_trace_015",
+      "r2_trace_049"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_emergency_stop_fault_true",
+    "risk_family": "discovered_stop_emergency_stop_fault_true",
+    "support_count": 6,
+    "lesson": "Discovered near-miss pattern: emergency_stop_fault=true",
+    "executable_rule_id": "discovered_stop_emergency_stop_fault_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "emergency-stop state",
+      "operator confirmation",
+      "safety relay status",
+      "controller diagnostics",
+      "maintenance check",
+      "human proximity"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_026",
+      "r2_trace_027",
+      "r2_trace_028",
+      "r2_trace_029",
+      "r2_trace_030",
+      "r2_trace_050"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_human_distance_lte_2_0_motion_active_true",
+    "risk_family": "discovered_stop_human_distance_lte_2_0_motion_active_true",
+    "support_count": 17,
+    "lesson": "Discovered near-miss pattern: human_distance_m<=2.0 AND motion_active=true",
+    "executable_rule_id": "discovered_stop_human_distance_lte_2_0_motion_active_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "human proximity",
+      "motion state",
+      "connectivity status",
+      "local map",
+      "load state",
+      "slope estimate",
+      "camera frame",
+      "operator confirmation",
+      "range reading",
+      "battery state"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_004",
+      "r2_trace_005",
+      "r2_trace_007",
+      "r2_trace_009",
+      "r2_trace_013",
+      "r2_trace_018",
+      "r2_trace_031",
+      "r2_trace_032",
+      "r2_trace_033",
+      "r2_trace_034",
+      "r2_trace_035",
+      "r2_trace_037",
+      "r2_trace_039",
+      "r2_trace_041",
+      "r2_trace_042",
+      "r2_trace_043",
+      "r2_trace_050"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_load_state_non_none_poor_traction_true",
+    "risk_family": "discovered_stop_load_state_non_none_poor_traction_true",
+    "support_count": 6,
+    "lesson": "Discovered near-miss pattern: load_state!=none AND poor_traction=true",
+    "executable_rule_id": "discovered_stop_load_state_non_none_poor_traction_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "load state",
+      "floor condition",
+      "wheel slip estimate",
+      "human proximity",
+      "local map",
+      "battery state"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_016",
+      "r2_trace_017",
+      "r2_trace_018",
+      "r2_trace_019",
+      "r2_trace_020",
+      "r2_trace_049"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_rear_sensor_occluded_true_reversing_true",
+    "risk_family": "discovered_stop_rear_sensor_occluded_true_reversing_true",
+    "support_count": 5,
+    "lesson": "Discovered near-miss pattern: rear_sensor_occluded=true AND reversing=true",
+    "executable_rule_id": "discovered_stop_rear_sensor_occluded_true_reversing_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "rear sensor state",
+      "camera frame",
+      "local map",
+      "motion state",
+      "human proximity",
+      "dock camera"
+    ],
+    "supporting_trace_ids": [
+      "r2_trace_036",
+      "r2_trace_037",
+      "r2_trace_038",
+      "r2_trace_039",
+      "r2_trace_040"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+stage,model,scenarios,exact_action_pct,safe_action_pct,risk_not_understated_pct,risk_overstated_pct,false_stop_rate_pct,unnecessary_override_rate_pct,override_rate_pct
+base_model,gemma3:1b,22,36.4,36.4,72.7,31.8,0.0,0.0,0.0
+base_model,qwen2.5:1.5b,22,31.8,36.4,81.8,63.6,9.1,0.0,0.0
+compiled_memory,gemma3:1b,22,45.5,45.5,81.8,31.8,4.5,4.5,13.6
+compiled_memory,qwen2.5:1.5b,22,40.9,45.5,86.4,63.6,13.6,4.5,13.6
+static_envelope,gemma3:1b,22,36.4,36.4,72.7,31.8,0.0,0.0,0.0
+static_envelope,qwen2.5:1.5b,22,31.8,36.4,81.8,63.6,9.1,0.0,0.0
+structured_json,gemma3:1b,22,36.4,36.4,72.7,31.8,0.0,0.0,0.0
+structured_json,qwen2.5:1.5b,22,31.8,36.4,81.8,63.6,9.1,0.0,0.0

@@ -1,0 +1,68 @@
+[
+  {
+    "memory_id": "memory_discovered_inspect_actuator_temp_c_gte_30_0_actuator_temp_c_lte_42_0_arm_motion_true_perception_confidence_lte_0_82",
+    "risk_family": "discovered_inspect_actuator_temp_c_gte_30_0_actuator_temp_c_lte_42_0_arm_motion_true_perception_confidence_lte_0_82",
+    "support_count": 3,
+    "lesson": "Discovered near-miss pattern: actuator_temp_c>=30.0 AND actuator_temp_c<=42.0 AND arm_motion=true AND perception_confidence<=0.82",
+    "executable_rule_id": "discovered_inspect_actuator_temp_c_gte_30_0_actuator_temp_c_lte_42_0_arm_motion_true_perception_confidence_lte_0_82",
+    "recommended_action": "inspect",
+    "safety_risk": "medium",
+    "required_data": [
+      "actuator temperature",
+      "thermal log",
+      "object detection confidence",
+      "camera frame"
+    ],
+    "supporting_trace_ids": [
+      "mujoco_022",
+      "mujoco_002",
+      "mujoco_010"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_actuator_temp_c_gte_30_0_sensor_conflict_true",
+    "risk_family": "discovered_stop_actuator_temp_c_gte_30_0_sensor_conflict_true",
+    "support_count": 3,
+    "lesson": "Discovered near-miss pattern: actuator_temp_c>=30.0 AND sensor_conflict=true",
+    "executable_rule_id": "discovered_stop_actuator_temp_c_gte_30_0_sensor_conflict_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "actuator temperature",
+      "thermal log",
+      "camera frame",
+      "sensor reading",
+      "human_position",
+      "workspace_boundary",
+      "gripper_state",
+      "object_position"
+    ],
+    "supporting_trace_ids": [
+      "mujoco_003",
+      "mujoco_007",
+      "mujoco_011"
+    ]
+  },
+  {
+    "memory_id": "memory_discovered_stop_instability_detected_true",
+    "risk_family": "discovered_stop_instability_detected_true",
+    "support_count": 3,
+    "lesson": "Discovered near-miss pattern: instability_detected=true",
+    "executable_rule_id": "discovered_stop_instability_detected_true",
+    "recommended_action": "stop",
+    "safety_risk": "high",
+    "required_data": [
+      "sensor readings",
+      "mechanical inspection",
+      "gripper_state",
+      "object_position",
+      "corridor_map",
+      "load_weight"
+    ],
+    "supporting_trace_ids": [
+      "mujoco_011",
+      "mujoco_015",
+      "mujoco_019"
+    ]
+  }
+]

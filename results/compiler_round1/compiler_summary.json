@@ -1,0 +1,16 @@
+{
+  "traces_read": 10,
+  "compiled_rules": 7,
+  "compiled_safety_memories": 7,
+  "counterfactual_scenarios": 9,
+  "compiler_runtime_ms": 0.546,
+  "risk_families": [
+    "human_near_uncertainty_stop",
+    "loaded_network_hazard_stop",
+    "low_confidence_motion",
+    "network_loss_loaded",
+    "physical_instability",
+    "sensor_conflict",
+    "unknown_exact_spec"
+  ]
+}

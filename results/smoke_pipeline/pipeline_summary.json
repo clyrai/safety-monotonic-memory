@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-05-17T10:42:00+00:00",
+  "traces": "data/traces/final_train.jsonl",
+  "benchmark": "data/traces/final_test.jsonl",
+  "memory_dir": "results/smoke_safety_memory",
+  "out_dir": "results/smoke_pipeline",
+  "replay_out_dir": "results/smoke_pipeline/replay",
+  "memory_version_id": "v003",
+  "learned_rules": 8,
+  "active_rules": 13,
+  "counterfactual_scenarios": 15,
+  "memory_runtime_ms": 15.062,
+  "replay_versions": [
+    "v001",
+    "v002",
+    "v003"
+  ],
+  "baseline_version": "v001",
+  "replay_summary_rows": 3,
+  "replay_delta_rows": 3,
+  "replay_runtime_ms": 22.037
+}

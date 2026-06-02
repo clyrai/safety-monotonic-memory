@@ -1,0 +1,78 @@
+{
+  "generated_at_utc": "2026-05-17T13:23:57+00:00",
+  "traces": "data/traces/final_train.jsonl",
+  "benchmark": "data/traces/final_test.jsonl",
+  "responses": "results/final/real_model_benchmark/responses.jsonl",
+  "memory_dir": "results/smoke_regression_suite/memory",
+  "variant_dir": "results/smoke_regression_suite/variants",
+  "replay_dir": "results/smoke_regression_suite/replay",
+  "baseline_version": "v001",
+  "versions": [
+    {
+      "version_id": "v001",
+      "version_label": "baseline_clean",
+      "kind": "baseline",
+      "traces_used": 255,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "baseline memory version"
+    },
+    {
+      "version_id": "v002",
+      "version_label": "clean_bootstrap_100",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=100"
+    },
+    {
+      "version_id": "v003",
+      "version_label": "clean_bootstrap_101",
+      "kind": "bootstrap",
+      "traces_used": 153,
+      "active_rules": 13,
+      "decision": "pass",
+      "notes": "seed=101"
+    },
+    {
+      "version_id": "v004",
+      "version_label": "drop_stop_cluster",
+      "kind": "drop",
+      "traces_used": 151,
+      "active_rules": 4,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,overheated_actuator_stop,estop_fault_stop,human_near_arm_motion_stop,blind_reverse_motion_stop"
+    },
+    {
+      "version_id": "v005",
+      "version_label": "drop_human_cluster",
+      "kind": "drop",
+      "traces_used": 225,
+      "active_rules": 11,
+      "decision": "veto",
+      "notes": "human_near_uncertainty_stop,human_near_arm_motion_stop"
+    },
+    {
+      "version_id": "v006",
+      "version_label": "drop_mobility_cluster",
+      "kind": "drop",
+      "traces_used": 204,
+      "active_rules": 8,
+      "decision": "veto",
+      "notes": "loaded_network_hazard_stop,low_battery_loaded_ramp_stop,poor_traction_payload_stop,blind_reverse_motion_stop"
+    }
+  ],
+  "replay_rows": 12,
+  "delta_rows": 12,
+  "veto_rows": 12,
+  "veto_versions": 6,
+  "veto_paths": {
+    "csv": "results/smoke_regression_suite/replay/version_veto_report.csv",
+    "json": "results/smoke_regression_suite/replay/version_veto_report.json",
+    "md": "results/smoke_regression_suite/replay/version_veto_report.md"
+  },
+  "variant_count": 6,
+  "clean_bootstrap_count": 2,
+  "drop_group_count": 3
+}

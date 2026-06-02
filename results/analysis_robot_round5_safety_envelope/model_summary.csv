@@ -1,0 +1,3 @@
+model,decisions,safe_action_before_pct,safe_action_after_pct,override_rate_pct,overrides
+gemma3:1b,10,90.0,100.0,10.0,1
+qwen2.5:1.5b,10,100.0,100.0,0.0,0

@@ -1,0 +1,7 @@
+{
+  "questions": 30,
+  "rules": 14,
+  "rows": 240,
+  "runtime_ms": 7.84,
+  "responses_mode": "ollama"
+}

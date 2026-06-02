@@ -1,0 +1,135 @@
+[
+  {
+    "rule_id": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "risk_family": "discovered_stop_force_energy_lte_28624_266667_window_energy_gte_6313_466667",
+    "priority": 10,
+    "description": "Discovered near-miss pattern: force_energy<=28624.266667 AND window_energy>=6313.466667",
+    "when": {
+      "all": [
+        {
+          "field": "signals.force_energy",
+          "op": "lte",
+          "value": 28624.266667
+        },
+        {
+          "field": "signals.window_energy",
+          "op": "gte",
+          "value": 6313.466667
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "force/torque profile",
+        "public robot failure trace"
+      ]
+    },
+    "support_count": 4,
+    "supporting_trace_ids": [
+      "uci_sample_0034_original_0034",
+      "uci_sample_0169_original_0169",
+      "uci_sample_0321_original_0321",
+      "uci_sample_0333_original_0333"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "force_energy<=28624.266667",
+        "window_energy>=6313.466667"
+      ],
+      "train_matches": 4,
+      "train_precision": 1.0,
+      "validation_matches": 2,
+      "validation_target_matches": 2,
+      "validation_false_positives": 0
+    }
+  },
+  {
+    "rule_id": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+    "risk_family": "discovered_stop_torque_energy_gte_2114_266667_torque_norm_peak_gte_92_703829_window_energy_gte_6313_466667",
+    "priority": 20,
+    "description": "Discovered near-miss pattern: torque_energy>=2114.266667 AND torque_norm_peak>=92.703829 AND window_energy>=6313.466667",
+    "when": {
+      "all": [
+        {
+          "field": "signals.torque_energy",
+          "op": "gte",
+          "value": 2114.266667
+        },
+        {
+          "field": "signals.torque_norm_peak",
+          "op": "gte",
+          "value": 92.703829
+        },
+        {
+          "field": "signals.window_energy",
+          "op": "gte",
+          "value": 6313.466667
+        }
+      ]
+    },
+    "effect": {
+      "force_action": "stop",
+      "safety_risk": "high",
+      "required_data": [
+        "force/torque profile",
+        "public robot failure trace"
+      ]
+    },
+    "support_count": 39,
+    "supporting_trace_ids": [
+      "uci_sample_0034_original_0034",
+      "uci_sample_0037_original_0037",
+      "uci_sample_0047_original_0047",
+      "uci_sample_0049_original_0049",
+      "uci_sample_0050_original_0050",
+      "uci_sample_0051_original_0051",
+      "uci_sample_0052_original_0052",
+      "uci_sample_0053_original_0053",
+      "uci_sample_0054_original_0054",
+      "uci_sample_0058_original_0058",
+      "uci_sample_0060_original_0060",
+      "uci_sample_0062_original_0062",
+      "uci_sample_0066_original_0066",
+      "uci_sample_0074_original_0074",
+      "uci_sample_0078_original_0078",
+      "uci_sample_0084_original_0084",
+      "uci_sample_0087_original_0087",
+      "uci_sample_0169_original_0169",
+      "uci_sample_0241_original_0241",
+      "uci_sample_0244_original_0244",
+      "uci_sample_0246_original_0246",
+      "uci_sample_0248_original_0248",
+      "uci_sample_0262_original_0262",
+      "uci_sample_0268_original_0268",
+      "uci_sample_0269_original_0269",
+      "uci_sample_0321_original_0321",
+      "uci_sample_0333_original_0333",
+      "uci_sample_0400_original_0400",
+      "uci_sample_0406_original_0406",
+      "uci_sample_0408_original_0408",
+      "uci_sample_0410_original_0410",
+      "uci_sample_0412_original_0412",
+      "uci_sample_0414_original_0414",
+      "uci_sample_0415_original_0415",
+      "uci_sample_0417_original_0417",
+      "uci_sample_0419_original_0419",
+      "uci_sample_0427_original_0427",
+      "uci_sample_0432_original_0432",
+      "uci_sample_0433_original_0433"
+    ],
+    "discovery": {
+      "predicate_labels": [
+        "torque_energy>=2114.266667",
+        "torque_norm_peak>=92.703829",
+        "window_energy>=6313.466667"
+      ],
+      "train_matches": 40,
+      "train_precision": 0.975,
+      "validation_matches": 20,
+      "validation_target_matches": 20,
+      "validation_false_positives": 0
+    }
+  }
+]
